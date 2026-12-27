@@ -1,0 +1,656 @@
+import {
+  compact,
+  score,
+  subjects as subjectPills,
+  calendar,
+  closing,
+  ring,
+} from "./charts";
+import { dashboard, analysis, histories, esc, profile } from "./views";
+import { boardHtml, loadBoard } from "./board";
+import {
+  createIcons,
+  Radar,
+  Compass,
+  Star,
+  Moon,
+  Sun,
+  LayoutGrid,
+  List,
+  House,
+  ChartPie,
+  GraduationCap,
+  SlidersHorizontal,
+  Search,
+  MapPin,
+  Users,
+  CalendarDays,
+  ChevronRight,
+  Building2,
+  TriangleAlert,
+  X,
+  ExternalLink,
+  BookOpen,
+  CalendarClock,
+  Check,
+  Filter,
+} from "lucide";
+import { settings } from "./settings";
+import {
+  dataset,
+  catalog,
+  activeDomain as defaultDomain,
+  channels,
+  matches,
+  agenda,
+  type Track,
+} from "./model";
+const requested = new URLSearchParams(location.search).get("domain") || "";
+const domain = catalog[requested]?.enabled ? requested : defaultDomain;
+const { subjects, tags, categories, presets } = catalog[domain];
+async function loadRows() {
+  const embedded = document.getElementById("offline-data");
+  if (embedded)
+    return dataset.parse(JSON.parse(embedded.textContent || "null"));
+  const response = await fetch(
+    import.meta.env.BASE_URL + "data/programs.json",
+    {
+      cache: "no-cache",
+    },
+  );
+  if (!response.ok) throw Error("讀取招生資料失敗");
+  return dataset.parse(await response.json());
+}
+const allRows = await loadRows().catch(() => {
+  document.querySelector("main")!.innerHTML =
+    '<div class="empty" role="alert">無法載入招生資料，請確認網路與資料格式後再試。<button>重新載入</button></div>';
+  document
+    .querySelector("main button")!
+    .addEventListener("click", () => location.reload());
+  throw Error("無法載入招生資料");
+});
+const rows = allRows.filter((r) => r.domain === domain);
+const $ = <T extends HTMLElement = HTMLElement>(selector: string) =>
+  document.querySelector<T>(selector)!;
+const icons = () =>
+  createIcons({
+    icons: {
+      Radar,
+      Compass,
+      Star,
+      Moon,
+      Sun,
+      LayoutGrid,
+      List,
+      House,
+      ChartPie,
+      GraduationCap,
+      SlidersHorizontal,
+      Search,
+      MapPin,
+      Users,
+      CalendarDays,
+      ChevronRight,
+      Building2,
+      TriangleAlert,
+      X,
+      ExternalLink,
+      BookOpen,
+      CalendarClock,
+      Check,
+      Filter,
+    },
+  });
+const icon = (name: string) => '<i data-lucide="' + name + '"></i>';
+const date = (s: string) => s.slice(5).replace("-", "/");
+const roc = (s: string) => Number(s.slice(0, 4)) - 1911 + "/" + date(s);
+const year = $<HTMLSelectElement>("#year");
+const sort = $<HTMLSelectElement>("#sort");
+const form = $<HTMLFormElement>("form");
+const dialog = $<HTMLDialogElement>("dialog");
+const years = [...new Set(rows.map((r) => r.year))].sort((a, b) => b - a);
+year.innerHTML = years
+  .map((y) => '<option value="' + y + '">' + y + " 學年度</option>")
+  .join("");
+const notes = new Map<string, string>();
+let onboarding = false;
+const saved = new Set<string>();
+let board = false;
+$(".domains").innerHTML = Object.entries(catalog)
+  .map(
+    ([key, c]) =>
+      `<button data-domain="${esc(key)}" aria-pressed="${key === domain}" ${c.enabled ? "" : "disabled"}>${esc(c.name)}${c.enabled ? "" : " · 擴充籌備中"}</button>`,
+  )
+  .join("");
+let planner = false,
+  query = "",
+  persistent = true;
+const storageKey = "gradradar-settings:" + import.meta.env.BASE_URL;
+const snapshot = () => ({
+  version: 1,
+  year: Number(year.value),
+  ids: [...saved],
+  notes: Object.fromEntries(notes),
+});
+function persist() {
+  try {
+    localStorage.setItem(storageKey, JSON.stringify(snapshot()));
+    persistent = true;
+  } catch {
+    persistent = false;
+  }
+}
+function merge(input: unknown) {
+  const backup = settings.parse(input);
+  const ids = new Set(backup.ids);
+  const before = saved.size;
+  for (const r of allRows) {
+    const note = backup.notes?.[r.id];
+    if (typeof note === "string" && !notes.has(r.id)) notes.set(r.id, note);
+  }
+  for (const r of allRows) if (ids.delete(r.id)) saved.add(r.id);
+  if (years.includes(backup.year)) year.value = String(backup.year);
+  return (
+    "新增 " +
+    (saved.size - before) +
+    " 筆收藏，略過 " +
+    ids.size +
+    " 筆已下架或不存在的分組。"
+  );
+}
+try {
+  const text =
+    localStorage.getItem(storageKey) ??
+    localStorage.getItem("eecs-settings:" + import.meta.env.BASE_URL);
+  if (text) merge(JSON.parse(text));
+  else {
+    const old = localStorage.getItem("eecs-bookmarks");
+    if (old) {
+      merge({ ...snapshot(), ids: JSON.parse(old) });
+      persist();
+    } else {
+      onboarding = true;
+      for (const r of rows)
+        if (r.seed && r.year === Number(year.value)) saved.add(r.id);
+      persist();
+    }
+  }
+} catch {
+  persistent = false;
+}
+$("#export").onclick = () => {
+  const link = document.createElement("a");
+  link.href = URL.createObjectURL(
+    new Blob([JSON.stringify(snapshot(), null, 2)], {
+      type: "application/json",
+    }),
+  );
+  link.download = "gradradar-settings.json";
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(link.href), 1000);
+};
+const picker = $<HTMLInputElement>("#file");
+$("#restore").onclick = () => picker.click();
+picker.onchange = async () => {
+  const file = picker.files?.[0];
+  picker.value = "";
+  if (!file) return;
+  if (file.size > 4000000) {
+    $("#feedback").textContent = "檔案超過 4 MB，請選擇個人設定備份。";
+    return;
+  }
+  try {
+    $("#feedback").textContent = merge(JSON.parse(await file.text()));
+    persist();
+    render();
+  } catch {
+    $("#feedback").textContent =
+      "無法讀取設定，請確認檔案格式與版本。原清單已保留。";
+  }
+};
+const current = () => rows.filter((r) => r.year === Number(year.value));
+const selected = () => current().filter((r) => saved.has(r.id));
+function options(name: string, items: readonly string[]) {
+  return items
+    .map(
+      (v) =>
+        `<label><input type="checkbox" name="${name}" value="${esc(v)}">${esc(v)}</label>`,
+    )
+    .join("");
+}
+form.innerHTML = `<fieldset><legend>入學管道</legend>${options("channel", channels)}</fieldset>
+<fieldset><legend>研究領域</legend>${options("tag", tags)}</fieldset>
+<fieldset><legend>考科組合</legend>${options(
+  "preset",
+  presets.map((p) => p.label),
+)}
+<details><summary>自訂準備科目</summary><small>只列出考科全在勾選範圍內的組別。書審搭配口試不列入。</small>${options("subject", subjects)}</details>
+<details><summary>排除指定考科</summary>${options("exclude", subjects)}</details></fieldset>
+<fieldset><legend>系所分類</legend>${options("category", categories)}</fieldset>
+<fieldset><legend>學校體系</legend>${options("tier", ["頂大", "中字輩", "國立科大", "其他國立", "私立"])}</fieldset>`;
+const button = (r: Track) =>
+  `<button data-save="${r.id}" class="save" aria-pressed="${saved.has(r.id)}" aria-label="${saved.has(r.id) ? "取消追蹤" : "加入清單"} ${esc(r.short + r.department + r.track)}">${icon("star")}</button>`;
+const tagsHtml = (r: Track) =>
+  r.tags
+    .map((t) => `<span class="tag t${tags.indexOf(t)}">${esc(t)}</span>`)
+    .join("");
+function card(r: Track) {
+  const color = rows.findIndex((x) => x.school === r.school) % 5;
+  return `<article><div class="between"><div class="school"><span class="crest t${color}">${icon("building-2")}</span><div><b>${esc(r.school)}</b><small>${icon("map-pin")}${esc(r.city)} · ${esc(r.campus)}</small></div></div>${button(r)}</div>
+ <h3><button data-open="${r.id}">${esc(r.department)} <em>${esc(r.track)}</em></button></h3>
+ <div class="tags">${tagsHtml(r)}</div>
+ ${subjectPills(r)}${score(r)}<div class="facts"><span>${icon("users")}一般生 <b>${r.seats} 名</b></span><span>${icon("calendar-days")}${r.exam ? "筆試 <b>" + date(r.exam) + "</b>" : r.interview ? "面試 <b>" + date(r.interview) + "</b>" : "純書審"}</span></div>
+ <small class="route ${closing(r.end) ? "danger" : ""}">${date(r.end)} 截止 · ${esc(r.route ?? "招生方式待查")}</small>
+ <footer><span>${r.channel}${r.demo ? " · 範例" : ""}</span><button data-compare="${r.id}">分析</button><button data-open="${r.id}">查看詳情 ${icon("chevron-right")}</button></footer></article>`;
+}
+function search() {
+  const f = new FormData(form);
+  const vals = (k: string) => f.getAll(k).map(String);
+  const exclude = vals("exclude");
+
+  const normalize = (s: string) =>
+    s.toLowerCase().replaceAll("台", "臺").replace(/\s/g, "");
+  const hits = current().filter(
+    (r) =>
+      ["category", "tier", "channel"].every(
+        (k) =>
+          !f.has(k) ||
+          vals(k).includes(
+            String(
+              k === "tier"
+                ? (r.tier ?? (r.system === "一般國立" ? "其他國立" : r.system))
+                : r[k as keyof Track],
+            ),
+          ),
+      ) &&
+      matches(r, vals("tag"), vals("subject"), exclude, vals("preset")) &&
+      normalize(
+        [
+          r.school,
+          r.short,
+          r.department,
+          r.category,
+          r.track,
+          r.city,
+          r.campus,
+          ...r.tags,
+          ...r.subject_tags,
+        ].join(" "),
+      ).includes(normalize(query)),
+  );
+  hits.sort((a, b) =>
+    sort.selectedIndex === 1
+      ? a.end.localeCompare(b.end)
+      : sort.selectedIndex === 2
+        ? b.seats - a.seats
+        : sort.selectedIndex === 3
+          ? (a.exam || "z").localeCompare(b.exam || "z")
+          : 0,
+  );
+  $("#total").textContent = hits.length + " 筆";
+  $("#cards").classList.toggle("tableMode", tableMode);
+  $("#applyFilter").textContent = "查看 " + hits.length + " 筆結果";
+  $("#cards").innerHTML =
+    (tableMode && hits.length
+      ? compact(hits, button)
+      : hits.map(card).join("")) ||
+    '<div class="empty">找不到符合條件的分組。<button data-clear>清除篩選</button></div>';
+  icons();
+}
+function siblings(r: Track) {
+  const others = current().filter(
+    (x) => x.school === r.school && x.id !== r.id && !saved.has(x.id),
+  );
+  return others.length
+    ? `<div class="siblings"><select aria-label="其他分組" id="other-${r.id}">${others.map((x) => `<option value="${x.id}">${esc(x.department + " " + x.track + " · " + x.channel)}</option>`).join("")}</select><button data-sibling="${r.id}">加選</button><button data-sibling="${r.id}" data-switch>切換</button></div>`
+    : "";
+}
+function plan() {
+  const tracks = selected(),
+    days = agenda(tracks);
+  const n = days.filter((d) => d.conflict).length;
+  $("#planner").innerHTML = tracks.length
+    ? `<div class="panel"><h2>${icon("calendar-clock")}考試行事曆</h2>
+ <p class="${n ? "warn" : ""}">${n ? "有 " + n + " 天可能撞期，請核對場次、考場與聯招共卷規定。" : "目前沒有同日跨組考試。"}</p>
+ ${calendar(tracks)}<details class="dayList"><summary>展開逐日考場清單</summary>${days.map((d) => `<div class="day ${d.conflict ? "warn" : ""}"><b>${roc(d.date)} ${d.conflict ? "撞期" : ""}</b><div>${d.events.map((e) => `<button data-open="${e.row.id}">${e.kind} ${esc(e.row.short + " " + e.row.department + " " + e.row.track)}</button>`).join("")}</div></div>`).join("")}
+ </details><small>只比對筆試與面試，純書審組請留意報名截止日。</small></div>
+ <h2>報考清單</h2>${tracks
+   .sort((a, b) => a.end.localeCompare(b.end))
+   .map(
+     (r) =>
+       `<section class="fav panel"><div class="entry"><button data-open="${r.id}">${esc(r.school + " " + r.department + " " + r.track)}<small>${r.channel} · ${roc(r.end)} 截止報名 · ${esc(r.route ?? "招生方式待查")} · ${roc(r.result)} 放榜${r.demo ? " · 範例" : ""}</small></button>${button(r)}</div>${siblings(r)}<textarea placeholder="新增個人備註" aria-label="${esc(r.short + r.track)}備註" maxlength="1000" data-note="${r.id}">${esc(notes.get(r.id) ?? "")}</textarea></section>`,
+   )
+   .join("")}`
+    : '<div class="empty">這個學年度還沒有追蹤分組。<button data-home>簡章查找</button></div>';
+  icons();
+}
+function refresh() {
+  $("#count").textContent = String(selected().length);
+  const n = agenda(selected()).filter((d) => d.conflict).length;
+  $("#notice").innerHTML =
+    (!persistent ? "瀏覽器無法儲存，清單僅保留至重新整理。" : "") +
+    (!planner && n
+      ? `<button data-plan class="warn">${icon("triangle-alert")} 清單有 ${n} 天可能撞期，查看行事曆</button>`
+      : "");
+  if (planner) plan();
+  else search();
+}
+const picked = new Set<string>();
+let view = "";
+function go(name: string) {
+  if (location.hash === "#" + name) render();
+  else location.hash = name;
+}
+window.addEventListener("hashchange", () => {
+  drawer(false);
+  dialog.close();
+  render();
+  window.scrollTo(0, 0);
+});
+function render() {
+  const route = location.hash.slice(1);
+  view = ["home", "explore", "updates", "analysis", "list"].includes(route)
+    ? route
+    : "home";
+  planner = view === "list";
+  $("#welcome").hidden =
+    !onboarding || !(planner || view === "home") || selected().length !== 10;
+  board = view === "updates";
+  document
+    .querySelectorAll("nav button")
+    .forEach((b) => b.classList.toggle("active", b.id === view));
+  for (const [key, page] of Object.entries({
+    dashboard: "home",
+    board: "updates",
+    analysisView: "analysis",
+    planner: "list",
+    backup: "list",
+    finder: "explore",
+  }))
+    $("#" + key).hidden = page !== view;
+  $("#heading").hidden = view === "home";
+  $("#notice").hidden = view !== "explore" && !planner;
+  $("#count").textContent = String(selected().length);
+  const title = $("nav .active").textContent?.replace(/[0-9]/g, "").trim();
+  document.title = title + "｜研途雷達 GradRadar TW";
+  if (view === "home") {
+    $("#dashboard").innerHTML = dashboard(
+      current(),
+      selected(),
+      domain,
+      Number(year.value),
+    );
+    icons();
+    return;
+  }
+  if (board) {
+    $("#heading").innerHTML =
+      '<div><h1>榜單查找</h1><p>校方通知名次不等於完成報到。未接入的分組僅提供歷年參考。</p></div><div class="search"><input type="search" aria-label="搜尋榜單" placeholder="搜尋學校、分組或管道"></div>';
+    $("#board").innerHTML =
+      boardHtml(domain, Number(year.value), esc) + histories(current());
+    const input = $<HTMLInputElement>("#heading input");
+    input.oninput = () => {
+      const norm = (s: string) =>
+        s.replaceAll("台", "臺").replace(/\s/g, "").toLowerCase();
+      const needle = norm(input.value);
+      for (const node of document.querySelectorAll<HTMLElement>(
+        ".source,.history",
+      ))
+        node.hidden = !norm(node.textContent || "").includes(needle);
+    };
+    icons();
+    return;
+  }
+  if (view === "analysis") {
+    $("#heading").innerHTML =
+      "<div><h1>校系分析</h1><p>選取一至三個分組比較。標示模擬的研究與招生統計僅供操作練習。</p></div>";
+    if (!picked.size)
+      for (const r of current()
+        .filter((r) => r.seed)
+        .slice(0, 2))
+        picked.add(r.id);
+    $("#analysisView").innerHTML = analysis(current(), picked);
+    icons();
+    return;
+  }
+
+  $("#heading").innerHTML =
+    `<div><h1>${planner ? "個人精選" : "簡章查找"}</h1><p>${current().some((r) => r.demo) ? "標示「範例」的招生資料為模擬情境，請以校方簡章為準。" : "報考前請再次核對最新招生簡章。"}</p></div>${planner ? "" : `<div class="search">${icon("search")}<input type="search" placeholder="搜尋學校、系所或關鍵字" aria-label="搜尋學校、系所或關鍵字" value="${esc(query)}"></div><button id="mobile">${icon("filter")}篩選條件</button>`}`;
+  if (!planner) {
+    $<HTMLInputElement>(".search input").oninput = (e) => {
+      query = (e.target as HTMLInputElement).value;
+      search();
+    };
+    $("#mobile").onclick = () => drawer(true);
+  }
+  refresh();
+}
+function detail(r: Track) {
+  dialog.innerHTML = `<div class="between"><b>${esc(r.school)}</b><button data-close aria-label="關閉">${icon("x")}</button></div><h2>${esc(r.department + " " + r.track)}</h2>
+ <p>${esc(r.route ?? "招生方式待查")} · ${r.year} 學年度 · ${r.channel} · ${r.system}</p><p>${esc(r.city + " " + r.campus)} · ${esc(r.category)}</p>
+ ${r.demo ? '<p class="warn">範例資料，分組、名額、考科與時程均供測試。</p>' : ""}
+ <div class="tags">${tagsHtml(r)}</div>
+ <dl>${[
+   ["招生名額", `一般生 ${r.seats} 名、在職生 ${r.working} 名`],
+   ["評分方式", `書審 ${r.review}%、面試 ${r.oral}%、筆試 ${r.written}%`],
+   ["考科", r.subject_tags.join("、") || "免筆試，含面試"],
+   ["報名期間", roc(r.start) + " 至 " + roc(r.end)],
+   ["筆試", r.exam ? roc(r.exam) : "無"],
+   ["面試", r.interview ? roc(r.interview) : "無"],
+   ["放榜", roc(r.result)],
+   [
+     "遞補參考",
+     r.history.map((h) => h.year + " 學年度至備取 " + h.rank).join("、") ||
+       "無資料",
+   ],
+ ]
+   .map(([k, v]) => "<dt>" + k + "</dt><dd>" + v + "</dd>")
+   .join("")}</dl><h3>研究領域分布</h3>${ring(r)}${profile(r)}
+ <div class="between"><a href="${esc(r.source)}" target="_blank" rel="noopener noreferrer">校方網站 ${icon("external-link")}</a><button class="primary" data-save="${r.id}">${saved.has(r.id) ? "取消追蹤" : "加入清單"}</button></div>`;
+  icons();
+  dialog.showModal();
+  dialog.scrollTop = 0;
+}
+function clear() {
+  form.reset();
+  query = "";
+  sort.selectedIndex = 0;
+  render();
+}
+/* 介面偏好只存在本機 */
+const pref = storageKey + ":display";
+let tableMode = false,
+  dark = false;
+try {
+  const ui = JSON.parse(localStorage.getItem(pref) || "{}");
+  dark = ui.dark === true;
+  tableMode = ui.tableMode === true;
+} catch {
+  /* 儲存停用時使用預設值 */
+}
+function display() {
+  document.documentElement.classList.toggle("dark", dark);
+  $("#theme").innerHTML = icon(dark ? "sun" : "moon");
+  $("#theme").setAttribute(
+    "aria-label",
+    dark ? "切換亮色模式" : "切換深色模式",
+  );
+  $("#gridMode").setAttribute("aria-pressed", String(!tableMode));
+  $("#tableMode").setAttribute("aria-pressed", String(tableMode));
+  try {
+    localStorage.setItem(pref, JSON.stringify({ dark, tableMode }));
+  } catch {
+    /* 仍可在本頁切換 */
+  }
+  icons();
+}
+display();
+$("#theme").onclick = () => {
+  dark = !dark;
+  display();
+};
+$("#welcome button").onclick = () => {
+  onboarding = false;
+  $("#welcome").hidden = true;
+};
+$("#gridMode").onclick = () => {
+  tableMode = false;
+  display();
+  search();
+};
+$("#tableMode").onclick = () => {
+  tableMode = true;
+  display();
+  search();
+};
+for (const set of form.querySelectorAll("fieldset")) {
+  const legend = set.querySelector("legend")!;
+  const wrap = document.createElement("details");
+  wrap.open = true;
+  const title = document.createElement("summary");
+  title.textContent = legend.textContent;
+  legend.remove();
+  wrap.append(title, set);
+  form.append(wrap);
+}
+function drawer(open: boolean) {
+  const aside = $("aside");
+  const was = aside.classList.contains("show");
+  aside.classList.toggle("show", open);
+  $("#shade").hidden = !open;
+  document.body.classList.toggle("locked", open);
+  for (const el of document.querySelectorAll<HTMLElement>(
+    "header,#notice,#heading,#finder>div:not(#shade)",
+  ))
+    el.inert = open;
+  if (open) $("#reset").focus();
+  else if (was) document.getElementById("mobile")?.focus();
+}
+$("#applyFilter").onclick = $("#shade").onclick = () => drawer(false);
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape" && $("aside").classList.contains("show"))
+    drawer(false);
+});
+matchMedia("(max-width:740px)").onchange = () => drawer(false);
+
+$("#reset").onclick = clear;
+form.onchange = search;
+sort.onchange = search;
+year.onchange = () => {
+  picked.clear();
+  persist();
+  render();
+};
+document.addEventListener("input", (e) => {
+  const t = e.target as HTMLTextAreaElement;
+  if (t.dataset.note) {
+    if (t.value) notes.set(t.dataset.note, t.value);
+    else notes.delete(t.dataset.note);
+    persist();
+    if (!persistent) $("#feedback").textContent = "無法儲存，請先匯出設定。";
+  }
+});
+document.addEventListener("change", (e) => {
+  const t = e.target as HTMLInputElement;
+  const id = t.dataset.pick;
+  if (id) {
+    if (t.checked && picked.size < 3) picked.add(id);
+    else picked.delete(id);
+    $("#analysisView").innerHTML = analysis(current(), picked);
+    $<HTMLDetailsElement>(".choose").open = true;
+  }
+});
+document.addEventListener("click", (e) => {
+  const b = (e.target as Element).closest("button");
+  if (!b) return;
+  const d = b.dataset;
+  if (d.domain && catalog[d.domain]?.enabled) {
+    const url = new URL(location.href);
+    url.searchParams.set("domain", d.domain);
+    location.assign(url);
+    return;
+  }
+  if (b.closest("nav")) {
+    go(b.id);
+    return;
+  }
+  if (d.select) {
+    saved.add(d.select);
+    persist();
+  }
+  if (d.go) {
+    go(d.go);
+    return;
+  }
+  if ("more" in d) {
+    document
+      .querySelectorAll<HTMLElement>(".event[hidden]")
+      .forEach((el) => (el.hidden = false));
+    b.remove();
+    return;
+  }
+  if ("home" in d) {
+    go("explore");
+    return;
+  }
+  if ("plan" in d) {
+    go("list");
+    return;
+  }
+  if ("clear" in d) clear();
+  if (b.id === "emptyList" || b.id === "resetList") {
+    const restore = b.id === "resetList";
+    if (
+      !confirm(
+        restore
+          ? "以本年度預設精選取代目前清單？原有備註會保留。"
+          : "清空本年度精選？原有備註會保留。",
+      )
+    )
+      return;
+    for (const r of current()) {
+      saved.delete(r.id);
+      if (restore && r.seed) saved.add(r.id);
+    }
+    persist();
+    render();
+    return;
+  }
+  if (d.compare) {
+    picked.clear();
+    picked.add(d.compare);
+    go("analysis");
+    return;
+  }
+  if (d.sibling) {
+    const choice = $<HTMLSelectElement>("#other-" + d.sibling);
+    if (choice.value) {
+      if ("switch" in d) saved.delete(d.sibling);
+      saved.add(choice.value);
+      persist();
+      render();
+    }
+    return;
+  }
+  const r = rows.find((r) => r.id === (d.open || d.save));
+  if ("close" in d) dialog.close();
+  if (r && d.open) detail(r);
+  if (r && d.save) {
+    onboarding = false;
+    if (saved.has(r.id)) saved.delete(r.id);
+    else saved.add(r.id);
+    persist();
+    dialog.close();
+    render();
+  }
+});
+render();
+
+void loadBoard(domain).then((extra) => {
+  for (const y of extra)
+    if (!years.includes(y)) {
+      years.push(y);
+      year.add(new Option(y + " 學年度", String(y)));
+    }
+  if (board || view === "home") render();
+});

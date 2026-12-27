@@ -1,0 +1,5205 @@
+[
+  {
+    "domain": "eecs",
+    "insights": {
+      "reviewed_on": "2026-12-28",
+      "cross_background_friendly": "medium",
+      "rating_basis": "example",
+      "review_focus_tags": [
+        "專題與 GitHub 實作",
+        "實驗設計",
+        "核心課程成績"
+      ],
+      "community_rumor_summary": "面談時可先問選題方式與論文發表要求；非本科生另需核對補修規定，並備妥原修課綱申請免修。",
+      "community_sources": [
+        {
+          "label": "資工推甄經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/259912262"
+        },
+        {
+          "label": "臺大補修規定",
+          "url": "https://www.csie.ntu.edu.tw/en/more_announcement/%E7%A2%A9%E5%A3%AB%E7%8F%AD%E9%9D%9E%E6%9C%AC%E7%A7%91%E7%B3%BB%E8%A3%9C%E4%BF%AE%E5%AD%B8%E7%A7%91%E7%9B%B8%E9%97%9C%E8%A6%8F%E5%AE%9A-89496588"
+        },
+        {
+          "label": "PTT 臺大訪談",
+          "url": "https://www.ptt.cc/bbs/graduate/M.1646817064.A.E46.html"
+        }
+      ],
+      "lab_resource_tags": [
+        "數位邏輯實驗室",
+        "工作站教室"
+      ],
+      "lab_source": "https://www.csie.ntu.edu.tw/zh_tw/Admission/Announcement12/%E5%B8%B8%E8%A6%8B%E5%95%8F%E9%A1%8C%E7%AD%94%E8%A9%A2-24791366",
+      "top_job_roles": [
+        "系統軟體工程師",
+        "嵌入式工程師"
+      ],
+      "job_source": "https://guide.104.com.tw/career/",
+      "career_track_ratio": {
+        "scope": "external",
+        "population": "東華大學資工系｜已就業碩士畢業生的領域分布，校方未標明調查年度",
+        "source": "https://www.csie.ndhu.edu.tw/alumni/%E5%B0%B1%E6%A5%AD%E6%83%85%E5%BD%A2/",
+        "values": [
+          {
+            "label": "資訊科技",
+            "percent": 64
+          },
+          {
+            "label": "工程與科學",
+            "percent": 23
+          },
+          {
+            "label": "製造相關",
+            "percent": 4
+          },
+          {
+            "label": "其他",
+            "percent": 9
+          }
+        ]
+      },
+      "dcard_search_url": "https://www.dcard.tw/search?query=%E5%8F%B0%E5%A4%A7%E8%B3%87%E5%B7%A5+%E6%89%BE%E6%95%99%E6%8E%88"
+    },
+    "tier": "頂大",
+    "seed": true,
+    "route": "單招",
+    "stats": [
+      {
+        "year": 113,
+        "applied": 125,
+        "admitted": 35
+      },
+      {
+        "year": 114,
+        "applied": 156,
+        "admitted": 36
+      },
+      {
+        "year": 115,
+        "applied": 187,
+        "admitted": 37
+      }
+    ],
+    "labs": [
+      {
+        "tag": "AI/機器學習",
+        "count": 2
+      },
+      {
+        "tag": "系統軟體",
+        "count": 7
+      }
+    ],
+    "id": "116-1",
+    "year": 116,
+    "school": "國立臺灣大學",
+    "short": "臺大",
+    "system": "一般國立",
+    "city": "臺北市",
+    "campus": "校總區",
+    "department": "資訊工程學系",
+    "category": "資工類",
+    "track": "甲組",
+    "channel": "一般考試入學",
+    "seats": 35,
+    "working": 2,
+    "review": 20,
+    "oral": 0,
+    "written": 80,
+    "subject_tags": [
+      "資料結構與演算法",
+      "作業系統",
+      "計算機組織/結構",
+      "線性代數",
+      "離散數學"
+    ],
+    "tags": [
+      "AI/機器學習",
+      "系統軟體"
+    ],
+    "start": "2026-12-01",
+    "end": "2026-12-12",
+    "exam": "2027-02-05",
+    "interview": null,
+    "result": "2027-03-12",
+    "history": [
+      {
+        "year": 115,
+        "rank": 5
+      },
+      {
+        "year": 114,
+        "rank": 8
+      }
+    ],
+    "demo": true,
+    "source": "https://www.aca.ntu.edu.tw"
+  },
+  {
+    "domain": "eecs",
+    "insights": {
+      "reviewed_on": "2026-12-28",
+      "cross_background_friendly": "medium",
+      "rating_basis": "example",
+      "review_focus_tags": [
+        "專題與 GitHub 實作",
+        "實驗設計",
+        "核心課程成績"
+      ],
+      "community_rumor_summary": "偏軟體的電機組別也可能需要硬體基礎，請先向指導老師確認實作平台與先修。",
+      "community_sources": [
+        {
+          "label": "資工推甄經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/259912262"
+        },
+        {
+          "label": "跨校申請經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/240634119"
+        },
+        {
+          "label": "PTT 電類面談",
+          "url": "https://www.ptt.cc/bbs/graduate/M.1669300738.A.8D4.html"
+        }
+      ],
+      "lab_resource_tags": [
+        "大數據與雲端運算",
+        "嵌入式系統研究"
+      ],
+      "lab_source": "https://iece.dee.nycu.edu.tw/pages.php?locale=tw&pa=about_research",
+      "top_job_roles": [
+        "機器學習工程師",
+        "系統工程師"
+      ],
+      "job_source": "https://guide.104.com.tw/career/",
+      "career_track_ratio": {
+        "scope": "external",
+        "population": "東華大學資工系｜已就業碩士畢業生的領域分布，校方未標明調查年度",
+        "source": "https://www.csie.ndhu.edu.tw/alumni/%E5%B0%B1%E6%A5%AD%E6%83%85%E5%BD%A2/",
+        "values": [
+          {
+            "label": "資訊科技",
+            "percent": 64
+          },
+          {
+            "label": "工程與科學",
+            "percent": 23
+          },
+          {
+            "label": "製造相關",
+            "percent": 4
+          },
+          {
+            "label": "其他",
+            "percent": 9
+          }
+        ]
+      },
+      "dcard_search_url": "https://www.dcard.tw/search?query=%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7%E9%9B%BB%E6%A9%9F%E5%B7%A5%E7%A8%8B%E6%89%80+%E4%B9%99%E7%B5%84+%E6%89%BE%E6%95%99%E6%8E%88"
+    },
+    "tier": "頂大",
+    "route": "單招",
+    "stats": [
+      {
+        "year": 113,
+        "applied": 168,
+        "admitted": 25
+      },
+      {
+        "year": 114,
+        "applied": 199,
+        "admitted": 26
+      },
+      {
+        "year": 115,
+        "applied": 230,
+        "admitted": 27
+      }
+    ],
+    "labs": [
+      {
+        "tag": "AI/機器學習",
+        "count": 5
+      },
+      {
+        "tag": "系統軟體",
+        "count": 10
+      }
+    ],
+    "id": "116-2",
+    "year": 116,
+    "school": "國立陽明交通大學",
+    "short": "陽明交大",
+    "system": "一般國立",
+    "city": "新竹市",
+    "campus": "光復校區",
+    "department": "電機工程研究所",
+    "category": "電機類",
+    "track": "乙組",
+    "channel": "一般考試入學",
+    "seats": 24,
+    "working": 0,
+    "review": 20,
+    "oral": 0,
+    "written": 80,
+    "subject_tags": [
+      "資料結構與演算法",
+      "作業系統",
+      "計算機組織/結構",
+      "線性代數"
+    ],
+    "tags": [
+      "AI/機器學習",
+      "系統軟體"
+    ],
+    "start": "2026-12-01",
+    "end": "2026-12-13",
+    "exam": "2027-02-05",
+    "interview": null,
+    "result": "2027-03-12",
+    "history": [
+      {
+        "year": 115,
+        "rank": 6
+      },
+      {
+        "year": 114,
+        "rank": 9
+      }
+    ],
+    "demo": true,
+    "source": "https://iece.dee.nycu.edu.tw/pages.php?locale=tw&pa=about_research"
+  },
+  {
+    "domain": "eecs",
+    "insights": {
+      "reviewed_on": "2026-12-28",
+      "cross_background_friendly": "medium",
+      "rating_basis": "example",
+      "review_focus_tags": [
+        "資安實作",
+        "競賽解題紀錄",
+        "核心課程成績"
+      ],
+      "community_rumor_summary": "跨考可用合法競賽或專題報告說明威脅模型和修補思路，並確認實驗環境的使用規範。",
+      "community_sources": [
+        {
+          "label": "資工推甄經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/259912262"
+        },
+        {
+          "label": "跨校申請經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/240634119"
+        },
+        {
+          "label": "PTT 跨考訪談",
+          "url": "https://www.ptt.cc/bbs/graduate/M.1553154188.A.826.html"
+        }
+      ],
+      "lab_resource_tags": [
+        "攻防技術研究",
+        "網路安全研究"
+      ],
+      "lab_source": "https://apply.nthu.edu.tw/tw/department/72-information-security",
+      "top_job_roles": [
+        "資安工程師",
+        "資安分析師"
+      ],
+      "job_source": "https://guide.104.com.tw/career/",
+      "career_track_ratio": {
+        "scope": "external",
+        "population": "東華大學資工系｜已就業碩士畢業生的領域分布，校方未標明調查年度",
+        "source": "https://www.csie.ndhu.edu.tw/alumni/%E5%B0%B1%E6%A5%AD%E6%83%85%E5%BD%A2/",
+        "values": [
+          {
+            "label": "資訊科技",
+            "percent": 64
+          },
+          {
+            "label": "工程與科學",
+            "percent": 23
+          },
+          {
+            "label": "製造相關",
+            "percent": 4
+          },
+          {
+            "label": "其他",
+            "percent": 9
+          }
+        ]
+      },
+      "dcard_search_url": "https://www.dcard.tw/search?query=%E6%B8%85%E5%A4%A7%E8%B3%87%E8%A8%8A%E5%AE%89%E5%85%A8%E6%89%80+%E6%89%BE%E6%95%99%E6%8E%88"
+    },
+    "tier": "頂大",
+    "route": "單招",
+    "stats": [
+      {
+        "year": 113,
+        "applied": 211,
+        "admitted": 18
+      },
+      {
+        "year": 114,
+        "applied": 242,
+        "admitted": 19
+      },
+      {
+        "year": 115,
+        "applied": 273,
+        "admitted": 20
+      }
+    ],
+    "labs": [
+      {
+        "tag": "資訊安全/網路安全",
+        "count": 8
+      },
+      {
+        "tag": "通訊網路",
+        "count": 4
+      }
+    ],
+    "id": "116-3",
+    "year": 116,
+    "school": "國立清華大學",
+    "short": "清大",
+    "system": "一般國立",
+    "city": "新竹市",
+    "campus": "校本部",
+    "department": "資訊安全研究所",
+    "category": "獨立資安類",
+    "track": "一般組",
+    "channel": "一般考試入學",
+    "seats": 16,
+    "working": 0,
+    "review": 20,
+    "oral": 0,
+    "written": 80,
+    "subject_tags": [
+      "資料結構與演算法",
+      "作業系統",
+      "計算機網路/資安"
+    ],
+    "tags": [
+      "資訊安全/網路安全",
+      "通訊網路"
+    ],
+    "start": "2026-12-01",
+    "end": "2026-12-14",
+    "exam": "2027-02-06",
+    "interview": null,
+    "result": "2027-03-12",
+    "history": [
+      {
+        "year": 115,
+        "rank": 7
+      },
+      {
+        "year": 114,
+        "rank": 10
+      }
+    ],
+    "demo": true,
+    "source": "https://eecs.site.nthu.edu.tw/p/412-1005-154.php?Lang=zh-tw"
+  },
+  {
+    "domain": "eecs",
+    "insights": {
+      "reviewed_on": "2026-12-28",
+      "cross_background_friendly": "medium",
+      "rating_basis": "example",
+      "review_focus_tags": [
+        "專題與 GitHub 實作",
+        "實驗設計",
+        "核心課程成績"
+      ],
+      "community_rumor_summary": "比較嵌入式或神經運算實驗室時，先問能否自訂題目，再確認實驗設備的使用時段。",
+      "community_sources": [
+        {
+          "label": "資工推甄經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/259912262"
+        },
+        {
+          "label": "實驗室面談經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/260980101"
+        },
+        {
+          "label": "PTT 跨考訪談",
+          "url": "https://www.ptt.cc/bbs/graduate/M.1553154188.A.826.html"
+        }
+      ],
+      "lab_resource_tags": [
+        "聯網嵌入式實驗室",
+        "神經運算研究"
+      ],
+      "lab_source": "https://www.csie.ncku.edu.tw/zh-hant/research/lab",
+      "top_job_roles": [
+        "嵌入式工程師",
+        "演算法工程師"
+      ],
+      "job_source": "https://guide.104.com.tw/career/",
+      "career_track_ratio": {
+        "scope": "external",
+        "population": "東華大學資工系｜已就業碩士畢業生的領域分布，校方未標明調查年度",
+        "source": "https://www.csie.ndhu.edu.tw/alumni/%E5%B0%B1%E6%A5%AD%E6%83%85%E5%BD%A2/",
+        "values": [
+          {
+            "label": "資訊科技",
+            "percent": 64
+          },
+          {
+            "label": "工程與科學",
+            "percent": 23
+          },
+          {
+            "label": "製造相關",
+            "percent": 4
+          },
+          {
+            "label": "其他",
+            "percent": 9
+          }
+        ]
+      },
+      "dcard_search_url": "https://www.dcard.tw/search?query=%E6%88%90%E5%A4%A7%E8%B3%87%E5%B7%A5+%E6%89%BE%E6%95%99%E6%8E%88"
+    },
+    "tier": "頂大",
+    "route": "單招",
+    "stats": [
+      {
+        "year": 113,
+        "applied": 254,
+        "admitted": 45
+      },
+      {
+        "year": 114,
+        "applied": 285,
+        "admitted": 46
+      },
+      {
+        "year": 115,
+        "applied": 316,
+        "admitted": 47
+      }
+    ],
+    "labs": [
+      {
+        "tag": "AI/機器學習",
+        "count": 2
+      },
+      {
+        "tag": "系統軟體",
+        "count": 7
+      },
+      {
+        "tag": "通訊網路",
+        "count": 3
+      }
+    ],
+    "id": "116-4",
+    "year": 116,
+    "school": "國立成功大學",
+    "short": "成大",
+    "system": "一般國立",
+    "city": "臺南市",
+    "campus": "成功校區",
+    "department": "資訊工程學系",
+    "category": "資工類",
+    "track": "一般組",
+    "channel": "一般考試入學",
+    "seats": 42,
+    "working": 2,
+    "review": 20,
+    "oral": 0,
+    "written": 80,
+    "subject_tags": [
+      "資料結構與演算法",
+      "作業系統",
+      "計算機組織/結構",
+      "線性代數",
+      "離散數學"
+    ],
+    "tags": [
+      "AI/機器學習",
+      "系統軟體",
+      "通訊網路"
+    ],
+    "start": "2026-12-01",
+    "end": "2026-12-15",
+    "exam": "2027-02-07",
+    "interview": null,
+    "result": "2027-03-12",
+    "history": [
+      {
+        "year": 115,
+        "rank": 8
+      },
+      {
+        "year": 114,
+        "rank": 11
+      }
+    ],
+    "demo": true,
+    "source": "https://www.csie.ncku.edu.tw"
+  },
+  {
+    "domain": "eecs",
+    "insights": {
+      "reviewed_on": "2026-12-28",
+      "cross_background_friendly": "medium",
+      "rating_basis": "example",
+      "review_focus_tags": [
+        "電路設計專題",
+        "驗證與競賽紀錄",
+        "核心課程成績"
+      ],
+      "community_rumor_summary": "面談可先確認設計工具授權與晶片驗證時程，評估是否符合論文規劃。",
+      "community_sources": [
+        {
+          "label": "資工推甄經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/259912262"
+        },
+        {
+          "label": "跨校申請經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/240634119"
+        },
+        {
+          "label": "PTT 電類面談",
+          "url": "https://www.ptt.cc/bbs/graduate/M.1669300738.A.8D4.html"
+        }
+      ],
+      "lab_resource_tags": [
+        "積體電路設計",
+        "感測器研究"
+      ],
+      "lab_source": "https://iece.dee.nycu.edu.tw/pages.php?locale=tw&pa=about_research",
+      "top_job_roles": [
+        "數位 IC 設計工程師",
+        "IC 驗證工程師"
+      ],
+      "job_source": "https://guide.104.com.tw/career/",
+      "career_track_ratio": {
+        "scope": "external",
+        "population": "東華大學資工系｜已就業碩士畢業生的領域分布，校方未標明調查年度",
+        "source": "https://www.csie.ndhu.edu.tw/alumni/%E5%B0%B1%E6%A5%AD%E6%83%85%E5%BD%A2/",
+        "values": [
+          {
+            "label": "資訊科技",
+            "percent": 64
+          },
+          {
+            "label": "工程與科學",
+            "percent": 23
+          },
+          {
+            "label": "製造相關",
+            "percent": 4
+          },
+          {
+            "label": "其他",
+            "percent": 9
+          }
+        ]
+      },
+      "dcard_search_url": "https://www.dcard.tw/search?query=%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7%E9%9B%BB%E6%A9%9F%E5%B7%A5%E7%A8%8B%E6%89%80+%E6%89%BE%E6%95%99%E6%8E%88"
+    },
+    "tier": "頂大",
+    "route": "單招",
+    "stats": [
+      {
+        "year": 113,
+        "applied": 297,
+        "admitted": 22
+      },
+      {
+        "year": 114,
+        "applied": 328,
+        "admitted": 23
+      },
+      {
+        "year": 115,
+        "applied": 359,
+        "admitted": 24
+      }
+    ],
+    "labs": [
+      {
+        "tag": "數位IC/FPGA",
+        "count": 5
+      },
+      {
+        "tag": "系統軟體",
+        "count": 10
+      }
+    ],
+    "id": "116-5",
+    "year": 116,
+    "school": "國立陽明交通大學",
+    "short": "陽明交大",
+    "system": "一般國立",
+    "city": "新竹市",
+    "campus": "光復校區",
+    "department": "電機工程研究所",
+    "category": "電機類",
+    "track": "甲組",
+    "channel": "一般考試入學",
+    "seats": 18,
+    "working": 0,
+    "review": 20,
+    "oral": 0,
+    "written": 80,
+    "subject_tags": [
+      "電子學",
+      "工程數學"
+    ],
+    "tags": [
+      "數位IC/FPGA",
+      "系統軟體"
+    ],
+    "start": "2026-12-01",
+    "end": "2026-12-16",
+    "exam": "2027-02-08",
+    "interview": null,
+    "result": "2027-03-12",
+    "history": [
+      {
+        "year": 115,
+        "rank": 9
+      },
+      {
+        "year": 114,
+        "rank": 12
+      }
+    ],
+    "demo": true,
+    "source": "https://iece.dee.nycu.edu.tw/pages.php?locale=tw&pa=about_research"
+  },
+  {
+    "domain": "eecs",
+    "insights": {
+      "reviewed_on": "2026-12-28",
+      "cross_background_friendly": "low",
+      "rating_basis": "example",
+      "review_focus_tags": [
+        "資安實作",
+        "競賽解題紀錄",
+        "在校系排"
+      ],
+      "community_rumor_summary": "先確認題目偏向網路安全或模型安全，再準備能說明實驗設計與限制的報告。",
+      "community_sources": [
+        {
+          "label": "資工推甄經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/259912262"
+        },
+        {
+          "label": "跨校申請經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/240634119"
+        },
+        {
+          "label": "PTT 電類面談",
+          "url": "https://www.ptt.cc/bbs/graduate/M.1669300738.A.8D4.html"
+        }
+      ],
+      "lab_resource_tags": [
+        "人工智慧與資訊安全研究室"
+      ],
+      "lab_source": "https://nmlab.ntu.edu.tw/",
+      "top_job_roles": [
+        "資安工程師",
+        "機器學習工程師"
+      ],
+      "job_source": "https://guide.104.com.tw/career/",
+      "career_track_ratio": {
+        "scope": "external",
+        "population": "東華大學資工系｜已就業碩士畢業生的領域分布，校方未標明調查年度",
+        "source": "https://www.csie.ndhu.edu.tw/alumni/%E5%B0%B1%E6%A5%AD%E6%83%85%E5%BD%A2/",
+        "values": [
+          {
+            "label": "資訊科技",
+            "percent": 64
+          },
+          {
+            "label": "工程與科學",
+            "percent": 23
+          },
+          {
+            "label": "製造相關",
+            "percent": 4
+          },
+          {
+            "label": "其他",
+            "percent": 9
+          }
+        ]
+      },
+      "dcard_search_url": "https://www.dcard.tw/search?query=%E5%8F%B0%E5%A4%A7%E9%9B%BB%E6%A9%9F%E5%B7%A5%E7%A8%8B%E5%AD%B8%E7%B3%BB+%E8%B3%87%E8%A8%8A%E5%AE%89%E5%85%A8%E7%B5%84+%E6%8E%A8%E7%94%84"
+    },
+    "tier": "頂大",
+    "route": "單招",
+    "stats": [
+      {
+        "year": 113,
+        "applied": 340,
+        "admitted": 17
+      },
+      {
+        "year": 114,
+        "applied": 371,
+        "admitted": 18
+      },
+      {
+        "year": 115,
+        "applied": 402,
+        "admitted": 12
+      }
+    ],
+    "labs": [
+      {
+        "tag": "資訊安全/網路安全",
+        "count": 8
+      },
+      {
+        "tag": "系統軟體",
+        "count": 4
+      }
+    ],
+    "id": "116-6",
+    "year": 116,
+    "school": "國立臺灣大學",
+    "short": "臺大",
+    "system": "一般國立",
+    "city": "臺北市",
+    "campus": "校總區",
+    "department": "電機工程學系",
+    "category": "電機類",
+    "track": "資訊安全組",
+    "channel": "甄試入學",
+    "seats": 12,
+    "working": 0,
+    "review": 100,
+    "oral": 0,
+    "written": 0,
+    "subject_tags": [
+      "純書審免筆試"
+    ],
+    "tags": [
+      "資訊安全/網路安全",
+      "系統軟體"
+    ],
+    "start": "2026-10-01",
+    "end": "2026-10-08",
+    "exam": null,
+    "interview": null,
+    "result": "2026-11-22",
+    "history": [
+      {
+        "year": 115,
+        "rank": 10
+      },
+      {
+        "year": 114,
+        "rank": 13
+      }
+    ],
+    "demo": true,
+    "source": "https://www.aca.ntu.edu.tw"
+  },
+  {
+    "domain": "eecs",
+    "insights": {
+      "reviewed_on": "2026-12-28",
+      "cross_background_friendly": "medium",
+      "rating_basis": "example",
+      "review_focus_tags": [
+        "專題與 GitHub 實作",
+        "實驗設計",
+        "核心課程成績"
+      ],
+      "community_rumor_summary": "備取期間可先詢問實驗室收生時程，說明仍在等待其他校結果，並確認補修安排。",
+      "community_sources": [
+        {
+          "label": "資工推甄經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/259912262"
+        },
+        {
+          "label": "跨校申請經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/240634119"
+        },
+        {
+          "label": "PTT 備取選校",
+          "url": "https://www.ptt.cc/bbs/graduate/M.1607930143.A.243.html"
+        }
+      ],
+      "lab_resource_tags": [
+        "電腦視覺研究",
+        "網路與邊緣運算"
+      ],
+      "lab_source": "https://www.csie.ncu.edu.tw/p/412-1013-1901.php?Lang=zh-tw",
+      "top_job_roles": [
+        "電腦視覺工程師",
+        "後端工程師"
+      ],
+      "job_source": "https://guide.104.com.tw/career/",
+      "career_track_ratio": {
+        "scope": "external",
+        "population": "東華大學資工系｜已就業碩士畢業生的領域分布，校方未標明調查年度",
+        "source": "https://www.csie.ndhu.edu.tw/alumni/%E5%B0%B1%E6%A5%AD%E6%83%85%E5%BD%A2/",
+        "values": [
+          {
+            "label": "資訊科技",
+            "percent": 64
+          },
+          {
+            "label": "工程與科學",
+            "percent": 23
+          },
+          {
+            "label": "製造相關",
+            "percent": 4
+          },
+          {
+            "label": "其他",
+            "percent": 9
+          }
+        ]
+      },
+      "dcard_search_url": "https://www.dcard.tw/search?query=%E4%B8%AD%E5%A4%AE%E8%B3%87%E5%B7%A5+%E8%BB%9F%E9%AB%94%E5%B7%A5%E7%A8%8B%E7%B5%84+%E6%89%BE%E6%95%99%E6%8E%88"
+    },
+    "tier": "中字輩",
+    "route": "單招",
+    "stats": [
+      {
+        "year": 113,
+        "applied": 383,
+        "admitted": 27
+      },
+      {
+        "year": 114,
+        "applied": 414,
+        "admitted": 21
+      },
+      {
+        "year": 115,
+        "applied": 445,
+        "admitted": 22
+      }
+    ],
+    "labs": [
+      {
+        "tag": "系統軟體",
+        "count": 2
+      },
+      {
+        "tag": "AI/機器學習",
+        "count": 7
+      }
+    ],
+    "id": "116-7",
+    "year": 116,
+    "school": "國立中央大學",
+    "short": "中央",
+    "system": "一般國立",
+    "city": "桃園市",
+    "campus": "中壢校區",
+    "department": "資訊工程學系",
+    "category": "資工類",
+    "track": "軟體工程組",
+    "channel": "一般考試入學",
+    "seats": 21,
+    "working": 2,
+    "review": 20,
+    "oral": 0,
+    "written": 80,
+    "subject_tags": [
+      "資料結構與演算法",
+      "作業系統",
+      "離散數學"
+    ],
+    "tags": [
+      "系統軟體",
+      "AI/機器學習"
+    ],
+    "start": "2026-12-01",
+    "end": "2026-12-18",
+    "exam": "2027-02-06",
+    "interview": null,
+    "result": "2027-03-12",
+    "history": [
+      {
+        "year": 115,
+        "rank": 11
+      },
+      {
+        "year": 114,
+        "rank": 14
+      }
+    ],
+    "demo": true,
+    "source": "https://www.ncu.edu.tw"
+  },
+  {
+    "domain": "eecs",
+    "insights": {
+      "reviewed_on": "2026-12-28",
+      "cross_background_friendly": "medium",
+      "rating_basis": "example",
+      "review_focus_tags": [
+        "資安實作",
+        "競賽解題紀錄",
+        "核心課程成績"
+      ],
+      "community_rumor_summary": "聯絡教授時先說明通訊或程式背景，詢問模擬、實機驗證與數學先修的比例。",
+      "community_sources": [
+        {
+          "label": "資工推甄經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/259912262"
+        },
+        {
+          "label": "跨校申請經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/240634119"
+        },
+        {
+          "label": "PTT 電類面談",
+          "url": "https://www.ptt.cc/bbs/graduate/M.1669300738.A.8D4.html"
+        }
+      ],
+      "lab_resource_tags": [
+        "寬頻網路研究",
+        "行動通訊研究"
+      ],
+      "lab_source": "https://ee.ccu.edu.tw/var/file/97/1097/img/415113795.pdf#page=35",
+      "top_job_roles": [
+        "通訊研發工程師",
+        "網路工程師"
+      ],
+      "job_source": "https://guide.104.com.tw/career/",
+      "career_track_ratio": {
+        "scope": "external",
+        "population": "東華大學資工系｜已就業碩士畢業生的領域分布，校方未標明調查年度",
+        "source": "https://www.csie.ndhu.edu.tw/alumni/%E5%B0%B1%E6%A5%AD%E6%83%85%E5%BD%A2/",
+        "values": [
+          {
+            "label": "資訊科技",
+            "percent": 64
+          },
+          {
+            "label": "工程與科學",
+            "percent": 23
+          },
+          {
+            "label": "製造相關",
+            "percent": 4
+          },
+          {
+            "label": "其他",
+            "percent": 9
+          }
+        ]
+      },
+      "dcard_search_url": "https://www.dcard.tw/search?query=%E4%B8%AD%E6%AD%A3%E9%9B%BB%E6%A9%9F%E5%B7%A5%E7%A8%8B%E5%AD%B8%E7%B3%BB+%E8%B3%87%E9%80%9A%E7%B5%84+%E6%89%BE%E6%95%99%E6%8E%88"
+    },
+    "tier": "中字輩",
+    "route": "單招",
+    "stats": [
+      {
+        "year": 113,
+        "applied": 426,
+        "admitted": 20
+      },
+      {
+        "year": 114,
+        "applied": 457,
+        "admitted": 21
+      },
+      {
+        "year": 115,
+        "applied": 488,
+        "admitted": 22
+      }
+    ],
+    "labs": [
+      {
+        "tag": "通訊網路",
+        "count": 5
+      },
+      {
+        "tag": "資訊安全/網路安全",
+        "count": 10
+      }
+    ],
+    "id": "116-8",
+    "year": 116,
+    "school": "國立中正大學",
+    "short": "中正",
+    "system": "一般國立",
+    "city": "嘉義縣",
+    "campus": "民雄校區",
+    "department": "電機工程學系",
+    "category": "電機類",
+    "track": "資通組",
+    "channel": "一般考試入學",
+    "seats": 20,
+    "working": 0,
+    "review": 20,
+    "oral": 0,
+    "written": 80,
+    "subject_tags": [
+      "線性代數",
+      "工程數學"
+    ],
+    "tags": [
+      "通訊網路",
+      "資訊安全/網路安全"
+    ],
+    "start": "2026-12-01",
+    "end": "2026-12-19",
+    "exam": "2027-02-09",
+    "interview": null,
+    "result": "2027-03-12",
+    "history": [
+      {
+        "year": 115,
+        "rank": 12
+      },
+      {
+        "year": 114,
+        "rank": 15
+      }
+    ],
+    "demo": true,
+    "source": "https://www.ccu.edu.tw"
+  },
+  {
+    "domain": "eecs",
+    "insights": {
+      "reviewed_on": "2026-12-28",
+      "cross_background_friendly": "high",
+      "rating_basis": "example",
+      "review_focus_tags": [
+        "資安實作",
+        "競賽解題紀錄",
+        "專題口試"
+      ],
+      "community_rumor_summary": "跨領域申請案例常列出原系成績、程式能力與專題，應分開交代個人實作貢獻和團隊成果。",
+      "community_sources": [
+        {
+          "label": "資工推甄經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/259912262"
+        },
+        {
+          "label": "跨考個案",
+          "url": "https://www.dcard.tw/f/graduate_school/p/254657121"
+        },
+        {
+          "label": "PTT 跨考訪談",
+          "url": "https://www.ptt.cc/bbs/graduate/M.1553154188.A.826.html"
+        }
+      ],
+      "lab_resource_tags": [
+        "軟硬體產學合作",
+        "嵌入式系統研究"
+      ],
+      "lab_source": "https://hs.nsysu.edu.tw/p/405-1078-226791%2Cc20361.php?Lang=zh-tw",
+      "top_job_roles": [
+        "韌體工程師",
+        "網路工程師"
+      ],
+      "job_source": "https://guide.104.com.tw/career/",
+      "career_track_ratio": {
+        "scope": "external",
+        "population": "東華大學資工系｜已就業碩士畢業生的領域分布，校方未標明調查年度",
+        "source": "https://www.csie.ndhu.edu.tw/alumni/%E5%B0%B1%E6%A5%AD%E6%83%85%E5%BD%A2/",
+        "values": [
+          {
+            "label": "資訊科技",
+            "percent": 64
+          },
+          {
+            "label": "工程與科學",
+            "percent": 23
+          },
+          {
+            "label": "製造相關",
+            "percent": 4
+          },
+          {
+            "label": "其他",
+            "percent": 9
+          }
+        ]
+      },
+      "dcard_search_url": "https://www.dcard.tw/search?query=%E4%B8%AD%E5%B1%B1%E8%B3%87%E5%B7%A5+%E8%B3%87%E8%A8%8A%E5%AE%89%E5%85%A8%E7%B5%84+%E6%8E%A8%E7%94%84"
+    },
+    "tier": "中字輩",
+    "route": "單招",
+    "stats": [
+      {
+        "year": 113,
+        "applied": 469,
+        "admitted": 11
+      },
+      {
+        "year": 114,
+        "applied": 500,
+        "admitted": 12
+      },
+      {
+        "year": 115,
+        "applied": 531,
+        "admitted": 13
+      }
+    ],
+    "labs": [
+      {
+        "tag": "資訊安全/網路安全",
+        "count": 8
+      },
+      {
+        "tag": "通訊網路",
+        "count": 4
+      }
+    ],
+    "id": "116-9",
+    "year": 116,
+    "school": "國立中山大學",
+    "short": "中山",
+    "system": "一般國立",
+    "city": "高雄市",
+    "campus": "西子灣校區",
+    "department": "資訊工程學系",
+    "category": "資工類",
+    "track": "資訊安全組",
+    "channel": "甄試入學",
+    "seats": 10,
+    "working": 0,
+    "review": 60,
+    "oral": 40,
+    "written": 0,
+    "subject_tags": [],
+    "tags": [
+      "資訊安全/網路安全",
+      "通訊網路"
+    ],
+    "start": "2026-10-01",
+    "end": "2026-10-08",
+    "exam": null,
+    "interview": "2026-11-07",
+    "result": "2026-11-22",
+    "history": [
+      {
+        "year": 115,
+        "rank": 13
+      },
+      {
+        "year": 114,
+        "rank": 16
+      }
+    ],
+    "demo": true,
+    "source": "https://www.nsysu.edu.tw"
+  },
+  {
+    "domain": "eecs",
+    "insights": {
+      "reviewed_on": "2026-12-28",
+      "cross_background_friendly": "low",
+      "rating_basis": "example",
+      "review_focus_tags": [
+        "專題與 GitHub 實作",
+        "實驗設計",
+        "在校系排"
+      ],
+      "community_rumor_summary": "實驗室面談方式各異，除了專題簡報，也可準備口頭說明一篇相關論文的問題與限制。",
+      "community_sources": [
+        {
+          "label": "資工推甄經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/259912262"
+        },
+        {
+          "label": "實驗室面談經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/260980101"
+        },
+        {
+          "label": "PTT 跨考訪談",
+          "url": "https://www.ptt.cc/bbs/graduate/M.1553154188.A.826.html"
+        }
+      ],
+      "lab_resource_tags": [
+        "儲存與系統設計",
+        "系統與網路安全"
+      ],
+      "lab_source": "https://csie-r.ntust.edu.tw/p/412-1038-3010.php?Lang=zh-tw",
+      "top_job_roles": [
+        "系統工程師",
+        "硬體研發工程師"
+      ],
+      "job_source": "https://guide.104.com.tw/career/schoolMajor/5020000000/520114/?exp=10",
+      "career_track_ratio": {
+        "scope": "external",
+        "population": "東華大學資工系｜已就業碩士畢業生的領域分布，校方未標明調查年度",
+        "source": "https://www.csie.ndhu.edu.tw/alumni/%E5%B0%B1%E6%A5%AD%E6%83%85%E5%BD%A2/",
+        "values": [
+          {
+            "label": "資訊科技",
+            "percent": 64
+          },
+          {
+            "label": "工程與科學",
+            "percent": 23
+          },
+          {
+            "label": "製造相關",
+            "percent": 4
+          },
+          {
+            "label": "其他",
+            "percent": 9
+          }
+        ]
+      },
+      "dcard_search_url": "https://www.dcard.tw/search?query=%E5%8F%B0%E7%A7%91%E5%A4%A7%E8%B3%87%E5%B7%A5+%E6%89%BE%E6%95%99%E6%8E%88"
+    },
+    "tier": "國立科大",
+    "seed": true,
+    "route": "單招",
+    "stats": [
+      {
+        "year": 113,
+        "applied": 512,
+        "admitted": 34
+      },
+      {
+        "year": 114,
+        "applied": 543,
+        "admitted": 35
+      },
+      {
+        "year": 115,
+        "applied": 134,
+        "admitted": 36
+      }
+    ],
+    "labs": [
+      {
+        "tag": "AI/機器學習",
+        "count": 2
+      },
+      {
+        "tag": "系統軟體",
+        "count": 7
+      }
+    ],
+    "id": "116-10",
+    "year": 116,
+    "school": "國立臺灣科技大學",
+    "short": "臺科大",
+    "system": "國立科大",
+    "city": "臺北市",
+    "campus": "公館校區",
+    "department": "資訊工程系",
+    "category": "資工類",
+    "track": "甲組",
+    "channel": "一般考試入學",
+    "seats": 32,
+    "working": 2,
+    "review": 100,
+    "oral": 0,
+    "written": 0,
+    "subject_tags": [
+      "純書審免筆試"
+    ],
+    "tags": [
+      "AI/機器學習",
+      "系統軟體"
+    ],
+    "start": "2026-12-01",
+    "end": "2026-12-21",
+    "exam": null,
+    "interview": null,
+    "result": "2027-03-12",
+    "history": [
+      {
+        "year": 115,
+        "rank": 14
+      },
+      {
+        "year": 114,
+        "rank": 17
+      }
+    ],
+    "demo": true,
+    "source": "https://www.admission.ntust.edu.tw"
+  },
+  {
+    "domain": "eecs",
+    "insights": {
+      "reviewed_on": "2026-12-28",
+      "cross_background_friendly": "medium",
+      "rating_basis": "example",
+      "review_focus_tags": [
+        "電路設計專題",
+        "驗證與競賽紀錄",
+        "核心課程成績"
+      ],
+      "community_rumor_summary": "可帶 RTL 作品與驗證結果，詢問硬體平台與專案交付時程。",
+      "community_sources": [
+        {
+          "label": "資工推甄經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/259912262"
+        },
+        {
+          "label": "跨校申請經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/240634119"
+        },
+        {
+          "label": "PTT 電類面談",
+          "url": "https://www.ptt.cc/bbs/graduate/M.1669300738.A.8D4.html"
+        }
+      ],
+      "lab_resource_tags": [
+        "數位邏輯實習",
+        "晶片設計自動化"
+      ],
+      "lab_source": "https://future-students.ntut.edu.tw/p/404-1126-118468.php?Lang=zh-tw",
+      "top_job_roles": [
+        "FPGA 工程師",
+        "數位 IC 設計工程師"
+      ],
+      "job_source": "https://guide.104.com.tw/career/",
+      "career_track_ratio": {
+        "scope": "external",
+        "population": "東華大學資工系｜已就業碩士畢業生的領域分布，校方未標明調查年度",
+        "source": "https://www.csie.ndhu.edu.tw/alumni/%E5%B0%B1%E6%A5%AD%E6%83%85%E5%BD%A2/",
+        "values": [
+          {
+            "label": "資訊科技",
+            "percent": 64
+          },
+          {
+            "label": "工程與科學",
+            "percent": 23
+          },
+          {
+            "label": "製造相關",
+            "percent": 4
+          },
+          {
+            "label": "其他",
+            "percent": 9
+          }
+        ]
+      },
+      "dcard_search_url": "https://www.dcard.tw/search?query=%E5%8C%97%E7%A7%91%E5%A4%A7%E9%9B%BB%E5%AD%90%E5%B7%A5%E7%A8%8B%E7%B3%BB+%E6%95%B8%E4%BD%8DIC%E8%88%87%E7%B3%BB%E7%B5%B1%E7%B5%84+%E6%89%BE%E6%95%99%E6%8E%88"
+    },
+    "tier": "國立科大",
+    "route": "單招",
+    "stats": [
+      {
+        "year": 113,
+        "applied": 555,
+        "admitted": 18
+      },
+      {
+        "year": 114,
+        "applied": 146,
+        "admitted": 19
+      },
+      {
+        "year": 115,
+        "applied": 177,
+        "admitted": 20
+      }
+    ],
+    "labs": [
+      {
+        "tag": "數位IC/FPGA",
+        "count": 5
+      },
+      {
+        "tag": "系統軟體",
+        "count": 10
+      }
+    ],
+    "id": "116-11",
+    "year": 116,
+    "school": "國立臺北科技大學",
+    "short": "北科大",
+    "system": "國立科大",
+    "city": "臺北市",
+    "campus": "忠孝校區",
+    "department": "電子工程系",
+    "category": "電子類",
+    "track": "數位IC與系統組",
+    "channel": "一般考試入學",
+    "seats": 15,
+    "working": 0,
+    "review": 20,
+    "oral": 0,
+    "written": 80,
+    "subject_tags": [
+      "計算機組織/結構",
+      "電子學",
+      "工程數學"
+    ],
+    "tags": [
+      "數位IC/FPGA",
+      "系統軟體"
+    ],
+    "start": "2026-12-01",
+    "end": "2026-12-22",
+    "exam": "2027-02-07",
+    "interview": null,
+    "result": "2027-03-12",
+    "history": [
+      {
+        "year": 115,
+        "rank": 15
+      },
+      {
+        "year": 114,
+        "rank": 18
+      }
+    ],
+    "demo": true,
+    "source": "https://www.ntut.edu.tw"
+  },
+  {
+    "domain": "eecs",
+    "insights": {
+      "reviewed_on": "2026-12-28",
+      "cross_background_friendly": "medium",
+      "rating_basis": "example",
+      "review_focus_tags": [
+        "系統實作",
+        "CPE／程式競賽",
+        "核心課程成績"
+      ],
+      "community_rumor_summary": "系上有公開實驗室缺額表，寄信前先看表格適用的組別與更新日期，再向老師確認。",
+      "community_sources": [
+        {
+          "label": "資工推甄經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/259912262"
+        },
+        {
+          "label": "中興缺額表",
+          "url": "https://cs.nchu.edu.tw/p/412-1002-253.php?Lang=zh-tw"
+        },
+        {
+          "label": "PTT 跨考訪談",
+          "url": "https://www.ptt.cc/bbs/graduate/M.1553154188.A.826.html"
+        }
+      ],
+      "lab_resource_tags": [
+        "系統與網路實驗室",
+        "自然語言處理實驗室"
+      ],
+      "lab_source": "https://cs.nchu.edu.tw/p/412-1002-253.php?Lang=zh-tw",
+      "top_job_roles": [
+        "系統工程師",
+        "自然語言處理工程師"
+      ],
+      "job_source": "https://guide.104.com.tw/career/",
+      "career_track_ratio": {
+        "scope": "external",
+        "population": "東華大學資工系｜已就業碩士畢業生的領域分布，校方未標明調查年度",
+        "source": "https://www.csie.ndhu.edu.tw/alumni/%E5%B0%B1%E6%A5%AD%E6%83%85%E5%BD%A2/",
+        "values": [
+          {
+            "label": "資訊科技",
+            "percent": 64
+          },
+          {
+            "label": "工程與科學",
+            "percent": 23
+          },
+          {
+            "label": "製造相關",
+            "percent": 4
+          },
+          {
+            "label": "其他",
+            "percent": 9
+          }
+        ]
+      },
+      "dcard_search_url": "https://www.dcard.tw/search?query=%E4%B8%AD%E8%88%88%E8%B3%87%E5%B7%A5+%E6%89%BE%E6%95%99%E6%8E%88"
+    },
+    "tier": "中字輩",
+    "route": "單招",
+    "stats": [
+      {
+        "year": 113,
+        "applied": 158,
+        "admitted": 30
+      },
+      {
+        "year": 114,
+        "applied": 189,
+        "admitted": 31
+      },
+      {
+        "year": 115,
+        "applied": 220,
+        "admitted": 32
+      }
+    ],
+    "labs": [
+      {
+        "tag": "系統軟體",
+        "count": 8
+      },
+      {
+        "tag": "通訊網路",
+        "count": 4
+      }
+    ],
+    "id": "116-12",
+    "year": 116,
+    "school": "國立中興大學",
+    "short": "中興",
+    "system": "一般國立",
+    "city": "臺中市",
+    "campus": "校本部",
+    "department": "資訊工程學系",
+    "category": "資工類",
+    "track": "一般組",
+    "channel": "一般考試入學",
+    "seats": 26,
+    "working": 0,
+    "review": 20,
+    "oral": 0,
+    "written": 80,
+    "subject_tags": [
+      "資料結構與演算法",
+      "作業系統",
+      "計算機組織/結構",
+      "線性代數",
+      "離散數學"
+    ],
+    "tags": [
+      "系統軟體",
+      "通訊網路"
+    ],
+    "start": "2026-12-01",
+    "end": "2026-12-23",
+    "exam": "2027-02-10",
+    "interview": null,
+    "result": "2027-03-12",
+    "history": [
+      {
+        "year": 115,
+        "rank": 16
+      },
+      {
+        "year": 114,
+        "rank": 19
+      }
+    ],
+    "demo": true,
+    "source": "https://www.nchu.edu.tw"
+  },
+  {
+    "domain": "eecs",
+    "insights": {
+      "reviewed_on": "2026-12-28",
+      "cross_background_friendly": "high",
+      "rating_basis": "example",
+      "review_focus_tags": [
+        "專題與 GitHub 實作",
+        "實驗設計",
+        "專題口試"
+      ],
+      "community_rumor_summary": "跨領域題目要先釐清資料來源與指導方式，避免取得資料的時程影響研究。",
+      "community_sources": [
+        {
+          "label": "資工推甄經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/259912262"
+        },
+        {
+          "label": "跨校申請經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/240634119"
+        },
+        {
+          "label": "PTT 跨考訪談",
+          "url": "https://www.ptt.cc/bbs/graduate/M.1553154188.A.826.html"
+        }
+      ],
+      "lab_resource_tags": [
+        "跨領域資料分析",
+        "資料探勘研究"
+      ],
+      "lab_source": "https://ds.ntu.edu.tw/tw/aboutus/",
+      "top_job_roles": [
+        "資料科學家",
+        "資料工程師"
+      ],
+      "job_source": "https://guide.104.com.tw/career/",
+      "career_track_ratio": {
+        "scope": "external",
+        "population": "東華大學資工系｜已就業碩士畢業生的領域分布，校方未標明調查年度",
+        "source": "https://www.csie.ndhu.edu.tw/alumni/%E5%B0%B1%E6%A5%AD%E6%83%85%E5%BD%A2/",
+        "values": [
+          {
+            "label": "資訊科技",
+            "percent": 64
+          },
+          {
+            "label": "工程與科學",
+            "percent": 23
+          },
+          {
+            "label": "製造相關",
+            "percent": 4
+          },
+          {
+            "label": "其他",
+            "percent": 9
+          }
+        ]
+      },
+      "dcard_search_url": "https://www.dcard.tw/search?query=%E5%8F%B0%E5%A4%A7%E8%B3%87%E6%96%99%E7%A7%91%E5%AD%B8%E7%A2%A9%E5%A3%AB%E5%AD%B8%E4%BD%8D%E5%AD%B8%E7%A8%8B+%E6%8E%A8%E7%94%84"
+    },
+    "tier": "頂大",
+    "route": "單招",
+    "stats": [
+      {
+        "year": 113,
+        "applied": 201,
+        "admitted": 19
+      },
+      {
+        "year": 114,
+        "applied": 232,
+        "admitted": 20
+      },
+      {
+        "year": 115,
+        "applied": 263,
+        "admitted": 14
+      }
+    ],
+    "labs": [
+      {
+        "tag": "AI/機器學習",
+        "count": 2
+      },
+      {
+        "tag": "系統軟體",
+        "count": 7
+      }
+    ],
+    "id": "116-13",
+    "year": 116,
+    "school": "國立臺灣大學",
+    "short": "臺大",
+    "system": "一般國立",
+    "city": "臺北市",
+    "campus": "校總區",
+    "department": "資料科學碩士學位學程",
+    "category": "跨領域智慧運算/AI 學院",
+    "track": "一般組",
+    "channel": "甄試入學",
+    "seats": 14,
+    "working": 2,
+    "review": 60,
+    "oral": 40,
+    "written": 0,
+    "subject_tags": [],
+    "tags": [
+      "AI/機器學習",
+      "系統軟體"
+    ],
+    "start": "2026-10-01",
+    "end": "2026-10-08",
+    "exam": null,
+    "interview": "2026-11-07",
+    "result": "2026-11-22",
+    "history": [
+      {
+        "year": 115,
+        "rank": 17
+      },
+      {
+        "year": 114,
+        "rank": 20
+      }
+    ],
+    "demo": true,
+    "source": "https://www.aca.ntu.edu.tw"
+  },
+  {
+    "domain": "eecs",
+    "insights": {
+      "reviewed_on": "2026-12-28",
+      "cross_background_friendly": "medium",
+      "rating_basis": "example",
+      "review_focus_tags": [
+        "專題與 GitHub 實作",
+        "實驗設計",
+        "核心課程成績"
+      ],
+      "community_rumor_summary": "找教授的討論常提到畢業條件和計畫分工，面談時可分別詢問論文門檻與每週投入時間。",
+      "community_sources": [
+        {
+          "label": "資工推甄經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/259912262"
+        },
+        {
+          "label": "找教授討論",
+          "url": "https://www.dcard.tw/f/graduate_school/p/260504738"
+        },
+        {
+          "label": "PTT 清大訪談",
+          "url": "https://www.ptt.cc/bbs/graduate/M.1646123474.A.996.html"
+        }
+      ],
+      "lab_resource_tags": [
+        "系級主機代管機房",
+        "實驗室網路"
+      ],
+      "lab_source": "https://www.cs.nthu.edu.tw/~cscc/site/serverroom",
+      "top_job_roles": [
+        "系統工程師",
+        "軟體工程師"
+      ],
+      "job_source": "https://guide.104.com.tw/career/",
+      "career_track_ratio": {
+        "scope": "external",
+        "population": "東華大學資工系｜已就業碩士畢業生的領域分布，校方未標明調查年度",
+        "source": "https://www.csie.ndhu.edu.tw/alumni/%E5%B0%B1%E6%A5%AD%E6%83%85%E5%BD%A2/",
+        "values": [
+          {
+            "label": "資訊科技",
+            "percent": 64
+          },
+          {
+            "label": "工程與科學",
+            "percent": 23
+          },
+          {
+            "label": "製造相關",
+            "percent": 4
+          },
+          {
+            "label": "其他",
+            "percent": 9
+          }
+        ]
+      },
+      "dcard_search_url": "https://www.dcard.tw/search?query=%E6%B8%85%E5%A4%A7%E8%B3%87%E5%B7%A5+%E6%89%BE%E6%95%99%E6%8E%88"
+    },
+    "tier": "頂大",
+    "route": "單招",
+    "stats": [
+      {
+        "year": 113,
+        "applied": 244,
+        "admitted": 44
+      },
+      {
+        "year": 114,
+        "applied": 275,
+        "admitted": 38
+      },
+      {
+        "year": 115,
+        "applied": 306,
+        "admitted": 39
+      }
+    ],
+    "labs": [
+      {
+        "tag": "系統軟體",
+        "count": 5
+      },
+      {
+        "tag": "AI/機器學習",
+        "count": 10
+      }
+    ],
+    "id": "116-14",
+    "year": 116,
+    "school": "國立清華大學",
+    "short": "清大",
+    "system": "一般國立",
+    "city": "新竹市",
+    "campus": "校本部",
+    "department": "資訊工程學系",
+    "category": "資工類",
+    "track": "一般組",
+    "channel": "一般考試入學",
+    "seats": 38,
+    "working": 0,
+    "review": 20,
+    "oral": 0,
+    "written": 80,
+    "subject_tags": [
+      "資料結構與演算法",
+      "作業系統",
+      "計算機組織/結構",
+      "線性代數",
+      "離散數學"
+    ],
+    "tags": [
+      "系統軟體",
+      "AI/機器學習"
+    ],
+    "start": "2026-12-01",
+    "end": "2026-12-25",
+    "exam": "2027-02-11",
+    "interview": null,
+    "result": "2027-03-12",
+    "history": [
+      {
+        "year": 115,
+        "rank": 18
+      },
+      {
+        "year": 114,
+        "rank": 21
+      }
+    ],
+    "demo": true,
+    "source": "https://eecs.site.nthu.edu.tw/p/412-1005-154.php?Lang=zh-tw"
+  },
+  {
+    "domain": "eecs",
+    "insights": {
+      "reviewed_on": "2026-12-28",
+      "cross_background_friendly": "high",
+      "rating_basis": "example",
+      "review_focus_tags": [
+        "資安實作",
+        "競賽解題紀錄",
+        "專題口試"
+      ],
+      "community_rumor_summary": "實驗室面談方式各異，除了專題簡報，也可準備口頭說明一篇相關論文的問題與限制。",
+      "community_sources": [
+        {
+          "label": "資工推甄經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/259912262"
+        },
+        {
+          "label": "實驗室面談經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/260980101"
+        },
+        {
+          "label": "PTT 跨考訪談",
+          "url": "https://www.ptt.cc/bbs/graduate/M.1553154188.A.826.html"
+        }
+      ],
+      "lab_resource_tags": [
+        "儲存與系統設計",
+        "系統與網路安全"
+      ],
+      "lab_source": "https://csie-r.ntust.edu.tw/p/412-1038-3010.php?Lang=zh-tw",
+      "top_job_roles": [
+        "系統工程師",
+        "硬體研發工程師"
+      ],
+      "job_source": "https://guide.104.com.tw/career/schoolMajor/5020000000/520114/?exp=10",
+      "career_track_ratio": {
+        "scope": "external",
+        "population": "東華大學資工系｜已就業碩士畢業生的領域分布，校方未標明調查年度",
+        "source": "https://www.csie.ndhu.edu.tw/alumni/%E5%B0%B1%E6%A5%AD%E6%83%85%E5%BD%A2/",
+        "values": [
+          {
+            "label": "資訊科技",
+            "percent": 64
+          },
+          {
+            "label": "工程與科學",
+            "percent": 23
+          },
+          {
+            "label": "製造相關",
+            "percent": 4
+          },
+          {
+            "label": "其他",
+            "percent": 9
+          }
+        ]
+      },
+      "dcard_search_url": "https://www.dcard.tw/search?query=%E5%8F%B0%E7%A7%91%E5%A4%A7%E8%B3%87%E5%B7%A5+%E4%B9%99%E7%B5%84+%E6%8E%A8%E7%94%84"
+    },
+    "tier": "國立科大",
+    "route": "單招",
+    "stats": [
+      {
+        "year": 113,
+        "applied": 287,
+        "admitted": 8
+      },
+      {
+        "year": 114,
+        "applied": 318,
+        "admitted": 9
+      },
+      {
+        "year": 115,
+        "applied": 349,
+        "admitted": 10
+      }
+    ],
+    "labs": [
+      {
+        "tag": "AI/機器學習",
+        "count": 8
+      },
+      {
+        "tag": "資訊安全/網路安全",
+        "count": 4
+      }
+    ],
+    "id": "116-15",
+    "year": 116,
+    "school": "國立臺灣科技大學",
+    "short": "臺科大",
+    "system": "國立科大",
+    "city": "臺北市",
+    "campus": "公館校區",
+    "department": "資訊工程系",
+    "category": "資工類",
+    "track": "乙組",
+    "channel": "甄試入學",
+    "seats": 8,
+    "working": 0,
+    "review": 60,
+    "oral": 40,
+    "written": 0,
+    "subject_tags": [],
+    "tags": [
+      "AI/機器學習",
+      "資訊安全/網路安全"
+    ],
+    "start": "2026-10-01",
+    "end": "2026-10-08",
+    "exam": null,
+    "interview": "2026-11-07",
+    "result": "2026-11-22",
+    "history": [
+      {
+        "year": 115,
+        "rank": 19
+      },
+      {
+        "year": 114,
+        "rank": 22
+      }
+    ],
+    "demo": true,
+    "source": "https://www.admission.ntust.edu.tw"
+  },
+  {
+    "domain": "eecs",
+    "insights": {
+      "reviewed_on": "2026-12-28",
+      "cross_background_friendly": "medium",
+      "rating_basis": "example",
+      "review_focus_tags": [
+        "專題與 GitHub 實作",
+        "實驗設計",
+        "核心課程成績"
+      ],
+      "community_rumor_summary": "找教授的討論常提到畢業條件和計畫分工，面談時可分別詢問論文門檻與每週投入時間。",
+      "community_sources": [
+        {
+          "label": "資工推甄經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/259912262"
+        },
+        {
+          "label": "找教授討論",
+          "url": "https://www.dcard.tw/f/graduate_school/p/260504738"
+        },
+        {
+          "label": "PTT 清大訪談",
+          "url": "https://www.ptt.cc/bbs/graduate/M.1646123474.A.996.html"
+        }
+      ],
+      "lab_resource_tags": [
+        "系級主機代管機房",
+        "實驗室網路"
+      ],
+      "lab_source": "https://www.cs.nthu.edu.tw/~cscc/site/serverroom",
+      "top_job_roles": [
+        "系統工程師",
+        "軟體工程師"
+      ],
+      "job_source": "https://guide.104.com.tw/career/",
+      "career_track_ratio": {
+        "scope": "external",
+        "population": "東華大學資工系｜已就業碩士畢業生的領域分布，校方未標明調查年度",
+        "source": "https://www.csie.ndhu.edu.tw/alumni/%E5%B0%B1%E6%A5%AD%E6%83%85%E5%BD%A2/",
+        "values": [
+          {
+            "label": "資訊科技",
+            "percent": 64
+          },
+          {
+            "label": "工程與科學",
+            "percent": 23
+          },
+          {
+            "label": "製造相關",
+            "percent": 4
+          },
+          {
+            "label": "其他",
+            "percent": 9
+          }
+        ]
+      },
+      "dcard_search_url": "https://www.dcard.tw/search?query=%E6%B8%85%E5%A4%A7%E8%B3%87%E5%B7%A5+%E6%89%BE%E6%95%99%E6%8E%88"
+    },
+    "tier": "頂大",
+    "seed": true,
+    "route": "單招",
+    "stats": [
+      {
+        "year": 113,
+        "applied": 330,
+        "admitted": 34
+      },
+      {
+        "year": 114,
+        "applied": 361,
+        "admitted": 35
+      },
+      {
+        "year": 115,
+        "applied": 392,
+        "admitted": 36
+      }
+    ],
+    "labs": [
+      {
+        "tag": "AI/機器學習",
+        "count": 2
+      },
+      {
+        "tag": "系統軟體",
+        "count": 7
+      }
+    ],
+    "id": "116-16",
+    "year": 116,
+    "school": "國立清華大學",
+    "short": "清大",
+    "system": "一般國立",
+    "city": "新竹市",
+    "campus": "校本部",
+    "department": "資訊工程學系",
+    "category": "資工類",
+    "track": "甲組",
+    "channel": "一般考試入學",
+    "seats": 33,
+    "working": 2,
+    "review": 20,
+    "oral": 0,
+    "written": 80,
+    "subject_tags": [
+      "資料結構與演算法",
+      "作業系統",
+      "計算機組織/結構",
+      "線性代數",
+      "離散數學"
+    ],
+    "tags": [
+      "AI/機器學習",
+      "系統軟體"
+    ],
+    "start": "2026-12-01",
+    "end": "2026-12-12",
+    "exam": "2027-02-11",
+    "interview": null,
+    "result": "2027-03-12",
+    "history": [
+      {
+        "year": 115,
+        "rank": 5
+      },
+      {
+        "year": 114,
+        "rank": 8
+      }
+    ],
+    "demo": true,
+    "source": "https://eecs.site.nthu.edu.tw/p/412-1005-154.php?Lang=zh-tw"
+  },
+  {
+    "domain": "eecs",
+    "insights": {
+      "reviewed_on": "2026-12-28",
+      "cross_background_friendly": "medium",
+      "rating_basis": "example",
+      "review_focus_tags": [
+        "專題與 GitHub 實作",
+        "實驗設計",
+        "核心課程成績"
+      ],
+      "community_rumor_summary": "跨考生分享會附上程式作品、報考動機與相關經歷；聯絡前先確認所別，再直接向老師詢問名額。",
+      "community_sources": [
+        {
+          "label": "資工推甄經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/259912262"
+        },
+        {
+          "label": "跨校申請經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/240634119"
+        },
+        {
+          "label": "PTT 跨考訪談",
+          "url": "https://www.ptt.cc/bbs/graduate/M.1553154188.A.826.html"
+        }
+      ],
+      "lab_resource_tags": [
+        "資工系機房代管",
+        "網路維運"
+      ],
+      "lab_source": "https://csdrive.cs.nycu.edu.tw/release/b7bf426e-5997-4b4b-be6c-b12a395f23ab#page=14",
+      "top_job_roles": [
+        "軟體工程師",
+        "系統工程師"
+      ],
+      "job_source": "https://guide.104.com.tw/career/",
+      "career_track_ratio": {
+        "scope": "external",
+        "population": "東華大學資工系｜已就業碩士畢業生的領域分布，校方未標明調查年度",
+        "source": "https://www.csie.ndhu.edu.tw/alumni/%E5%B0%B1%E6%A5%AD%E6%83%85%E5%BD%A2/",
+        "values": [
+          {
+            "label": "資訊科技",
+            "percent": 64
+          },
+          {
+            "label": "工程與科學",
+            "percent": 23
+          },
+          {
+            "label": "製造相關",
+            "percent": 4
+          },
+          {
+            "label": "其他",
+            "percent": 9
+          }
+        ]
+      },
+      "dcard_search_url": "https://www.dcard.tw/search?query=%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7%E8%B3%87%E5%B7%A5+%E6%89%BE%E6%95%99%E6%8E%88"
+    },
+    "tier": "頂大",
+    "seed": true,
+    "route": "校內資訊聯招 810（非台聯大聯招）",
+    "session": "nycu-810",
+    "stats": [
+      {
+        "year": 113,
+        "applied": 373,
+        "admitted": 36
+      },
+      {
+        "year": 114,
+        "applied": 404,
+        "admitted": 37
+      },
+      {
+        "year": 115,
+        "applied": 435,
+        "admitted": 38
+      }
+    ],
+    "labs": [
+      {
+        "tag": "AI/機器學習",
+        "count": 5
+      },
+      {
+        "tag": "系統軟體",
+        "count": 10
+      }
+    ],
+    "id": "116-17",
+    "year": 116,
+    "school": "國立陽明交通大學",
+    "short": "陽明交大",
+    "system": "一般國立",
+    "city": "新竹市",
+    "campus": "光復校區",
+    "department": "資訊科學與工程研究所",
+    "category": "資工類",
+    "track": "甲組",
+    "channel": "一般考試入學",
+    "seats": 34,
+    "working": 2,
+    "review": 20,
+    "oral": 0,
+    "written": 80,
+    "subject_tags": [
+      "資料結構與演算法",
+      "作業系統",
+      "計算機組織/結構",
+      "線性代數",
+      "離散數學"
+    ],
+    "tags": [
+      "AI/機器學習",
+      "系統軟體"
+    ],
+    "start": "2026-12-01",
+    "end": "2026-12-12",
+    "exam": "2027-01-27",
+    "interview": null,
+    "result": "2027-03-12",
+    "history": [
+      {
+        "year": 115,
+        "rank": 5
+      },
+      {
+        "year": 114,
+        "rank": 8
+      }
+    ],
+    "demo": true,
+    "source": "https://exam.nycu.edu.tw/ma-me.html"
+  },
+  {
+    "domain": "eecs",
+    "insights": {
+      "reviewed_on": "2026-12-28",
+      "cross_background_friendly": "medium",
+      "rating_basis": "example",
+      "review_focus_tags": [
+        "專題與 GitHub 實作",
+        "實驗設計",
+        "核心課程成績"
+      ],
+      "community_rumor_summary": "比較嵌入式或神經運算實驗室時，先問能否自訂題目，再確認實驗設備的使用時段。",
+      "community_sources": [
+        {
+          "label": "資工推甄經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/259912262"
+        },
+        {
+          "label": "實驗室面談經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/260980101"
+        },
+        {
+          "label": "PTT 跨考訪談",
+          "url": "https://www.ptt.cc/bbs/graduate/M.1553154188.A.826.html"
+        }
+      ],
+      "lab_resource_tags": [
+        "聯網嵌入式實驗室",
+        "神經運算研究"
+      ],
+      "lab_source": "https://www.csie.ncku.edu.tw/zh-hant/research/lab",
+      "top_job_roles": [
+        "嵌入式工程師",
+        "演算法工程師"
+      ],
+      "job_source": "https://guide.104.com.tw/career/",
+      "career_track_ratio": {
+        "scope": "external",
+        "population": "東華大學資工系｜已就業碩士畢業生的領域分布，校方未標明調查年度",
+        "source": "https://www.csie.ndhu.edu.tw/alumni/%E5%B0%B1%E6%A5%AD%E6%83%85%E5%BD%A2/",
+        "values": [
+          {
+            "label": "資訊科技",
+            "percent": 64
+          },
+          {
+            "label": "工程與科學",
+            "percent": 23
+          },
+          {
+            "label": "製造相關",
+            "percent": 4
+          },
+          {
+            "label": "其他",
+            "percent": 9
+          }
+        ]
+      },
+      "dcard_search_url": "https://www.dcard.tw/search?query=%E6%88%90%E5%A4%A7%E8%B3%87%E5%B7%A5+%E6%89%BE%E6%95%99%E6%8E%88"
+    },
+    "tier": "頂大",
+    "seed": true,
+    "route": "單招",
+    "stats": [
+      {
+        "year": 113,
+        "applied": 416,
+        "admitted": 21
+      },
+      {
+        "year": 114,
+        "applied": 447,
+        "admitted": 22
+      },
+      {
+        "year": 115,
+        "applied": 478,
+        "admitted": 23
+      }
+    ],
+    "labs": [
+      {
+        "tag": "AI/機器學習",
+        "count": 8
+      },
+      {
+        "tag": "系統軟體",
+        "count": 4
+      }
+    ],
+    "id": "116-18",
+    "year": 116,
+    "school": "國立成功大學",
+    "short": "成大",
+    "system": "一般國立",
+    "city": "臺南市",
+    "campus": "成功校區",
+    "department": "資訊工程學系",
+    "category": "資工類",
+    "track": "甲組",
+    "channel": "一般考試入學",
+    "seats": 18,
+    "working": 2,
+    "review": 20,
+    "oral": 0,
+    "written": 80,
+    "subject_tags": [
+      "資料結構與演算法",
+      "作業系統",
+      "計算機組織/結構",
+      "線性代數",
+      "離散數學"
+    ],
+    "tags": [
+      "AI/機器學習",
+      "系統軟體"
+    ],
+    "start": "2026-12-01",
+    "end": "2026-12-12",
+    "exam": "2027-02-07",
+    "interview": null,
+    "result": "2027-03-12",
+    "history": [
+      {
+        "year": 115,
+        "rank": 5
+      },
+      {
+        "year": 114,
+        "rank": 8
+      }
+    ],
+    "demo": true,
+    "source": "https://www.csie.ncku.edu.tw"
+  },
+  {
+    "domain": "eecs",
+    "insights": {
+      "reviewed_on": "2026-12-28",
+      "cross_background_friendly": "medium",
+      "rating_basis": "example",
+      "review_focus_tags": [
+        "專題與 GitHub 實作",
+        "實驗設計",
+        "核心課程成績"
+      ],
+      "community_rumor_summary": "備取期間可先詢問實驗室收生時程，說明仍在等待其他校結果，並確認補修安排。",
+      "community_sources": [
+        {
+          "label": "資工推甄經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/259912262"
+        },
+        {
+          "label": "跨校申請經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/240634119"
+        },
+        {
+          "label": "PTT 備取選校",
+          "url": "https://www.ptt.cc/bbs/graduate/M.1607930143.A.243.html"
+        }
+      ],
+      "lab_resource_tags": [
+        "電腦視覺研究",
+        "網路與邊緣運算"
+      ],
+      "lab_source": "https://www.csie.ncu.edu.tw/p/412-1013-1901.php?Lang=zh-tw",
+      "top_job_roles": [
+        "電腦視覺工程師",
+        "後端工程師"
+      ],
+      "job_source": "https://guide.104.com.tw/career/",
+      "career_track_ratio": {
+        "scope": "external",
+        "population": "東華大學資工系｜已就業碩士畢業生的領域分布，校方未標明調查年度",
+        "source": "https://www.csie.ndhu.edu.tw/alumni/%E5%B0%B1%E6%A5%AD%E6%83%85%E5%BD%A2/",
+        "values": [
+          {
+            "label": "資訊科技",
+            "percent": 64
+          },
+          {
+            "label": "工程與科學",
+            "percent": 23
+          },
+          {
+            "label": "製造相關",
+            "percent": 4
+          },
+          {
+            "label": "其他",
+            "percent": 9
+          }
+        ]
+      },
+      "dcard_search_url": "https://www.dcard.tw/search?query=%E4%B8%AD%E5%A4%AE%E8%B3%87%E5%B7%A5+%E6%89%BE%E6%95%99%E6%8E%88"
+    },
+    "tier": "中字輩",
+    "seed": true,
+    "route": "單招",
+    "stats": [
+      {
+        "year": 113,
+        "applied": 459,
+        "admitted": 23
+      },
+      {
+        "year": 114,
+        "applied": 490,
+        "admitted": 24
+      },
+      {
+        "year": 115,
+        "applied": 521,
+        "admitted": 25
+      }
+    ],
+    "labs": [
+      {
+        "tag": "AI/機器學習",
+        "count": 2
+      },
+      {
+        "tag": "系統軟體",
+        "count": 7
+      }
+    ],
+    "id": "116-19",
+    "year": 116,
+    "school": "國立中央大學",
+    "short": "中央",
+    "system": "一般國立",
+    "city": "桃園市",
+    "campus": "中壢校區",
+    "department": "資訊工程學系",
+    "category": "資工類",
+    "track": "一般組",
+    "channel": "一般考試入學",
+    "seats": 19,
+    "working": 2,
+    "review": 20,
+    "oral": 0,
+    "written": 80,
+    "subject_tags": [
+      "資料結構與演算法",
+      "作業系統",
+      "計算機組織/結構",
+      "線性代數",
+      "離散數學"
+    ],
+    "tags": [
+      "AI/機器學習",
+      "系統軟體"
+    ],
+    "start": "2026-12-01",
+    "end": "2026-12-12",
+    "exam": "2027-02-06",
+    "interview": null,
+    "result": "2027-03-12",
+    "history": [
+      {
+        "year": 115,
+        "rank": 5
+      },
+      {
+        "year": 114,
+        "rank": 8
+      }
+    ],
+    "demo": true,
+    "source": "https://www.ncu.edu.tw"
+  },
+  {
+    "domain": "eecs",
+    "insights": {
+      "reviewed_on": "2026-12-28",
+      "cross_background_friendly": "medium",
+      "rating_basis": "example",
+      "review_focus_tags": [
+        "專題與 GitHub 實作",
+        "實驗設計",
+        "核心課程成績"
+      ],
+      "community_rumor_summary": "跨領域申請案例常列出原系成績、程式能力與專題，應分開交代個人實作貢獻和團隊成果。",
+      "community_sources": [
+        {
+          "label": "資工推甄經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/259912262"
+        },
+        {
+          "label": "跨考個案",
+          "url": "https://www.dcard.tw/f/graduate_school/p/254657121"
+        },
+        {
+          "label": "PTT 跨考訪談",
+          "url": "https://www.ptt.cc/bbs/graduate/M.1553154188.A.826.html"
+        }
+      ],
+      "lab_resource_tags": [
+        "軟硬體產學合作",
+        "嵌入式系統研究"
+      ],
+      "lab_source": "https://hs.nsysu.edu.tw/p/405-1078-226791%2Cc20361.php?Lang=zh-tw",
+      "top_job_roles": [
+        "韌體工程師",
+        "網路工程師"
+      ],
+      "job_source": "https://guide.104.com.tw/career/",
+      "career_track_ratio": {
+        "scope": "external",
+        "population": "東華大學資工系｜已就業碩士畢業生的領域分布，校方未標明調查年度",
+        "source": "https://www.csie.ndhu.edu.tw/alumni/%E5%B0%B1%E6%A5%AD%E6%83%85%E5%BD%A2/",
+        "values": [
+          {
+            "label": "資訊科技",
+            "percent": 64
+          },
+          {
+            "label": "工程與科學",
+            "percent": 23
+          },
+          {
+            "label": "製造相關",
+            "percent": 4
+          },
+          {
+            "label": "其他",
+            "percent": 9
+          }
+        ]
+      },
+      "dcard_search_url": "https://www.dcard.tw/search?query=%E4%B8%AD%E5%B1%B1%E8%B3%87%E5%B7%A5+%E6%89%BE%E6%95%99%E6%8E%88"
+    },
+    "tier": "中字輩",
+    "seed": true,
+    "route": "單招",
+    "stats": [
+      {
+        "year": 113,
+        "applied": 502,
+        "admitted": 25
+      },
+      {
+        "year": 114,
+        "applied": 533,
+        "admitted": 26
+      },
+      {
+        "year": 115,
+        "applied": 564,
+        "admitted": 20
+      }
+    ],
+    "labs": [
+      {
+        "tag": "AI/機器學習",
+        "count": 5
+      },
+      {
+        "tag": "系統軟體",
+        "count": 10
+      }
+    ],
+    "id": "116-20",
+    "year": 116,
+    "school": "國立中山大學",
+    "short": "中山",
+    "system": "一般國立",
+    "city": "高雄市",
+    "campus": "西子灣校區",
+    "department": "資訊工程學系",
+    "category": "資工類",
+    "track": "甲組",
+    "channel": "一般考試入學",
+    "seats": 20,
+    "working": 2,
+    "review": 20,
+    "oral": 0,
+    "written": 80,
+    "subject_tags": [
+      "資料結構與演算法",
+      "作業系統",
+      "計算機組織/結構",
+      "線性代數",
+      "離散數學"
+    ],
+    "tags": [
+      "AI/機器學習",
+      "系統軟體"
+    ],
+    "start": "2026-12-01",
+    "end": "2026-12-12",
+    "exam": "2027-02-07",
+    "interview": null,
+    "result": "2027-03-12",
+    "history": [
+      {
+        "year": 115,
+        "rank": 5
+      },
+      {
+        "year": 114,
+        "rank": 8
+      }
+    ],
+    "demo": true,
+    "source": "https://www.nsysu.edu.tw"
+  },
+  {
+    "domain": "eecs",
+    "insights": {
+      "reviewed_on": "2026-12-28",
+      "cross_background_friendly": "medium",
+      "rating_basis": "example",
+      "review_focus_tags": [
+        "專題與 GitHub 實作",
+        "實驗設計",
+        "核心課程成績"
+      ],
+      "community_rumor_summary": "系上有公開實驗室缺額表，寄信前先看表格適用的組別與更新日期，再向老師確認。",
+      "community_sources": [
+        {
+          "label": "資工推甄經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/259912262"
+        },
+        {
+          "label": "中興缺額表",
+          "url": "https://cs.nchu.edu.tw/p/412-1002-253.php?Lang=zh-tw"
+        },
+        {
+          "label": "PTT 跨考訪談",
+          "url": "https://www.ptt.cc/bbs/graduate/M.1553154188.A.826.html"
+        }
+      ],
+      "lab_resource_tags": [
+        "系統與網路實驗室",
+        "自然語言處理實驗室"
+      ],
+      "lab_source": "https://cs.nchu.edu.tw/p/412-1002-253.php?Lang=zh-tw",
+      "top_job_roles": [
+        "系統工程師",
+        "自然語言處理工程師"
+      ],
+      "job_source": "https://guide.104.com.tw/career/",
+      "career_track_ratio": {
+        "scope": "external",
+        "population": "東華大學資工系｜已就業碩士畢業生的領域分布，校方未標明調查年度",
+        "source": "https://www.csie.ndhu.edu.tw/alumni/%E5%B0%B1%E6%A5%AD%E6%83%85%E5%BD%A2/",
+        "values": [
+          {
+            "label": "資訊科技",
+            "percent": 64
+          },
+          {
+            "label": "工程與科學",
+            "percent": 23
+          },
+          {
+            "label": "製造相關",
+            "percent": 4
+          },
+          {
+            "label": "其他",
+            "percent": 9
+          }
+        ]
+      },
+      "dcard_search_url": "https://www.dcard.tw/search?query=%E4%B8%AD%E8%88%88%E8%B3%87%E5%B7%A5+%E6%89%BE%E6%95%99%E6%8E%88"
+    },
+    "tier": "中字輩",
+    "seed": true,
+    "route": "單招",
+    "stats": [
+      {
+        "year": 113,
+        "applied": 545,
+        "admitted": 27
+      },
+      {
+        "year": 114,
+        "applied": 136,
+        "admitted": 21
+      },
+      {
+        "year": 115,
+        "applied": 167,
+        "admitted": 22
+      }
+    ],
+    "labs": [
+      {
+        "tag": "AI/機器學習",
+        "count": 8
+      },
+      {
+        "tag": "系統軟體",
+        "count": 4
+      }
+    ],
+    "id": "116-21",
+    "year": 116,
+    "school": "國立中興大學",
+    "short": "中興",
+    "system": "一般國立",
+    "city": "臺中市",
+    "campus": "校本部",
+    "department": "資訊工程學系",
+    "category": "資工類",
+    "track": "甲組",
+    "channel": "一般考試入學",
+    "seats": 21,
+    "working": 2,
+    "review": 20,
+    "oral": 0,
+    "written": 80,
+    "subject_tags": [
+      "資料結構與演算法",
+      "作業系統",
+      "計算機組織/結構",
+      "線性代數",
+      "離散數學"
+    ],
+    "tags": [
+      "AI/機器學習",
+      "系統軟體"
+    ],
+    "start": "2026-12-01",
+    "end": "2026-12-12",
+    "exam": "2027-02-10",
+    "interview": null,
+    "result": "2027-03-12",
+    "history": [
+      {
+        "year": 115,
+        "rank": 5
+      },
+      {
+        "year": 114,
+        "rank": 8
+      }
+    ],
+    "demo": true,
+    "source": "https://www.nchu.edu.tw"
+  },
+  {
+    "domain": "eecs",
+    "insights": {
+      "reviewed_on": "2026-12-28",
+      "cross_background_friendly": "medium",
+      "rating_basis": "example",
+      "review_focus_tags": [
+        "專題與 GitHub 實作",
+        "實驗設計",
+        "核心課程成績"
+      ],
+      "community_rumor_summary": "備取期間可先詢問實驗室收生時程，說明仍在等待其他校結果，並確認補修安排。",
+      "community_sources": [
+        {
+          "label": "資工推甄經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/259912262"
+        },
+        {
+          "label": "實驗室面談經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/260980101"
+        },
+        {
+          "label": "PTT 備取選校",
+          "url": "https://www.ptt.cc/bbs/graduate/M.1607930143.A.243.html"
+        }
+      ],
+      "lab_resource_tags": [
+        "生物資訊實驗室",
+        "跨校研究交流"
+      ],
+      "lab_source": "https://bioinfo.cs.ccu.edu.tw/bioinfo/index.html",
+      "top_job_roles": [
+        "資料工程師",
+        "軟體工程師"
+      ],
+      "job_source": "https://guide.104.com.tw/career/",
+      "career_track_ratio": {
+        "scope": "external",
+        "population": "東華大學資工系｜已就業碩士畢業生的領域分布，校方未標明調查年度",
+        "source": "https://www.csie.ndhu.edu.tw/alumni/%E5%B0%B1%E6%A5%AD%E6%83%85%E5%BD%A2/",
+        "values": [
+          {
+            "label": "資訊科技",
+            "percent": 64
+          },
+          {
+            "label": "工程與科學",
+            "percent": 23
+          },
+          {
+            "label": "製造相關",
+            "percent": 4
+          },
+          {
+            "label": "其他",
+            "percent": 9
+          }
+        ]
+      },
+      "dcard_search_url": "https://www.dcard.tw/search?query=%E4%B8%AD%E6%AD%A3%E8%B3%87%E5%B7%A5+%E6%89%BE%E6%95%99%E6%8E%88"
+    },
+    "tier": "中字輩",
+    "seed": true,
+    "route": "單招",
+    "stats": [
+      {
+        "year": 113,
+        "applied": 148,
+        "admitted": 22
+      },
+      {
+        "year": 114,
+        "applied": 179,
+        "admitted": 23
+      },
+      {
+        "year": 115,
+        "applied": 210,
+        "admitted": 24
+      }
+    ],
+    "labs": [
+      {
+        "tag": "AI/機器學習",
+        "count": 2
+      },
+      {
+        "tag": "系統軟體",
+        "count": 7
+      }
+    ],
+    "id": "116-22",
+    "year": 116,
+    "school": "國立中正大學",
+    "short": "中正",
+    "system": "一般國立",
+    "city": "嘉義縣",
+    "campus": "民雄校區",
+    "department": "資訊工程學系",
+    "category": "資工類",
+    "track": "一般組",
+    "channel": "一般考試入學",
+    "seats": 22,
+    "working": 2,
+    "review": 20,
+    "oral": 0,
+    "written": 80,
+    "subject_tags": [
+      "資料結構與演算法",
+      "作業系統",
+      "計算機組織/結構",
+      "線性代數",
+      "離散數學"
+    ],
+    "tags": [
+      "AI/機器學習",
+      "系統軟體"
+    ],
+    "start": "2026-12-01",
+    "end": "2026-12-12",
+    "exam": "2027-02-06",
+    "interview": null,
+    "result": "2027-03-12",
+    "history": [
+      {
+        "year": 115,
+        "rank": 5
+      },
+      {
+        "year": 114,
+        "rank": 8
+      }
+    ],
+    "demo": true,
+    "source": "https://www.ccu.edu.tw"
+  },
+  {
+    "domain": "eecs",
+    "insights": {
+      "reviewed_on": "2026-12-28",
+      "cross_background_friendly": "medium",
+      "rating_basis": "example",
+      "review_focus_tags": [
+        "專題與 GitHub 實作",
+        "實驗設計",
+        "核心課程成績"
+      ],
+      "community_rumor_summary": "以實作申請時，可把測試紀錄和版本歷程一起附上，面談再確認研究與開發工作的比例。",
+      "community_sources": [
+        {
+          "label": "資工推甄經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/259912262"
+        },
+        {
+          "label": "跨校申請經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/240634119"
+        },
+        {
+          "label": "PTT 跨考訪談",
+          "url": "https://www.ptt.cc/bbs/graduate/M.1553154188.A.826.html"
+        }
+      ],
+      "lab_resource_tags": [
+        "軟體開發與測試實驗室"
+      ],
+      "lab_source": "https://academic.ntut.edu.tw/9870/",
+      "top_job_roles": [
+        "軟體測試工程師",
+        "後端工程師"
+      ],
+      "job_source": "https://guide.104.com.tw/career/",
+      "career_track_ratio": {
+        "scope": "external",
+        "population": "東華大學資工系｜已就業碩士畢業生的領域分布，校方未標明調查年度",
+        "source": "https://www.csie.ndhu.edu.tw/alumni/%E5%B0%B1%E6%A5%AD%E6%83%85%E5%BD%A2/",
+        "values": [
+          {
+            "label": "資訊科技",
+            "percent": 64
+          },
+          {
+            "label": "工程與科學",
+            "percent": 23
+          },
+          {
+            "label": "製造相關",
+            "percent": 4
+          },
+          {
+            "label": "其他",
+            "percent": 9
+          }
+        ]
+      },
+      "dcard_search_url": "https://www.dcard.tw/search?query=%E5%8C%97%E7%A7%91%E5%A4%A7%E8%B3%87%E5%B7%A5+%E6%89%BE%E6%95%99%E6%8E%88"
+    },
+    "tier": "國立科大",
+    "seed": true,
+    "route": "單招",
+    "stats": [
+      {
+        "year": 113,
+        "applied": 191,
+        "admitted": 24
+      },
+      {
+        "year": 114,
+        "applied": 222,
+        "admitted": 25
+      },
+      {
+        "year": 115,
+        "applied": 253,
+        "admitted": 26
+      }
+    ],
+    "labs": [
+      {
+        "tag": "AI/機器學習",
+        "count": 5
+      },
+      {
+        "tag": "系統軟體",
+        "count": 10
+      }
+    ],
+    "id": "116-23",
+    "year": 116,
+    "school": "國立臺北科技大學",
+    "short": "北科大",
+    "system": "國立科大",
+    "city": "臺北市",
+    "campus": "忠孝校區",
+    "department": "資訊工程系",
+    "category": "資工類",
+    "track": "一般組",
+    "channel": "一般考試入學",
+    "seats": 23,
+    "working": 2,
+    "review": 20,
+    "oral": 0,
+    "written": 80,
+    "subject_tags": [
+      "資料結構與演算法",
+      "作業系統",
+      "計算機組織/結構",
+      "線性代數",
+      "離散數學"
+    ],
+    "tags": [
+      "AI/機器學習",
+      "系統軟體"
+    ],
+    "start": "2026-12-01",
+    "end": "2026-12-12",
+    "exam": "2027-02-12",
+    "interview": null,
+    "result": "2027-03-12",
+    "history": [
+      {
+        "year": 115,
+        "rank": 5
+      },
+      {
+        "year": 114,
+        "rank": 8
+      }
+    ],
+    "demo": true,
+    "source": "https://www.ntut.edu.tw"
+  },
+  {
+    "domain": "eecs",
+    "insights": {
+      "reviewed_on": "2026-12-28",
+      "cross_background_friendly": "medium",
+      "rating_basis": "example",
+      "review_focus_tags": [
+        "資安實作",
+        "競賽解題紀錄",
+        "核心課程成績"
+      ],
+      "community_rumor_summary": "面談時可詢問網路測試平台、環境建置與研究所需量測資料。",
+      "community_sources": [
+        {
+          "label": "資工推甄經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/259912262"
+        },
+        {
+          "label": "跨校申請經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/240634119"
+        },
+        {
+          "label": "PTT 跨考訪談",
+          "url": "https://www.ptt.cc/bbs/graduate/M.1553154188.A.826.html"
+        }
+      ],
+      "lab_resource_tags": [
+        "行動與無線網路研究",
+        "網路安全研究"
+      ],
+      "lab_source": "https://www.cs.nycu.edu.tw/intro/organization/network",
+      "top_job_roles": [
+        "網路工程師",
+        "資安工程師"
+      ],
+      "job_source": "https://guide.104.com.tw/career/",
+      "career_track_ratio": {
+        "scope": "external",
+        "population": "東華大學資工系｜已就業碩士畢業生的領域分布，校方未標明調查年度",
+        "source": "https://www.csie.ndhu.edu.tw/alumni/%E5%B0%B1%E6%A5%AD%E6%83%85%E5%BD%A2/",
+        "values": [
+          {
+            "label": "資訊科技",
+            "percent": 64
+          },
+          {
+            "label": "工程與科學",
+            "percent": 23
+          },
+          {
+            "label": "製造相關",
+            "percent": 4
+          },
+          {
+            "label": "其他",
+            "percent": 9
+          }
+        ]
+      },
+      "dcard_search_url": "https://www.dcard.tw/search?query=%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7%E7%B6%B2%E8%B7%AF%E5%B7%A5%E7%A8%8B%E6%89%80+%E6%89%BE%E6%95%99%E6%8E%88"
+    },
+    "tier": "頂大",
+    "route": "校內資訊聯招 810",
+    "session": "nycu-810",
+    "stats": [
+      {
+        "year": 113,
+        "applied": 234,
+        "admitted": 26
+      },
+      {
+        "year": 114,
+        "applied": 265,
+        "admitted": 27
+      },
+      {
+        "year": 115,
+        "applied": 296,
+        "admitted": 28
+      }
+    ],
+    "labs": [
+      {
+        "tag": "通訊網路",
+        "count": 8
+      },
+      {
+        "tag": "資訊安全/網路安全",
+        "count": 4
+      }
+    ],
+    "id": "116-24",
+    "year": 116,
+    "school": "國立陽明交通大學",
+    "short": "陽明交大",
+    "system": "一般國立",
+    "city": "新竹市",
+    "campus": "光復校區",
+    "department": "網路工程研究所",
+    "category": "資工類",
+    "track": "一般組",
+    "channel": "一般考試入學",
+    "seats": 24,
+    "working": 2,
+    "review": 20,
+    "oral": 0,
+    "written": 80,
+    "subject_tags": [
+      "資料結構與演算法",
+      "作業系統",
+      "計算機組織/結構",
+      "線性代數",
+      "離散數學"
+    ],
+    "tags": [
+      "通訊網路",
+      "資訊安全/網路安全"
+    ],
+    "start": "2026-12-01",
+    "end": "2026-12-12",
+    "exam": "2027-01-27",
+    "interview": null,
+    "result": "2027-03-12",
+    "history": [
+      {
+        "year": 115,
+        "rank": 5
+      },
+      {
+        "year": 114,
+        "rank": 8
+      }
+    ],
+    "demo": true,
+    "source": "https://iece.dee.nycu.edu.tw/pages.php?locale=tw&pa=about_research"
+  },
+  {
+    "domain": "eecs",
+    "insights": {
+      "reviewed_on": "2026-12-28",
+      "cross_background_friendly": "medium",
+      "rating_basis": "example",
+      "review_focus_tags": [
+        "電路設計專題",
+        "驗證與競賽紀錄",
+        "核心課程成績"
+      ],
+      "community_rumor_summary": "晶片設計題目可先詢問下線與量測排程，也要確認流片延遲時的論文安排。",
+      "community_sources": [
+        {
+          "label": "資工推甄經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/259912262"
+        },
+        {
+          "label": "跨校申請經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/240634119"
+        },
+        {
+          "label": "PTT 電類面談",
+          "url": "https://www.ptt.cc/bbs/graduate/M.1669300738.A.8D4.html"
+        }
+      ],
+      "lab_resource_tags": [
+        "IC 設計流程教學",
+        "矽晶片實現與產學合作"
+      ],
+      "lab_source": "https://iclab.iee.nycu.edu.tw/iclab/about.html",
+      "top_job_roles": [
+        "數位 IC 設計工程師",
+        "EDA 工程師"
+      ],
+      "job_source": "https://guide.104.com.tw/career/",
+      "career_track_ratio": {
+        "scope": "external",
+        "population": "東華大學資工系｜已就業碩士畢業生的領域分布，校方未標明調查年度",
+        "source": "https://www.csie.ndhu.edu.tw/alumni/%E5%B0%B1%E6%A5%AD%E6%83%85%E5%BD%A2/",
+        "values": [
+          {
+            "label": "資訊科技",
+            "percent": 64
+          },
+          {
+            "label": "工程與科學",
+            "percent": 23
+          },
+          {
+            "label": "製造相關",
+            "percent": 4
+          },
+          {
+            "label": "其他",
+            "percent": 9
+          }
+        ]
+      },
+      "dcard_search_url": "https://www.dcard.tw/search?query=%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7%E9%9B%BB%E5%AD%90%E6%89%80+%E4%B9%99%E7%B5%84+%E6%89%BE%E6%95%99%E6%8E%88"
+    },
+    "tier": "頂大",
+    "route": "台聯大聯招",
+    "stats": [
+      {
+        "year": 113,
+        "applied": 277,
+        "admitted": 28
+      },
+      {
+        "year": 114,
+        "applied": 308,
+        "admitted": 29
+      },
+      {
+        "year": 115,
+        "applied": 339,
+        "admitted": 30
+      }
+    ],
+    "labs": [
+      {
+        "tag": "數位IC/FPGA",
+        "count": 2
+      },
+      {
+        "tag": "系統軟體",
+        "count": 7
+      }
+    ],
+    "id": "116-25",
+    "year": 116,
+    "school": "國立陽明交通大學",
+    "short": "陽明交大",
+    "system": "一般國立",
+    "city": "新竹市",
+    "campus": "光復校區",
+    "department": "電子研究所",
+    "category": "電子類",
+    "track": "乙組",
+    "channel": "一般考試入學",
+    "seats": 25,
+    "working": 2,
+    "review": 20,
+    "oral": 0,
+    "written": 80,
+    "subject_tags": [
+      "電子學",
+      "工程數學"
+    ],
+    "tags": [
+      "數位IC/FPGA",
+      "系統軟體"
+    ],
+    "start": "2026-12-01",
+    "end": "2026-12-12",
+    "exam": "2027-02-08",
+    "interview": null,
+    "result": "2027-03-12",
+    "history": [
+      {
+        "year": 115,
+        "rank": 5
+      },
+      {
+        "year": 114,
+        "rank": 8
+      }
+    ],
+    "demo": true,
+    "source": "https://iece.dee.nycu.edu.tw/pages.php?locale=tw&pa=about_research"
+  },
+  {
+    "domain": "eecs",
+    "insights": {
+      "reviewed_on": "2026-12-28",
+      "cross_background_friendly": "medium",
+      "rating_basis": "example",
+      "review_focus_tags": [
+        "系統實作",
+        "CPE／程式競賽",
+        "核心課程成績"
+      ],
+      "community_rumor_summary": "若想做產學題目，可先確認專案交付、論文公開限制與可用的資料。",
+      "community_sources": [
+        {
+          "label": "資工推甄經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/259912262"
+        },
+        {
+          "label": "跨校申請經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/240634119"
+        },
+        {
+          "label": "PTT 跨考訪談",
+          "url": "https://www.ptt.cc/bbs/graduate/M.1553154188.A.826.html"
+        }
+      ],
+      "lab_resource_tags": [
+        "前瞻網路與系統",
+        "資料科學與商業智慧"
+      ],
+      "lab_source": "https://csie.nkust.edu.tw/labs.php",
+      "top_job_roles": [
+        "網路工程師",
+        "資料分析師"
+      ],
+      "job_source": "https://guide.104.com.tw/career/",
+      "career_track_ratio": {
+        "scope": "external",
+        "population": "東華大學資工系｜已就業碩士畢業生的領域分布，校方未標明調查年度",
+        "source": "https://www.csie.ndhu.edu.tw/alumni/%E5%B0%B1%E6%A5%AD%E6%83%85%E5%BD%A2/",
+        "values": [
+          {
+            "label": "資訊科技",
+            "percent": 64
+          },
+          {
+            "label": "工程與科學",
+            "percent": 23
+          },
+          {
+            "label": "製造相關",
+            "percent": 4
+          },
+          {
+            "label": "其他",
+            "percent": 9
+          }
+        ]
+      },
+      "dcard_search_url": "https://www.dcard.tw/search?query=%E9%AB%98%E7%A7%91%E5%A4%A7%E8%B3%87%E5%B7%A5+%E6%89%BE%E6%95%99%E6%8E%88"
+    },
+    "tier": "國立科大",
+    "route": "單招",
+    "stats": [
+      {
+        "year": 113,
+        "applied": 320,
+        "admitted": 30
+      },
+      {
+        "year": 114,
+        "applied": 351,
+        "admitted": 31
+      },
+      {
+        "year": 115,
+        "applied": 382,
+        "admitted": 32
+      }
+    ],
+    "labs": [
+      {
+        "tag": "系統軟體",
+        "count": 5
+      },
+      {
+        "tag": "通訊網路",
+        "count": 10
+      }
+    ],
+    "id": "116-26",
+    "year": 116,
+    "school": "國立高雄科技大學",
+    "short": "高科大",
+    "system": "國立科大",
+    "city": "高雄市",
+    "campus": "建工校區",
+    "department": "資訊工程系",
+    "category": "資工類",
+    "track": "一般組",
+    "channel": "一般考試入學",
+    "seats": 26,
+    "working": 2,
+    "review": 20,
+    "oral": 0,
+    "written": 80,
+    "subject_tags": [
+      "資料結構與演算法",
+      "作業系統",
+      "計算機組織/結構"
+    ],
+    "tags": [
+      "系統軟體",
+      "通訊網路"
+    ],
+    "start": "2026-12-01",
+    "end": "2026-12-12",
+    "exam": "2027-02-13",
+    "interview": null,
+    "result": "2027-03-12",
+    "history": [
+      {
+        "year": 115,
+        "rank": 5
+      },
+      {
+        "year": 114,
+        "rank": 8
+      }
+    ],
+    "demo": true,
+    "source": "https://www.nkust.edu.tw/"
+  },
+  {
+    "domain": "eecs",
+    "insights": {
+      "reviewed_on": "2026-12-28",
+      "cross_background_friendly": "medium",
+      "rating_basis": "example",
+      "review_focus_tags": [
+        "系統實作",
+        "CPE／程式競賽",
+        "核心課程成績"
+      ],
+      "community_rumor_summary": "想同時實習與做研究，可先確認實驗室出席規定和論文里程碑是否能配合。",
+      "community_sources": [
+        {
+          "label": "資工推甄經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/259912262"
+        },
+        {
+          "label": "跨校申請經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/240634119"
+        },
+        {
+          "label": "PTT 跨考訪談",
+          "url": "https://www.ptt.cc/bbs/graduate/M.1553154188.A.826.html"
+        }
+      ],
+      "lab_resource_tags": [
+        "系友職涯分享",
+        "企業實習交流"
+      ],
+      "lab_source": "https://www.csie.ntnu.edu.tw/index.php/career_2/",
+      "top_job_roles": [
+        "演算法工程師",
+        "軟體工程師"
+      ],
+      "job_source": "https://guide.104.com.tw/career/",
+      "career_track_ratio": {
+        "scope": "external",
+        "population": "東華大學資工系｜已就業碩士畢業生的領域分布，校方未標明調查年度",
+        "source": "https://www.csie.ndhu.edu.tw/alumni/%E5%B0%B1%E6%A5%AD%E6%83%85%E5%BD%A2/",
+        "values": [
+          {
+            "label": "資訊科技",
+            "percent": 64
+          },
+          {
+            "label": "工程與科學",
+            "percent": 23
+          },
+          {
+            "label": "製造相關",
+            "percent": 4
+          },
+          {
+            "label": "其他",
+            "percent": 9
+          }
+        ]
+      },
+      "dcard_search_url": "https://www.dcard.tw/search?query=%E5%8F%B0%E5%B8%AB%E5%A4%A7%E8%B3%87%E5%B7%A5+%E6%89%BE%E6%95%99%E6%8E%88"
+    },
+    "tier": "其他國立",
+    "route": "單招",
+    "stats": [
+      {
+        "year": 113,
+        "applied": 363,
+        "admitted": 32
+      },
+      {
+        "year": 114,
+        "applied": 394,
+        "admitted": 33
+      },
+      {
+        "year": 115,
+        "applied": 425,
+        "admitted": 27
+      }
+    ],
+    "labs": [
+      {
+        "tag": "系統軟體",
+        "count": 8
+      },
+      {
+        "tag": "通訊網路",
+        "count": 4
+      }
+    ],
+    "id": "116-27",
+    "year": 116,
+    "school": "國立臺灣師範大學",
+    "short": "臺師大",
+    "system": "一般國立",
+    "city": "臺北市",
+    "campus": "公館校區",
+    "department": "資訊工程學系",
+    "category": "資工類",
+    "track": "一般組",
+    "channel": "一般考試入學",
+    "seats": 27,
+    "working": 2,
+    "review": 20,
+    "oral": 0,
+    "written": 80,
+    "subject_tags": [
+      "資料結構與演算法",
+      "作業系統",
+      "計算機組織/結構"
+    ],
+    "tags": [
+      "系統軟體",
+      "通訊網路"
+    ],
+    "start": "2026-12-01",
+    "end": "2026-12-12",
+    "exam": "2027-02-13",
+    "interview": null,
+    "result": "2027-03-12",
+    "history": [
+      {
+        "year": 115,
+        "rank": 5
+      },
+      {
+        "year": 114,
+        "rank": 8
+      }
+    ],
+    "demo": true,
+    "source": "https://www.ntnu.edu.tw/"
+  },
+  {
+    "domain": "eecs",
+    "insights": {
+      "reviewed_on": "2026-12-28",
+      "cross_background_friendly": "medium",
+      "rating_basis": "example",
+      "review_focus_tags": [
+        "系統實作",
+        "CPE／程式競賽",
+        "核心課程成績"
+      ],
+      "community_rumor_summary": "規劃模型訓練前，先向實驗室確認伺服器帳號、排程與資料存取方式。",
+      "community_sources": [
+        {
+          "label": "資工推甄經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/259912262"
+        },
+        {
+          "label": "跨校申請經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/240634119"
+        },
+        {
+          "label": "PTT 跨考訪談",
+          "url": "https://www.ptt.cc/bbs/graduate/M.1553154188.A.826.html"
+        }
+      ],
+      "lab_resource_tags": [
+        "系級 AI 伺服器",
+        "校級 AI 教室"
+      ],
+      "lab_source": "https://r066.ntou.edu.tw/p/412-1063-13375.php?Lang=zh-tw",
+      "top_job_roles": [
+        "系統軟體工程師",
+        "硬體測試工程師"
+      ],
+      "job_source": "https://guide.104.com.tw/career/",
+      "career_track_ratio": {
+        "scope": "department",
+        "population": "海大資工全系｜資訊產業工作機會，未區分學制，頁面於民國 114 年更新",
+        "source": "https://cs.ntou.edu.tw/p/412-1063-7502.php?Lang=zh-tw",
+        "values": [
+          {
+            "label": "電腦周邊",
+            "percent": 21.6
+          },
+          {
+            "label": "電子零件",
+            "percent": 16.8
+          },
+          {
+            "label": "半導體",
+            "percent": 14.3
+          },
+          {
+            "label": "光電通訊器材",
+            "percent": 13
+          },
+          {
+            "label": "網際網路",
+            "percent": 11
+          },
+          {
+            "label": "軟體",
+            "percent": 8.9
+          },
+          {
+            "label": "電腦系統",
+            "percent": 6.7
+          },
+          {
+            "label": "資訊系統整合",
+            "percent": 4.6
+          },
+          {
+            "label": "多媒體影像",
+            "percent": 1.9
+          },
+          {
+            "label": "其他精密工業",
+            "percent": 1.2
+          }
+        ]
+      },
+      "dcard_search_url": "https://www.dcard.tw/search?query=%E6%B5%B7%E5%A4%A7%E8%B3%87%E5%B7%A5+%E6%89%BE%E6%95%99%E6%8E%88"
+    },
+    "tier": "其他國立",
+    "route": "單招",
+    "stats": [
+      {
+        "year": 113,
+        "applied": 406,
+        "admitted": 34
+      },
+      {
+        "year": 114,
+        "applied": 437,
+        "admitted": 28
+      },
+      {
+        "year": 115,
+        "applied": 468,
+        "admitted": 29
+      }
+    ],
+    "labs": [
+      {
+        "tag": "系統軟體",
+        "count": 2
+      },
+      {
+        "tag": "通訊網路",
+        "count": 7
+      }
+    ],
+    "id": "116-28",
+    "year": 116,
+    "school": "國立臺灣海洋大學",
+    "short": "海大",
+    "system": "一般國立",
+    "city": "基隆市",
+    "campus": "校本部",
+    "department": "資訊工程學系",
+    "category": "資工類",
+    "track": "一般組",
+    "channel": "一般考試入學",
+    "seats": 28,
+    "working": 2,
+    "review": 20,
+    "oral": 0,
+    "written": 80,
+    "subject_tags": [
+      "資料結構與演算法",
+      "作業系統",
+      "計算機組織/結構"
+    ],
+    "tags": [
+      "系統軟體",
+      "通訊網路"
+    ],
+    "start": "2026-12-01",
+    "end": "2026-12-12",
+    "exam": "2027-02-13",
+    "interview": null,
+    "result": "2027-03-12",
+    "history": [
+      {
+        "year": 115,
+        "rank": 5
+      },
+      {
+        "year": 114,
+        "rank": 8
+      }
+    ],
+    "demo": true,
+    "source": "https://www.ntou.edu.tw/"
+  },
+  {
+    "domain": "eecs",
+    "insights": {
+      "reviewed_on": "2026-12-28",
+      "cross_background_friendly": "medium",
+      "rating_basis": "example",
+      "review_focus_tags": [
+        "系統實作",
+        "CPE／程式競賽",
+        "核心課程成績"
+      ],
+      "community_rumor_summary": "選實驗室前先看最近的專題與論文，再詢問企業合作題目是否開放新生參與。",
+      "community_sources": [
+        {
+          "label": "資工推甄經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/259912262"
+        },
+        {
+          "label": "跨校申請經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/240634119"
+        },
+        {
+          "label": "PTT 跨考訪談",
+          "url": "https://www.ptt.cc/bbs/graduate/M.1553154188.A.826.html"
+        }
+      ],
+      "lab_resource_tags": [
+        "智慧型數據工程與分析",
+        "資通安全研究"
+      ],
+      "lab_source": "https://www.iecs.fcu.edu.tw/about/resource/",
+      "top_job_roles": [
+        "資料工程師",
+        "資安工程師"
+      ],
+      "job_source": "https://guide.104.com.tw/career/",
+      "career_track_ratio": {
+        "scope": "external",
+        "population": "東華大學資工系｜已就業碩士畢業生的領域分布，校方未標明調查年度",
+        "source": "https://www.csie.ndhu.edu.tw/alumni/%E5%B0%B1%E6%A5%AD%E6%83%85%E5%BD%A2/",
+        "values": [
+          {
+            "label": "資訊科技",
+            "percent": 64
+          },
+          {
+            "label": "工程與科學",
+            "percent": 23
+          },
+          {
+            "label": "製造相關",
+            "percent": 4
+          },
+          {
+            "label": "其他",
+            "percent": 9
+          }
+        ]
+      },
+      "dcard_search_url": "https://www.dcard.tw/search?query=%E9%80%A2%E7%94%B2%E8%B3%87%E5%B7%A5+%E6%89%BE%E6%95%99%E6%8E%88"
+    },
+    "tier": "私立",
+    "route": "單招",
+    "stats": [
+      {
+        "year": 113,
+        "applied": 449,
+        "admitted": 29
+      },
+      {
+        "year": 114,
+        "applied": 480,
+        "admitted": 30
+      },
+      {
+        "year": 115,
+        "applied": 511,
+        "admitted": 31
+      }
+    ],
+    "labs": [
+      {
+        "tag": "系統軟體",
+        "count": 5
+      },
+      {
+        "tag": "通訊網路",
+        "count": 10
+      }
+    ],
+    "id": "116-29",
+    "year": 116,
+    "school": "逢甲大學",
+    "short": "逢甲",
+    "system": "私立",
+    "city": "臺中市",
+    "campus": "校本部",
+    "department": "資訊工程學系",
+    "category": "資工類",
+    "track": "一般組",
+    "channel": "一般考試入學",
+    "seats": 29,
+    "working": 2,
+    "review": 20,
+    "oral": 0,
+    "written": 80,
+    "subject_tags": [
+      "資料結構與演算法",
+      "作業系統",
+      "計算機組織/結構"
+    ],
+    "tags": [
+      "系統軟體",
+      "通訊網路"
+    ],
+    "start": "2026-12-01",
+    "end": "2026-12-12",
+    "exam": "2027-02-13",
+    "interview": null,
+    "result": "2027-03-12",
+    "history": [
+      {
+        "year": 115,
+        "rank": 5
+      },
+      {
+        "year": 114,
+        "rank": 8
+      }
+    ],
+    "demo": true,
+    "source": "https://www.fcu.edu.tw/"
+  },
+  {
+    "domain": "eecs",
+    "insights": {
+      "reviewed_on": "2026-12-28",
+      "cross_background_friendly": "high",
+      "rating_basis": "example",
+      "review_focus_tags": [
+        "專題與 GitHub 實作",
+        "實驗設計",
+        "專題口試"
+      ],
+      "community_rumor_summary": "面談時可先問選題方式與論文發表要求；非本科生另需核對補修規定，並備妥原修課綱申請免修。",
+      "community_sources": [
+        {
+          "label": "資工推甄經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/259912262"
+        },
+        {
+          "label": "臺大補修規定",
+          "url": "https://www.csie.ntu.edu.tw/en/more_announcement/%E7%A2%A9%E5%A3%AB%E7%8F%AD%E9%9D%9E%E6%9C%AC%E7%A7%91%E7%B3%BB%E8%A3%9C%E4%BF%AE%E5%AD%B8%E7%A7%91%E7%9B%B8%E9%97%9C%E8%A6%8F%E5%AE%9A-89496588"
+        },
+        {
+          "label": "PTT 臺大訪談",
+          "url": "https://www.ptt.cc/bbs/graduate/M.1646817064.A.E46.html"
+        }
+      ],
+      "lab_resource_tags": [
+        "數位邏輯實驗室",
+        "工作站教室"
+      ],
+      "lab_source": "https://www.csie.ntu.edu.tw/zh_tw/Admission/Announcement12/%E5%B8%B8%E8%A6%8B%E5%95%8F%E9%A1%8C%E7%AD%94%E8%A9%A2-24791366",
+      "top_job_roles": [
+        "系統軟體工程師",
+        "嵌入式工程師"
+      ],
+      "job_source": "https://guide.104.com.tw/career/",
+      "career_track_ratio": {
+        "scope": "external",
+        "population": "東華大學資工系｜已就業碩士畢業生的領域分布，校方未標明調查年度",
+        "source": "https://www.csie.ndhu.edu.tw/alumni/%E5%B0%B1%E6%A5%AD%E6%83%85%E5%BD%A2/",
+        "values": [
+          {
+            "label": "資訊科技",
+            "percent": 64
+          },
+          {
+            "label": "工程與科學",
+            "percent": 23
+          },
+          {
+            "label": "製造相關",
+            "percent": 4
+          },
+          {
+            "label": "其他",
+            "percent": 9
+          }
+        ]
+      },
+      "dcard_search_url": "https://www.dcard.tw/search?query=%E5%8F%B0%E5%A4%A7%E8%B3%87%E5%B7%A5+%E6%8E%A8%E7%94%84"
+    },
+    "tier": "頂大",
+    "seed": false,
+    "route": "單招",
+    "stats": [
+      {
+        "year": 113,
+        "applied": 492,
+        "admitted": 21
+      },
+      {
+        "year": 114,
+        "applied": 523,
+        "admitted": 22
+      },
+      {
+        "year": 115,
+        "applied": 554,
+        "admitted": 23
+      }
+    ],
+    "labs": [
+      {
+        "tag": "AI/機器學習",
+        "count": 8
+      },
+      {
+        "tag": "系統軟體",
+        "count": 4
+      }
+    ],
+    "id": "116-1-review",
+    "year": 116,
+    "school": "國立臺灣大學",
+    "short": "臺大",
+    "system": "一般國立",
+    "city": "臺北市",
+    "campus": "校總區",
+    "department": "資訊工程學系",
+    "category": "資工類",
+    "track": "甲組",
+    "channel": "甄試入學",
+    "seats": 20,
+    "working": 0,
+    "review": 60,
+    "oral": 40,
+    "written": 0,
+    "subject_tags": [],
+    "tags": [
+      "AI/機器學習",
+      "系統軟體"
+    ],
+    "start": "2026-10-01",
+    "end": "2026-10-08",
+    "exam": null,
+    "interview": "2026-11-05",
+    "result": "2026-11-21",
+    "history": [
+      {
+        "year": 115,
+        "rank": 5
+      },
+      {
+        "year": 114,
+        "rank": 8
+      }
+    ],
+    "demo": true,
+    "source": "https://www.aca.ntu.edu.tw"
+  },
+  {
+    "domain": "eecs",
+    "insights": {
+      "reviewed_on": "2026-12-28",
+      "cross_background_friendly": "high",
+      "rating_basis": "example",
+      "review_focus_tags": [
+        "專題與 GitHub 實作",
+        "實驗設計",
+        "專題口試"
+      ],
+      "community_rumor_summary": "找教授的討論常提到畢業條件和計畫分工，面談時可分別詢問論文門檻與每週投入時間。",
+      "community_sources": [
+        {
+          "label": "資工推甄經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/259912262"
+        },
+        {
+          "label": "找教授討論",
+          "url": "https://www.dcard.tw/f/graduate_school/p/260504738"
+        },
+        {
+          "label": "PTT 清大訪談",
+          "url": "https://www.ptt.cc/bbs/graduate/M.1646123474.A.996.html"
+        }
+      ],
+      "lab_resource_tags": [
+        "系級主機代管機房",
+        "實驗室網路"
+      ],
+      "lab_source": "https://www.cs.nthu.edu.tw/~cscc/site/serverroom",
+      "top_job_roles": [
+        "系統工程師",
+        "軟體工程師"
+      ],
+      "job_source": "https://guide.104.com.tw/career/",
+      "career_track_ratio": {
+        "scope": "external",
+        "population": "東華大學資工系｜已就業碩士畢業生的領域分布，校方未標明調查年度",
+        "source": "https://www.csie.ndhu.edu.tw/alumni/%E5%B0%B1%E6%A5%AD%E6%83%85%E5%BD%A2/",
+        "values": [
+          {
+            "label": "資訊科技",
+            "percent": 64
+          },
+          {
+            "label": "工程與科學",
+            "percent": 23
+          },
+          {
+            "label": "製造相關",
+            "percent": 4
+          },
+          {
+            "label": "其他",
+            "percent": 9
+          }
+        ]
+      },
+      "dcard_search_url": "https://www.dcard.tw/search?query=%E6%B8%85%E5%A4%A7%E8%B3%87%E5%B7%A5+%E6%8E%A8%E7%94%84"
+    },
+    "tier": "頂大",
+    "seed": false,
+    "route": "單招",
+    "stats": [
+      {
+        "year": 113,
+        "applied": 535,
+        "admitted": 24
+      },
+      {
+        "year": 114,
+        "applied": 126,
+        "admitted": 25
+      },
+      {
+        "year": 115,
+        "applied": 157,
+        "admitted": 26
+      }
+    ],
+    "labs": [
+      {
+        "tag": "AI/機器學習",
+        "count": 2
+      },
+      {
+        "tag": "系統軟體",
+        "count": 7
+      }
+    ],
+    "id": "116-16-review",
+    "year": 116,
+    "school": "國立清華大學",
+    "short": "清大",
+    "system": "一般國立",
+    "city": "新竹市",
+    "campus": "校本部",
+    "department": "資訊工程學系",
+    "category": "資工類",
+    "track": "甲組",
+    "channel": "甄試入學",
+    "seats": 22,
+    "working": 0,
+    "review": 60,
+    "oral": 40,
+    "written": 0,
+    "subject_tags": [],
+    "tags": [
+      "AI/機器學習",
+      "系統軟體"
+    ],
+    "start": "2026-10-01",
+    "end": "2026-10-08",
+    "exam": null,
+    "interview": "2026-11-06",
+    "result": "2026-11-21",
+    "history": [
+      {
+        "year": 115,
+        "rank": 5
+      },
+      {
+        "year": 114,
+        "rank": 8
+      }
+    ],
+    "demo": true,
+    "source": "https://eecs.site.nthu.edu.tw/p/412-1005-154.php?Lang=zh-tw"
+  },
+  {
+    "domain": "eecs",
+    "insights": {
+      "reviewed_on": "2026-12-28",
+      "cross_background_friendly": "high",
+      "rating_basis": "example",
+      "review_focus_tags": [
+        "專題與 GitHub 實作",
+        "實驗設計",
+        "專題口試"
+      ],
+      "community_rumor_summary": "跨考生分享會附上程式作品、報考動機與相關經歷；聯絡前先確認所別，再直接向老師詢問名額。",
+      "community_sources": [
+        {
+          "label": "資工推甄經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/259912262"
+        },
+        {
+          "label": "跨校申請經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/240634119"
+        },
+        {
+          "label": "PTT 跨考訪談",
+          "url": "https://www.ptt.cc/bbs/graduate/M.1553154188.A.826.html"
+        }
+      ],
+      "lab_resource_tags": [
+        "資工系機房代管",
+        "網路維運"
+      ],
+      "lab_source": "https://csdrive.cs.nycu.edu.tw/release/b7bf426e-5997-4b4b-be6c-b12a395f23ab#page=14",
+      "top_job_roles": [
+        "軟體工程師",
+        "系統工程師"
+      ],
+      "job_source": "https://guide.104.com.tw/career/",
+      "career_track_ratio": {
+        "scope": "external",
+        "population": "東華大學資工系｜已就業碩士畢業生的領域分布，校方未標明調查年度",
+        "source": "https://www.csie.ndhu.edu.tw/alumni/%E5%B0%B1%E6%A5%AD%E6%83%85%E5%BD%A2/",
+        "values": [
+          {
+            "label": "資訊科技",
+            "percent": 64
+          },
+          {
+            "label": "工程與科學",
+            "percent": 23
+          },
+          {
+            "label": "製造相關",
+            "percent": 4
+          },
+          {
+            "label": "其他",
+            "percent": 9
+          }
+        ]
+      },
+      "dcard_search_url": "https://www.dcard.tw/search?query=%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7%E8%B3%87%E5%B7%A5+%E6%8E%A8%E7%94%84"
+    },
+    "tier": "頂大",
+    "seed": false,
+    "route": "單招",
+    "stats": [
+      {
+        "year": 113,
+        "applied": 138,
+        "admitted": 27
+      },
+      {
+        "year": 114,
+        "applied": 169,
+        "admitted": 28
+      },
+      {
+        "year": 115,
+        "applied": 200,
+        "admitted": 29
+      }
+    ],
+    "labs": [
+      {
+        "tag": "AI/機器學習",
+        "count": 5
+      },
+      {
+        "tag": "系統軟體",
+        "count": 10
+      }
+    ],
+    "id": "116-17-review",
+    "year": 116,
+    "school": "國立陽明交通大學",
+    "short": "陽明交大",
+    "system": "一般國立",
+    "city": "新竹市",
+    "campus": "光復校區",
+    "department": "資訊科學與工程研究所",
+    "category": "資工類",
+    "track": "甲組",
+    "channel": "甄試入學",
+    "seats": 24,
+    "working": 0,
+    "review": 60,
+    "oral": 40,
+    "written": 0,
+    "subject_tags": [],
+    "tags": [
+      "AI/機器學習",
+      "系統軟體"
+    ],
+    "start": "2026-10-01",
+    "end": "2026-10-08",
+    "exam": null,
+    "interview": "2026-11-07",
+    "result": "2026-11-21",
+    "history": [
+      {
+        "year": 115,
+        "rank": 5
+      },
+      {
+        "year": 114,
+        "rank": 8
+      }
+    ],
+    "demo": true,
+    "source": "https://exam.nycu.edu.tw/ma-me.html"
+  },
+  {
+    "domain": "eecs",
+    "insights": {
+      "reviewed_on": "2026-12-28",
+      "cross_background_friendly": "high",
+      "rating_basis": "example",
+      "review_focus_tags": [
+        "專題與 GitHub 實作",
+        "實驗設計",
+        "專題口試"
+      ],
+      "community_rumor_summary": "比較嵌入式或神經運算實驗室時，先問能否自訂題目，再確認實驗設備的使用時段。",
+      "community_sources": [
+        {
+          "label": "資工推甄經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/259912262"
+        },
+        {
+          "label": "實驗室面談經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/260980101"
+        },
+        {
+          "label": "PTT 跨考訪談",
+          "url": "https://www.ptt.cc/bbs/graduate/M.1553154188.A.826.html"
+        }
+      ],
+      "lab_resource_tags": [
+        "聯網嵌入式實驗室",
+        "神經運算研究"
+      ],
+      "lab_source": "https://www.csie.ncku.edu.tw/zh-hant/research/lab",
+      "top_job_roles": [
+        "嵌入式工程師",
+        "演算法工程師"
+      ],
+      "job_source": "https://guide.104.com.tw/career/",
+      "career_track_ratio": {
+        "scope": "external",
+        "population": "東華大學資工系｜已就業碩士畢業生的領域分布，校方未標明調查年度",
+        "source": "https://www.csie.ndhu.edu.tw/alumni/%E5%B0%B1%E6%A5%AD%E6%83%85%E5%BD%A2/",
+        "values": [
+          {
+            "label": "資訊科技",
+            "percent": 64
+          },
+          {
+            "label": "工程與科學",
+            "percent": 23
+          },
+          {
+            "label": "製造相關",
+            "percent": 4
+          },
+          {
+            "label": "其他",
+            "percent": 9
+          }
+        ]
+      },
+      "dcard_search_url": "https://www.dcard.tw/search?query=%E6%88%90%E5%A4%A7%E8%B3%87%E5%B7%A5+%E6%8E%A8%E7%94%84"
+    },
+    "tier": "頂大",
+    "seed": false,
+    "route": "單招",
+    "stats": [
+      {
+        "year": 113,
+        "applied": 181,
+        "admitted": 30
+      },
+      {
+        "year": 114,
+        "applied": 212,
+        "admitted": 31
+      },
+      {
+        "year": 115,
+        "applied": 243,
+        "admitted": 32
+      }
+    ],
+    "labs": [
+      {
+        "tag": "AI/機器學習",
+        "count": 8
+      },
+      {
+        "tag": "系統軟體",
+        "count": 4
+      }
+    ],
+    "id": "116-18-review",
+    "year": 116,
+    "school": "國立成功大學",
+    "short": "成大",
+    "system": "一般國立",
+    "city": "臺南市",
+    "campus": "成功校區",
+    "department": "資訊工程學系",
+    "category": "資工類",
+    "track": "甲組",
+    "channel": "甄試入學",
+    "seats": 26,
+    "working": 0,
+    "review": 60,
+    "oral": 40,
+    "written": 0,
+    "subject_tags": [],
+    "tags": [
+      "AI/機器學習",
+      "系統軟體"
+    ],
+    "start": "2026-10-01",
+    "end": "2026-10-08",
+    "exam": null,
+    "interview": "2026-11-08",
+    "result": "2026-11-21",
+    "history": [
+      {
+        "year": 115,
+        "rank": 5
+      },
+      {
+        "year": 114,
+        "rank": 8
+      }
+    ],
+    "demo": true,
+    "source": "https://www.csie.ncku.edu.tw"
+  },
+  {
+    "domain": "eecs",
+    "insights": {
+      "reviewed_on": "2026-12-28",
+      "cross_background_friendly": "high",
+      "rating_basis": "example",
+      "review_focus_tags": [
+        "專題與 GitHub 實作",
+        "實驗設計",
+        "專題口試"
+      ],
+      "community_rumor_summary": "備取期間可先詢問實驗室收生時程，說明仍在等待其他校結果，並確認補修安排。",
+      "community_sources": [
+        {
+          "label": "資工推甄經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/259912262"
+        },
+        {
+          "label": "跨校申請經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/240634119"
+        },
+        {
+          "label": "PTT 備取選校",
+          "url": "https://www.ptt.cc/bbs/graduate/M.1607930143.A.243.html"
+        }
+      ],
+      "lab_resource_tags": [
+        "電腦視覺研究",
+        "網路與邊緣運算"
+      ],
+      "lab_source": "https://www.csie.ncu.edu.tw/p/412-1013-1901.php?Lang=zh-tw",
+      "top_job_roles": [
+        "電腦視覺工程師",
+        "後端工程師"
+      ],
+      "job_source": "https://guide.104.com.tw/career/",
+      "career_track_ratio": {
+        "scope": "external",
+        "population": "東華大學資工系｜已就業碩士畢業生的領域分布，校方未標明調查年度",
+        "source": "https://www.csie.ndhu.edu.tw/alumni/%E5%B0%B1%E6%A5%AD%E6%83%85%E5%BD%A2/",
+        "values": [
+          {
+            "label": "資訊科技",
+            "percent": 64
+          },
+          {
+            "label": "工程與科學",
+            "percent": 23
+          },
+          {
+            "label": "製造相關",
+            "percent": 4
+          },
+          {
+            "label": "其他",
+            "percent": 9
+          }
+        ]
+      },
+      "dcard_search_url": "https://www.dcard.tw/search?query=%E4%B8%AD%E5%A4%AE%E8%B3%87%E5%B7%A5+%E6%8E%A8%E7%94%84"
+    },
+    "tier": "中字輩",
+    "seed": false,
+    "route": "單招",
+    "stats": [
+      {
+        "year": 113,
+        "applied": 224,
+        "admitted": 33
+      },
+      {
+        "year": 114,
+        "applied": 255,
+        "admitted": 34
+      },
+      {
+        "year": 115,
+        "applied": 286,
+        "admitted": 28
+      }
+    ],
+    "labs": [
+      {
+        "tag": "AI/機器學習",
+        "count": 2
+      },
+      {
+        "tag": "系統軟體",
+        "count": 7
+      }
+    ],
+    "id": "116-19-review",
+    "year": 116,
+    "school": "國立中央大學",
+    "short": "中央",
+    "system": "一般國立",
+    "city": "桃園市",
+    "campus": "中壢校區",
+    "department": "資訊工程學系",
+    "category": "資工類",
+    "track": "一般組",
+    "channel": "甄試入學",
+    "seats": 28,
+    "working": 0,
+    "review": 60,
+    "oral": 40,
+    "written": 0,
+    "subject_tags": [],
+    "tags": [
+      "AI/機器學習",
+      "系統軟體"
+    ],
+    "start": "2026-10-01",
+    "end": "2026-10-08",
+    "exam": null,
+    "interview": "2026-11-05",
+    "result": "2026-11-21",
+    "history": [
+      {
+        "year": 115,
+        "rank": 5
+      },
+      {
+        "year": 114,
+        "rank": 8
+      }
+    ],
+    "demo": true,
+    "source": "https://www.ncu.edu.tw"
+  },
+  {
+    "domain": "eecs",
+    "insights": {
+      "reviewed_on": "2026-12-28",
+      "cross_background_friendly": "high",
+      "rating_basis": "example",
+      "review_focus_tags": [
+        "專題與 GitHub 實作",
+        "實驗設計",
+        "專題口試"
+      ],
+      "community_rumor_summary": "跨領域申請案例常列出原系成績、程式能力與專題，應分開交代個人實作貢獻和團隊成果。",
+      "community_sources": [
+        {
+          "label": "資工推甄經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/259912262"
+        },
+        {
+          "label": "跨考個案",
+          "url": "https://www.dcard.tw/f/graduate_school/p/254657121"
+        },
+        {
+          "label": "PTT 跨考訪談",
+          "url": "https://www.ptt.cc/bbs/graduate/M.1553154188.A.826.html"
+        }
+      ],
+      "lab_resource_tags": [
+        "軟硬體產學合作",
+        "嵌入式系統研究"
+      ],
+      "lab_source": "https://hs.nsysu.edu.tw/p/405-1078-226791%2Cc20361.php?Lang=zh-tw",
+      "top_job_roles": [
+        "韌體工程師",
+        "網路工程師"
+      ],
+      "job_source": "https://guide.104.com.tw/career/",
+      "career_track_ratio": {
+        "scope": "external",
+        "population": "東華大學資工系｜已就業碩士畢業生的領域分布，校方未標明調查年度",
+        "source": "https://www.csie.ndhu.edu.tw/alumni/%E5%B0%B1%E6%A5%AD%E6%83%85%E5%BD%A2/",
+        "values": [
+          {
+            "label": "資訊科技",
+            "percent": 64
+          },
+          {
+            "label": "工程與科學",
+            "percent": 23
+          },
+          {
+            "label": "製造相關",
+            "percent": 4
+          },
+          {
+            "label": "其他",
+            "percent": 9
+          }
+        ]
+      },
+      "dcard_search_url": "https://www.dcard.tw/search?query=%E4%B8%AD%E5%B1%B1%E8%B3%87%E5%B7%A5+%E6%8E%A8%E7%94%84"
+    },
+    "tier": "中字輩",
+    "seed": false,
+    "route": "單招",
+    "stats": [
+      {
+        "year": 113,
+        "applied": 267,
+        "admitted": 36
+      },
+      {
+        "year": 114,
+        "applied": 298,
+        "admitted": 30
+      },
+      {
+        "year": 115,
+        "applied": 329,
+        "admitted": 31
+      }
+    ],
+    "labs": [
+      {
+        "tag": "AI/機器學習",
+        "count": 5
+      },
+      {
+        "tag": "系統軟體",
+        "count": 10
+      }
+    ],
+    "id": "116-20-review",
+    "year": 116,
+    "school": "國立中山大學",
+    "short": "中山",
+    "system": "一般國立",
+    "city": "高雄市",
+    "campus": "西子灣校區",
+    "department": "資訊工程學系",
+    "category": "資工類",
+    "track": "甲組",
+    "channel": "甄試入學",
+    "seats": 30,
+    "working": 0,
+    "review": 60,
+    "oral": 40,
+    "written": 0,
+    "subject_tags": [],
+    "tags": [
+      "AI/機器學習",
+      "系統軟體"
+    ],
+    "start": "2026-10-01",
+    "end": "2026-10-08",
+    "exam": null,
+    "interview": "2026-11-06",
+    "result": "2026-11-21",
+    "history": [
+      {
+        "year": 115,
+        "rank": 5
+      },
+      {
+        "year": 114,
+        "rank": 8
+      }
+    ],
+    "demo": true,
+    "source": "https://www.nsysu.edu.tw"
+  },
+  {
+    "domain": "eecs",
+    "insights": {
+      "reviewed_on": "2026-12-28",
+      "cross_background_friendly": "high",
+      "rating_basis": "example",
+      "review_focus_tags": [
+        "專題與 GitHub 實作",
+        "實驗設計",
+        "專題口試"
+      ],
+      "community_rumor_summary": "系上有公開實驗室缺額表，寄信前先看表格適用的組別與更新日期，再向老師確認。",
+      "community_sources": [
+        {
+          "label": "資工推甄經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/259912262"
+        },
+        {
+          "label": "中興缺額表",
+          "url": "https://cs.nchu.edu.tw/p/412-1002-253.php?Lang=zh-tw"
+        },
+        {
+          "label": "PTT 跨考訪談",
+          "url": "https://www.ptt.cc/bbs/graduate/M.1553154188.A.826.html"
+        }
+      ],
+      "lab_resource_tags": [
+        "系統與網路實驗室",
+        "自然語言處理實驗室"
+      ],
+      "lab_source": "https://cs.nchu.edu.tw/p/412-1002-253.php?Lang=zh-tw",
+      "top_job_roles": [
+        "系統工程師",
+        "自然語言處理工程師"
+      ],
+      "job_source": "https://guide.104.com.tw/career/",
+      "career_track_ratio": {
+        "scope": "external",
+        "population": "東華大學資工系｜已就業碩士畢業生的領域分布，校方未標明調查年度",
+        "source": "https://www.csie.ndhu.edu.tw/alumni/%E5%B0%B1%E6%A5%AD%E6%83%85%E5%BD%A2/",
+        "values": [
+          {
+            "label": "資訊科技",
+            "percent": 64
+          },
+          {
+            "label": "工程與科學",
+            "percent": 23
+          },
+          {
+            "label": "製造相關",
+            "percent": 4
+          },
+          {
+            "label": "其他",
+            "percent": 9
+          }
+        ]
+      },
+      "dcard_search_url": "https://www.dcard.tw/search?query=%E4%B8%AD%E8%88%88%E8%B3%87%E5%B7%A5+%E6%8E%A8%E7%94%84"
+    },
+    "tier": "中字輩",
+    "seed": false,
+    "route": "單招",
+    "stats": [
+      {
+        "year": 113,
+        "applied": 310,
+        "admitted": 32
+      },
+      {
+        "year": 114,
+        "applied": 341,
+        "admitted": 33
+      },
+      {
+        "year": 115,
+        "applied": 372,
+        "admitted": 34
+      }
+    ],
+    "labs": [
+      {
+        "tag": "AI/機器學習",
+        "count": 8
+      },
+      {
+        "tag": "系統軟體",
+        "count": 4
+      }
+    ],
+    "id": "116-21-review",
+    "year": 116,
+    "school": "國立中興大學",
+    "short": "中興",
+    "system": "一般國立",
+    "city": "臺中市",
+    "campus": "校本部",
+    "department": "資訊工程學系",
+    "category": "資工類",
+    "track": "甲組",
+    "channel": "甄試入學",
+    "seats": 32,
+    "working": 0,
+    "review": 60,
+    "oral": 40,
+    "written": 0,
+    "subject_tags": [],
+    "tags": [
+      "AI/機器學習",
+      "系統軟體"
+    ],
+    "start": "2026-10-01",
+    "end": "2026-10-08",
+    "exam": null,
+    "interview": "2026-11-07",
+    "result": "2026-11-21",
+    "history": [
+      {
+        "year": 115,
+        "rank": 5
+      },
+      {
+        "year": 114,
+        "rank": 8
+      }
+    ],
+    "demo": true,
+    "source": "https://www.nchu.edu.tw"
+  },
+  {
+    "domain": "eecs",
+    "insights": {
+      "reviewed_on": "2026-12-28",
+      "cross_background_friendly": "high",
+      "rating_basis": "example",
+      "review_focus_tags": [
+        "專題與 GitHub 實作",
+        "實驗設計",
+        "專題口試"
+      ],
+      "community_rumor_summary": "備取期間可先詢問實驗室收生時程，說明仍在等待其他校結果，並確認補修安排。",
+      "community_sources": [
+        {
+          "label": "資工推甄經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/259912262"
+        },
+        {
+          "label": "實驗室面談經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/260980101"
+        },
+        {
+          "label": "PTT 備取選校",
+          "url": "https://www.ptt.cc/bbs/graduate/M.1607930143.A.243.html"
+        }
+      ],
+      "lab_resource_tags": [
+        "生物資訊實驗室",
+        "跨校研究交流"
+      ],
+      "lab_source": "https://bioinfo.cs.ccu.edu.tw/bioinfo/index.html",
+      "top_job_roles": [
+        "資料工程師",
+        "軟體工程師"
+      ],
+      "job_source": "https://guide.104.com.tw/career/",
+      "career_track_ratio": {
+        "scope": "external",
+        "population": "東華大學資工系｜已就業碩士畢業生的領域分布，校方未標明調查年度",
+        "source": "https://www.csie.ndhu.edu.tw/alumni/%E5%B0%B1%E6%A5%AD%E6%83%85%E5%BD%A2/",
+        "values": [
+          {
+            "label": "資訊科技",
+            "percent": 64
+          },
+          {
+            "label": "工程與科學",
+            "percent": 23
+          },
+          {
+            "label": "製造相關",
+            "percent": 4
+          },
+          {
+            "label": "其他",
+            "percent": 9
+          }
+        ]
+      },
+      "dcard_search_url": "https://www.dcard.tw/search?query=%E4%B8%AD%E6%AD%A3%E8%B3%87%E5%B7%A5+%E6%8E%A8%E7%94%84"
+    },
+    "tier": "中字輩",
+    "seed": false,
+    "route": "單招",
+    "stats": [
+      {
+        "year": 113,
+        "applied": 353,
+        "admitted": 35
+      },
+      {
+        "year": 114,
+        "applied": 384,
+        "admitted": 36
+      },
+      {
+        "year": 115,
+        "applied": 415,
+        "admitted": 37
+      }
+    ],
+    "labs": [
+      {
+        "tag": "AI/機器學習",
+        "count": 2
+      },
+      {
+        "tag": "系統軟體",
+        "count": 7
+      }
+    ],
+    "id": "116-22-review",
+    "year": 116,
+    "school": "國立中正大學",
+    "short": "中正",
+    "system": "一般國立",
+    "city": "嘉義縣",
+    "campus": "民雄校區",
+    "department": "資訊工程學系",
+    "category": "資工類",
+    "track": "一般組",
+    "channel": "甄試入學",
+    "seats": 34,
+    "working": 0,
+    "review": 60,
+    "oral": 40,
+    "written": 0,
+    "subject_tags": [],
+    "tags": [
+      "AI/機器學習",
+      "系統軟體"
+    ],
+    "start": "2026-10-01",
+    "end": "2026-10-08",
+    "exam": null,
+    "interview": "2026-11-08",
+    "result": "2026-11-21",
+    "history": [
+      {
+        "year": 115,
+        "rank": 5
+      },
+      {
+        "year": 114,
+        "rank": 8
+      }
+    ],
+    "demo": true,
+    "source": "https://www.ccu.edu.tw"
+  },
+  {
+    "domain": "eecs",
+    "insights": {
+      "reviewed_on": "2026-12-28",
+      "cross_background_friendly": "high",
+      "rating_basis": "example",
+      "review_focus_tags": [
+        "專題與 GitHub 實作",
+        "實驗設計",
+        "專題口試"
+      ],
+      "community_rumor_summary": "實驗室面談方式各異，除了專題簡報，也可準備口頭說明一篇相關論文的問題與限制。",
+      "community_sources": [
+        {
+          "label": "資工推甄經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/259912262"
+        },
+        {
+          "label": "實驗室面談經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/260980101"
+        },
+        {
+          "label": "PTT 跨考訪談",
+          "url": "https://www.ptt.cc/bbs/graduate/M.1553154188.A.826.html"
+        }
+      ],
+      "lab_resource_tags": [
+        "儲存與系統設計",
+        "系統與網路安全"
+      ],
+      "lab_source": "https://csie-r.ntust.edu.tw/p/412-1038-3010.php?Lang=zh-tw",
+      "top_job_roles": [
+        "系統工程師",
+        "硬體研發工程師"
+      ],
+      "job_source": "https://guide.104.com.tw/career/schoolMajor/5020000000/520114/?exp=10",
+      "career_track_ratio": {
+        "scope": "external",
+        "population": "東華大學資工系｜已就業碩士畢業生的領域分布，校方未標明調查年度",
+        "source": "https://www.csie.ndhu.edu.tw/alumni/%E5%B0%B1%E6%A5%AD%E6%83%85%E5%BD%A2/",
+        "values": [
+          {
+            "label": "資訊科技",
+            "percent": 64
+          },
+          {
+            "label": "工程與科學",
+            "percent": 23
+          },
+          {
+            "label": "製造相關",
+            "percent": 4
+          },
+          {
+            "label": "其他",
+            "percent": 9
+          }
+        ]
+      },
+      "dcard_search_url": "https://www.dcard.tw/search?query=%E5%8F%B0%E7%A7%91%E5%A4%A7%E8%B3%87%E5%B7%A5+%E6%8E%A8%E7%94%84"
+    },
+    "tier": "國立科大",
+    "seed": false,
+    "route": "單招",
+    "stats": [
+      {
+        "year": 113,
+        "applied": 396,
+        "admitted": 38
+      },
+      {
+        "year": 114,
+        "applied": 427,
+        "admitted": 39
+      },
+      {
+        "year": 115,
+        "applied": 458,
+        "admitted": 40
+      }
+    ],
+    "labs": [
+      {
+        "tag": "AI/機器學習",
+        "count": 5
+      },
+      {
+        "tag": "系統軟體",
+        "count": 10
+      }
+    ],
+    "id": "116-10-review",
+    "year": 116,
+    "school": "國立臺灣科技大學",
+    "short": "臺科大",
+    "system": "國立科大",
+    "city": "臺北市",
+    "campus": "公館校區",
+    "department": "資訊工程系",
+    "category": "資工類",
+    "track": "甲組",
+    "channel": "甄試入學",
+    "seats": 36,
+    "working": 0,
+    "review": 60,
+    "oral": 40,
+    "written": 0,
+    "subject_tags": [],
+    "tags": [
+      "AI/機器學習",
+      "系統軟體"
+    ],
+    "start": "2026-10-01",
+    "end": "2026-10-08",
+    "exam": null,
+    "interview": "2026-11-05",
+    "result": "2026-11-21",
+    "history": [
+      {
+        "year": 115,
+        "rank": 14
+      },
+      {
+        "year": 114,
+        "rank": 17
+      }
+    ],
+    "demo": true,
+    "source": "https://www.admission.ntust.edu.tw"
+  },
+  {
+    "domain": "eecs",
+    "insights": {
+      "reviewed_on": "2026-12-28",
+      "cross_background_friendly": "high",
+      "rating_basis": "example",
+      "review_focus_tags": [
+        "專題與 GitHub 實作",
+        "實驗設計",
+        "專題口試"
+      ],
+      "community_rumor_summary": "以實作申請時，可把測試紀錄和版本歷程一起附上，面談再確認研究與開發工作的比例。",
+      "community_sources": [
+        {
+          "label": "資工推甄經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/259912262"
+        },
+        {
+          "label": "跨校申請經驗",
+          "url": "https://www.dcard.tw/f/graduate_school/p/240634119"
+        },
+        {
+          "label": "PTT 跨考訪談",
+          "url": "https://www.ptt.cc/bbs/graduate/M.1553154188.A.826.html"
+        }
+      ],
+      "lab_resource_tags": [
+        "軟體開發與測試實驗室"
+      ],
+      "lab_source": "https://academic.ntut.edu.tw/9870/",
+      "top_job_roles": [
+        "軟體測試工程師",
+        "後端工程師"
+      ],
+      "job_source": "https://guide.104.com.tw/career/",
+      "career_track_ratio": {
+        "scope": "external",
+        "population": "東華大學資工系｜已就業碩士畢業生的領域分布，校方未標明調查年度",
+        "source": "https://www.csie.ndhu.edu.tw/alumni/%E5%B0%B1%E6%A5%AD%E6%83%85%E5%BD%A2/",
+        "values": [
+          {
+            "label": "資訊科技",
+            "percent": 64
+          },
+          {
+            "label": "工程與科學",
+            "percent": 23
+          },
+          {
+            "label": "製造相關",
+            "percent": 4
+          },
+          {
+            "label": "其他",
+            "percent": 9
+          }
+        ]
+      },
+      "dcard_search_url": "https://www.dcard.tw/search?query=%E5%8C%97%E7%A7%91%E5%A4%A7%E8%B3%87%E5%B7%A5+%E6%8E%A8%E7%94%84"
+    },
+    "tier": "國立科大",
+    "seed": false,
+    "route": "單招",
+    "stats": [
+      {
+        "year": 113,
+        "applied": 439,
+        "admitted": 41
+      },
+      {
+        "year": 114,
+        "applied": 470,
+        "admitted": 42
+      },
+      {
+        "year": 115,
+        "applied": 501,
+        "admitted": 43
+      }
+    ],
+    "labs": [
+      {
+        "tag": "AI/機器學習",
+        "count": 8
+      },
+      {
+        "tag": "系統軟體",
+        "count": 4
+      }
+    ],
+    "id": "116-23-review",
+    "year": 116,
+    "school": "國立臺北科技大學",
+    "short": "北科大",
+    "system": "國立科大",
+    "city": "臺北市",
+    "campus": "忠孝校區",
+    "department": "資訊工程系",
+    "category": "資工類",
+    "track": "一般組",
+    "channel": "甄試入學",
+    "seats": 38,
+    "working": 0,
+    "review": 60,
+    "oral": 40,
+    "written": 0,
+    "subject_tags": [],
+    "tags": [
+      "AI/機器學習",
+      "系統軟體"
+    ],
+    "start": "2026-10-01",
+    "end": "2026-10-08",
+    "exam": null,
+    "interview": "2026-11-06",
+    "result": "2026-11-21",
+    "history": [
+      {
+        "year": 115,
+        "rank": 5
+      },
+      {
+        "year": 114,
+        "rank": 8
+      }
+    ],
+    "demo": true,
+    "source": "https://www.ntut.edu.tw"
+  }
+]

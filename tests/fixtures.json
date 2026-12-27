@@ -1,0 +1,669 @@
+[
+  {
+    "domain": "eecs",
+    "id": "116-1",
+    "year": 116,
+    "school": "國立臺灣大學",
+    "short": "臺大",
+    "system": "一般國立",
+    "city": "臺北市",
+    "campus": "校總區",
+    "department": "資訊工程學系",
+    "category": "資工類",
+    "track": "甲組",
+    "channel": "一般考試入學",
+    "seats": 35,
+    "working": 2,
+    "review": 20,
+    "oral": 0,
+    "written": 80,
+    "tags": [
+      "AI/機器學習",
+      "系統軟體"
+    ],
+    "start": "2026-12-01",
+    "end": "2026-12-12",
+    "exam": "2027-02-05",
+    "interview": null,
+    "result": "2027-03-12",
+    "history": [
+      {
+        "year": 115,
+        "rank": 5
+      },
+      {
+        "year": 114,
+        "rank": 8
+      }
+    ],
+    "demo": true,
+    "source": "https://www.aca.ntu.edu.tw",
+    "subject_tags": [
+      "資料結構與演算法",
+      "作業系統",
+      "計算機組織/結構",
+      "線性代數",
+      "離散數學"
+    ]
+  },
+  {
+    "domain": "eecs",
+    "id": "116-2",
+    "year": 116,
+    "school": "國立陽明交通大學",
+    "short": "陽明交大",
+    "system": "一般國立",
+    "city": "新竹市",
+    "campus": "光復校區",
+    "department": "電機工程研究所",
+    "category": "電機類",
+    "track": "乙組",
+    "channel": "一般考試入學",
+    "seats": 24,
+    "working": 0,
+    "review": 20,
+    "oral": 0,
+    "written": 80,
+    "tags": [
+      "AI/機器學習",
+      "系統軟體"
+    ],
+    "start": "2026-12-01",
+    "end": "2026-12-13",
+    "exam": "2027-02-05",
+    "interview": null,
+    "result": "2027-03-12",
+    "history": [
+      {
+        "year": 115,
+        "rank": 6
+      },
+      {
+        "year": 114,
+        "rank": 9
+      }
+    ],
+    "demo": true,
+    "source": "https://iece.dee.nycu.edu.tw/pages.php?locale=tw&pa=about_research",
+    "subject_tags": [
+      "資料結構與演算法",
+      "作業系統",
+      "計算機組織/結構",
+      "線性代數"
+    ]
+  },
+  {
+    "domain": "eecs",
+    "id": "116-3",
+    "year": 116,
+    "school": "國立清華大學",
+    "short": "清大",
+    "system": "一般國立",
+    "city": "新竹市",
+    "campus": "校本部",
+    "department": "資訊安全研究所",
+    "category": "獨立資安類",
+    "track": "一般組",
+    "channel": "一般考試入學",
+    "seats": 16,
+    "working": 0,
+    "review": 20,
+    "oral": 0,
+    "written": 80,
+    "tags": [
+      "資訊安全/網路安全",
+      "通訊網路"
+    ],
+    "start": "2026-12-01",
+    "end": "2026-12-14",
+    "exam": "2027-02-06",
+    "interview": null,
+    "result": "2027-03-12",
+    "history": [
+      {
+        "year": 115,
+        "rank": 7
+      },
+      {
+        "year": 114,
+        "rank": 10
+      }
+    ],
+    "demo": true,
+    "source": "https://eecs.site.nthu.edu.tw/p/412-1005-154.php?Lang=zh-tw",
+    "subject_tags": [
+      "資料結構與演算法",
+      "作業系統",
+      "計算機網路/資安"
+    ]
+  },
+  {
+    "domain": "eecs",
+    "id": "116-4",
+    "year": 116,
+    "school": "國立成功大學",
+    "short": "成大",
+    "system": "一般國立",
+    "city": "臺南市",
+    "campus": "成功校區",
+    "department": "資訊工程學系",
+    "category": "資工類",
+    "track": "一般組",
+    "channel": "一般考試入學",
+    "seats": 42,
+    "working": 2,
+    "review": 20,
+    "oral": 0,
+    "written": 80,
+    "tags": [
+      "AI/機器學習",
+      "系統軟體",
+      "通訊網路"
+    ],
+    "start": "2026-12-01",
+    "end": "2026-12-15",
+    "exam": "2027-02-07",
+    "interview": null,
+    "result": "2027-03-12",
+    "history": [
+      {
+        "year": 115,
+        "rank": 8
+      },
+      {
+        "year": 114,
+        "rank": 11
+      }
+    ],
+    "demo": true,
+    "source": "https://www.csie.ncku.edu.tw",
+    "subject_tags": [
+      "資料結構與演算法",
+      "作業系統",
+      "計算機組織/結構",
+      "線性代數",
+      "離散數學"
+    ]
+  },
+  {
+    "domain": "eecs",
+    "id": "116-5",
+    "year": 116,
+    "school": "國立陽明交通大學",
+    "short": "陽明交大",
+    "system": "一般國立",
+    "city": "新竹市",
+    "campus": "光復校區",
+    "department": "電機工程研究所",
+    "category": "電機類",
+    "track": "甲組",
+    "channel": "一般考試入學",
+    "seats": 18,
+    "working": 0,
+    "review": 20,
+    "oral": 0,
+    "written": 80,
+    "tags": [
+      "數位IC/FPGA",
+      "系統軟體"
+    ],
+    "start": "2026-12-01",
+    "end": "2026-12-16",
+    "exam": "2027-02-08",
+    "interview": null,
+    "result": "2027-03-12",
+    "history": [
+      {
+        "year": 115,
+        "rank": 9
+      },
+      {
+        "year": 114,
+        "rank": 12
+      }
+    ],
+    "demo": true,
+    "source": "https://iece.dee.nycu.edu.tw/pages.php?locale=tw&pa=about_research",
+    "subject_tags": [
+      "電子學",
+      "工程數學"
+    ]
+  },
+  {
+    "domain": "eecs",
+    "id": "116-6",
+    "year": 116,
+    "school": "國立臺灣大學",
+    "short": "臺大",
+    "system": "一般國立",
+    "city": "臺北市",
+    "campus": "校總區",
+    "department": "電機工程學系",
+    "category": "電機類",
+    "track": "資訊安全組",
+    "channel": "甄試入學",
+    "seats": 12,
+    "working": 0,
+    "review": 100,
+    "oral": 0,
+    "written": 0,
+    "tags": [
+      "資訊安全/網路安全",
+      "系統軟體"
+    ],
+    "start": "2026-10-01",
+    "end": "2026-10-08",
+    "exam": null,
+    "interview": null,
+    "result": "2026-11-22",
+    "history": [
+      {
+        "year": 115,
+        "rank": 10
+      },
+      {
+        "year": 114,
+        "rank": 13
+      }
+    ],
+    "demo": true,
+    "source": "https://www.aca.ntu.edu.tw",
+    "subject_tags": [
+      "純書審免筆試"
+    ]
+  },
+  {
+    "domain": "eecs",
+    "id": "116-7",
+    "year": 116,
+    "school": "國立中央大學",
+    "short": "中央",
+    "system": "一般國立",
+    "city": "桃園市",
+    "campus": "中壢校區",
+    "department": "資訊工程學系",
+    "category": "資工類",
+    "track": "軟體工程組",
+    "channel": "一般考試入學",
+    "seats": 21,
+    "working": 2,
+    "review": 20,
+    "oral": 0,
+    "written": 80,
+    "tags": [
+      "系統軟體",
+      "AI/機器學習"
+    ],
+    "start": "2026-12-01",
+    "end": "2026-12-18",
+    "exam": "2027-02-06",
+    "interview": null,
+    "result": "2027-03-12",
+    "history": [
+      {
+        "year": 115,
+        "rank": 11
+      },
+      {
+        "year": 114,
+        "rank": 14
+      }
+    ],
+    "demo": true,
+    "source": "https://www.ncu.edu.tw",
+    "subject_tags": [
+      "資料結構與演算法",
+      "作業系統",
+      "離散數學"
+    ]
+  },
+  {
+    "domain": "eecs",
+    "id": "116-8",
+    "year": 116,
+    "school": "國立中正大學",
+    "short": "中正",
+    "system": "一般國立",
+    "city": "嘉義縣",
+    "campus": "民雄校區",
+    "department": "電機工程學系",
+    "category": "電機類",
+    "track": "資通組",
+    "channel": "一般考試入學",
+    "seats": 20,
+    "working": 0,
+    "review": 20,
+    "oral": 0,
+    "written": 80,
+    "tags": [
+      "通訊網路",
+      "資訊安全/網路安全"
+    ],
+    "start": "2026-12-01",
+    "end": "2026-12-19",
+    "exam": "2027-02-09",
+    "interview": null,
+    "result": "2027-03-12",
+    "history": [
+      {
+        "year": 115,
+        "rank": 12
+      },
+      {
+        "year": 114,
+        "rank": 15
+      }
+    ],
+    "demo": true,
+    "source": "https://www.ccu.edu.tw",
+    "subject_tags": [
+      "線性代數",
+      "工程數學"
+    ]
+  },
+  {
+    "domain": "eecs",
+    "id": "116-9",
+    "year": 116,
+    "school": "國立中山大學",
+    "short": "中山",
+    "system": "一般國立",
+    "city": "高雄市",
+    "campus": "西子灣校區",
+    "department": "資訊工程學系",
+    "category": "資工類",
+    "track": "資訊安全組",
+    "channel": "甄試入學",
+    "seats": 10,
+    "working": 0,
+    "review": 60,
+    "oral": 40,
+    "written": 0,
+    "tags": [
+      "資訊安全/網路安全",
+      "通訊網路"
+    ],
+    "start": "2026-10-01",
+    "end": "2026-10-08",
+    "exam": null,
+    "interview": "2026-11-07",
+    "result": "2026-11-22",
+    "history": [
+      {
+        "year": 115,
+        "rank": 13
+      },
+      {
+        "year": 114,
+        "rank": 16
+      }
+    ],
+    "demo": true,
+    "source": "https://www.nsysu.edu.tw",
+    "subject_tags": []
+  },
+  {
+    "domain": "eecs",
+    "id": "116-10",
+    "year": 116,
+    "school": "國立臺灣科技大學",
+    "short": "臺科大",
+    "system": "國立科大",
+    "city": "臺北市",
+    "campus": "公館校區",
+    "department": "資訊工程系",
+    "category": "資工類",
+    "track": "甲組",
+    "channel": "一般考試入學",
+    "seats": 32,
+    "working": 2,
+    "review": 100,
+    "oral": 0,
+    "written": 0,
+    "tags": [
+      "AI/機器學習",
+      "系統軟體"
+    ],
+    "start": "2026-12-01",
+    "end": "2026-12-21",
+    "exam": null,
+    "interview": null,
+    "result": "2027-03-12",
+    "history": [
+      {
+        "year": 115,
+        "rank": 14
+      },
+      {
+        "year": 114,
+        "rank": 17
+      }
+    ],
+    "demo": true,
+    "source": "https://www.admission.ntust.edu.tw",
+    "subject_tags": [
+      "純書審免筆試"
+    ]
+  },
+  {
+    "domain": "eecs",
+    "id": "116-11",
+    "year": 116,
+    "school": "國立臺北科技大學",
+    "short": "北科大",
+    "system": "國立科大",
+    "city": "臺北市",
+    "campus": "忠孝校區",
+    "department": "電子工程系",
+    "category": "電子類",
+    "track": "數位IC與系統組",
+    "channel": "一般考試入學",
+    "seats": 15,
+    "working": 0,
+    "review": 20,
+    "oral": 0,
+    "written": 80,
+    "tags": [
+      "數位IC/FPGA",
+      "系統軟體"
+    ],
+    "start": "2026-12-01",
+    "end": "2026-12-22",
+    "exam": "2027-02-07",
+    "interview": null,
+    "result": "2027-03-12",
+    "history": [
+      {
+        "year": 115,
+        "rank": 15
+      },
+      {
+        "year": 114,
+        "rank": 18
+      }
+    ],
+    "demo": true,
+    "source": "https://www.ntut.edu.tw",
+    "subject_tags": [
+      "計算機組織/結構",
+      "電子學",
+      "工程數學"
+    ]
+  },
+  {
+    "domain": "eecs",
+    "id": "116-12",
+    "year": 116,
+    "school": "國立中興大學",
+    "short": "中興",
+    "system": "一般國立",
+    "city": "臺中市",
+    "campus": "校本部",
+    "department": "資訊工程學系",
+    "category": "資工類",
+    "track": "一般組",
+    "channel": "一般考試入學",
+    "seats": 26,
+    "working": 0,
+    "review": 20,
+    "oral": 0,
+    "written": 80,
+    "tags": [
+      "系統軟體",
+      "通訊網路"
+    ],
+    "start": "2026-12-01",
+    "end": "2026-12-23",
+    "exam": "2027-02-10",
+    "interview": null,
+    "result": "2027-03-12",
+    "history": [
+      {
+        "year": 115,
+        "rank": 16
+      },
+      {
+        "year": 114,
+        "rank": 19
+      }
+    ],
+    "demo": true,
+    "source": "https://www.nchu.edu.tw",
+    "subject_tags": [
+      "資料結構與演算法",
+      "作業系統",
+      "計算機組織/結構",
+      "線性代數",
+      "離散數學"
+    ]
+  },
+  {
+    "domain": "eecs",
+    "id": "116-13",
+    "year": 116,
+    "school": "國立臺灣大學",
+    "short": "臺大",
+    "system": "一般國立",
+    "city": "臺北市",
+    "campus": "校總區",
+    "department": "資料科學碩士學位學程",
+    "category": "跨領域智慧運算/AI 學院",
+    "track": "一般組",
+    "channel": "甄試入學",
+    "seats": 14,
+    "working": 2,
+    "review": 60,
+    "oral": 40,
+    "written": 0,
+    "tags": [
+      "AI/機器學習",
+      "系統軟體"
+    ],
+    "start": "2026-10-01",
+    "end": "2026-10-08",
+    "exam": null,
+    "interview": "2026-11-07",
+    "result": "2026-11-22",
+    "history": [
+      {
+        "year": 115,
+        "rank": 17
+      },
+      {
+        "year": 114,
+        "rank": 20
+      }
+    ],
+    "demo": true,
+    "source": "https://www.aca.ntu.edu.tw",
+    "subject_tags": []
+  },
+  {
+    "domain": "eecs",
+    "id": "116-14",
+    "year": 116,
+    "school": "國立清華大學",
+    "short": "清大",
+    "system": "一般國立",
+    "city": "新竹市",
+    "campus": "校本部",
+    "department": "資訊工程學系",
+    "category": "資工類",
+    "track": "一般組",
+    "channel": "一般考試入學",
+    "seats": 38,
+    "working": 0,
+    "review": 20,
+    "oral": 0,
+    "written": 80,
+    "tags": [
+      "系統軟體",
+      "AI/機器學習"
+    ],
+    "start": "2026-12-01",
+    "end": "2026-12-25",
+    "exam": "2027-02-11",
+    "interview": null,
+    "result": "2027-03-12",
+    "history": [
+      {
+        "year": 115,
+        "rank": 18
+      },
+      {
+        "year": 114,
+        "rank": 21
+      }
+    ],
+    "demo": true,
+    "source": "https://eecs.site.nthu.edu.tw/p/412-1005-154.php?Lang=zh-tw",
+    "subject_tags": [
+      "資料結構與演算法",
+      "作業系統",
+      "計算機組織/結構",
+      "線性代數",
+      "離散數學"
+    ]
+  },
+  {
+    "domain": "eecs",
+    "id": "116-15",
+    "year": 116,
+    "school": "國立臺灣科技大學",
+    "short": "臺科大",
+    "system": "國立科大",
+    "city": "臺北市",
+    "campus": "公館校區",
+    "department": "資訊工程系",
+    "category": "資工類",
+    "track": "乙組",
+    "channel": "甄試入學",
+    "seats": 8,
+    "working": 0,
+    "review": 60,
+    "oral": 40,
+    "written": 0,
+    "tags": [
+      "AI/機器學習",
+      "資訊安全/網路安全"
+    ],
+    "start": "2026-10-01",
+    "end": "2026-10-08",
+    "exam": null,
+    "interview": "2026-11-07",
+    "result": "2026-11-22",
+    "history": [
+      {
+        "year": 115,
+        "rank": 19
+      },
+      {
+        "year": 114,
+        "rank": 22
+      }
+    ],
+    "demo": true,
+    "source": "https://www.admission.ntust.edu.tw",
+    "subject_tags": []
+  }
+]

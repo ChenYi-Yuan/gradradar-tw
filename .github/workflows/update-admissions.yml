@@ -1,0 +1,50 @@
+name: 更新放榜與遞補公告
+on:
+  schedule:
+    # 依台灣當地月份判定，避免換月漏跑凌晨場
+    - cron: '30 0,12 * 3-8,11-12 *'
+      timezone: Asia/Taipei
+    - cron: '30 12 * 1-2,9-10 1'
+      timezone: Asia/Taipei
+  workflow_dispatch:
+
+concurrency:
+  group: admissions-main
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  update:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - run: npm run update:admissions
+      - run: npm run check
+      - name: 只提交已驗證的榜單狀態
+        id: commit
+        run: |
+          git add -- data/admissions-status.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "更新放榜與遞補進度" -- data/admissions-status.json
+          git push origin HEAD:main
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+      - name: 重新發布靜態網站
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run deploy-pages.yml --ref main

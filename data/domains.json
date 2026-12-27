@@ -1,0 +1,91 @@
+{
+  "eecs": {
+    "name": "⚡ 資電領域 (EECS)",
+    "enabled": true,
+    "subjects": [
+      "資料結構與演算法",
+      "作業系統",
+      "計算機組織/結構",
+      "線性代數",
+      "離散數學",
+      "電子學",
+      "工程數學",
+      "計算機網路/資安",
+      "純書審免筆試"
+    ],
+    "tags": [
+      "AI/機器學習",
+      "資訊安全/網路安全",
+      "數位IC/FPGA",
+      "系統軟體",
+      "通訊網路"
+    ],
+    "categories": [
+      "資工類",
+      "獨立資安類",
+      "電機類",
+      "電子類",
+      "跨領域智慧運算/AI 學院"
+    ],
+    "presets": [
+      {
+        "label": "資工六科內或純書審",
+        "allow": [
+          "資料結構與演算法",
+          "作業系統",
+          "計算機組織/結構",
+          "線性代數",
+          "離散數學",
+          "純書審免筆試"
+        ],
+        "deny": []
+      },
+      {
+        "label": "不考電子學",
+        "allow": [],
+        "deny": [
+          "電子學"
+        ]
+      },
+      {
+        "label": "純書審",
+        "allow": [
+          "純書審免筆試"
+        ],
+        "deny": []
+      },
+      {
+        "label": "不考硬體",
+        "allow": [],
+        "deny": [
+          "計算機組織/結構",
+          "電子學"
+        ]
+      }
+    ]
+  },
+  "management": {
+    "name": "📊 商管財經",
+    "enabled": false,
+    "subjects": [],
+    "tags": [],
+    "categories": [],
+    "presets": []
+  },
+  "engineering": {
+    "name": "⚙️ 工學製造",
+    "enabled": false,
+    "subjects": [],
+    "tags": [],
+    "categories": [],
+    "presets": []
+  },
+  "humanities": {
+    "name": "📚 人文社會",
+    "enabled": false,
+    "subjects": [],
+    "tags": [],
+    "categories": [],
+    "presets": []
+  }
+}

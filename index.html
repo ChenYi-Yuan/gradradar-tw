@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <title>研途雷達 GradRadar TW｜台灣研究所升學情報站</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap bar">
+        <strong
+          ><i data-lucide="radar"></i>研途雷達 <span>GradRadar TW</span></strong
+        >
+        <nav aria-label="主要導覽">
+          <button id="home"><i data-lucide="house"></i>首頁</button
+          ><button id="explore"><i data-lucide="book-open"></i>簡章查找</button
+          ><button id="updates">
+            <i data-lucide="calendar-clock"></i>榜單查找</button
+          ><button id="analysis"><i data-lucide="chart-pie"></i>校系分析</button
+          ><button id="list">
+            <i data-lucide="star"></i>個人精選 <b id="count">0</b>
+          </button>
+        </nav>
+        <label class="year"
+          ><i data-lucide="graduation-cap"></i
+          ><select id="year" aria-label="學年度"></select></label
+        ><button id="theme" aria-label="切換深色模式"></button>
+      </div>
+      <div class="wrap domains" role="group" aria-label="領域切換"></div>
+    </header>
+    <main class="wrap">
+      <div id="welcome" hidden>
+        <span
+          >已為你預載熱門 10 校資工所範本，點擊校系卡右上角的 ★
+          即可自訂個人精選。</span
+        ><button aria-label="關閉引導">×</button>
+      </div>
+      <div id="notice" role="status"></div>
+      <div id="heading"></div>
+      <section id="dashboard" hidden></section>
+      <section id="analysisView" hidden></section>
+      <section id="board" hidden></section>
+      <section id="backup" hidden aria-label="個人設定">
+        <div class="between">
+          <button id="emptyList">清空清單</button
+          ><button id="resetList">恢復預設精選（四大四中二科）</button
+          ><button id="export">匯出個人設定</button>
+          <button id="restore">匯入並合併設定</button>
+          <input id="file" type="file" accept=".json,application/json" hidden />
+        </div>
+        <small id="feedback" role="status"
+          >備份包含所有學年度的精選、備註與目前學年度。匯入時會保留原有收藏。</small
+        >
+      </section>
+      <section id="finder">
+        <div id="shade" hidden></div>
+        <aside aria-label="篩選條件">
+          <div class="between">
+            <h2><i data-lucide="sliders-horizontal"></i>篩選條件</h2>
+            <button id="reset">全部清除</button>
+          </div>
+          <form id="filters"></form>
+          <button class="primary" id="applyFilter">查看結果</button>
+        </aside>
+        <div>
+          <div id="tools" class="between">
+            <h2>招生分組 <span id="total"></span></h2>
+            <div class="modes">
+              <button id="gridMode" aria-pressed="true">
+                <i data-lucide="layout-grid"></i>卡片</button
+              ><button id="tableMode" aria-pressed="false">
+                <i data-lucide="list"></i>表格
+              </button>
+            </div>
+            <select id="sort" aria-label="排序">
+              <option>預設排序</option>
+              <option>報名截止日近到遠</option>
+              <option>一般生名額多到少</option>
+              <option>筆試日期近到遠</option>
+            </select>
+          </div>
+          <div id="cards"></div>
+        </div>
+      </section>
+      <section id="planner" hidden></section>
+    </main>
+    <dialog aria-label="招生分組詳情"></dialog>
+    <script type="module" src="/main.ts"></script>
+  </body>
+</html>
