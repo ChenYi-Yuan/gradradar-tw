@@ -15,6 +15,7 @@ export const catalog: Record<
 export const activeDomain = Object.keys(catalog).find(
   (d) => catalog[d].enabled,
 )!;
+export const tiers = ["四大", "四中", "四科", "四師", "四普"] as const;
 export const channels = ["一般考試入學", "甄試入學"] as const;
 const str = z.string().trim().min(1);
 const nat = z.int().nonnegative();
@@ -25,7 +26,7 @@ export const row = z
   .strictObject({
     domain: str,
     insights: insights.optional(),
-    tier: z.enum(["頂大", "中字輩", "國立科大", "其他國立", "私立"]).optional(),
+    tier: z.enum(tiers).optional(),
     seed: z.boolean().optional(),
     route: str.optional(),
     session: str.optional(),

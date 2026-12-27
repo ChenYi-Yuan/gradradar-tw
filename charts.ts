@@ -21,7 +21,7 @@ export function score(r: Track) {
   return `<div class="score"><div class="split" aria-hidden="true">${parts.map(([, n], i) => `<i class="c${i}" style="width:${n}%"></i>`).join("")}</div><div class="scoreKey">${parts.map(([name, n], i) => (n ? `<span><i class="c${i}"></i>${name} ${n}%</span>` : "")).join("")}</div></div>`;
 }
 export function subjects(r: Track) {
-  return `<div class="pills">${!r.written ? '<b class="good">' + (r.review === 100 ? "純書審 · 免筆試" : "免筆試") + "</b>" : r.subject_tags.map((x) => "<span>" + esc(x) + "</span>").join("")}</div>`;
+  return `<div class="pills">${!r.written ? '<b class="good">' + (r.review === 100 ? "純書審 · 免筆試" : "免筆試") + "</b>" : "<b class=subjectCount>" + r.subject_tags.length + " 個考科標籤</b>" + r.subject_tags.map((x) => "<span>" + esc(x) + "</span>").join("")}</div>`;
 }
 export function compact(rows: Track[], button: (row: Track) => string) {
   return `<div class="tableWrap"><table><thead><tr><th>校系與分組</th><th>一般生</th><th>報名截止</th><th>筆試／面試</th><th>考科</th><th>評分配比</th><th>精選</th></tr></thead><tbody>${rows.map((r) => `<tr><td><button data-open="${r.id}">${esc(r.short + " " + r.department + " " + r.track)}</button><small>${r.channel}${r.demo ? " · 範例" : ""}</small></td><td>${r.seats}</td><td class="${closing(r.end) ? "danger" : ""}">${day(r.end)}</td><td>${r.exam ? "筆 " + day(r.exam) : ""} ${r.interview ? "面 " + day(r.interview) : ""}${!r.exam && !r.interview ? "純書審" : ""}</td><td>${subjects(r)}</td><td>${score(r)}</td><td>${button(r)}</td></tr>`).join("")}</tbody></table></div>`;

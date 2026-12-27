@@ -51,6 +51,21 @@ ${[
       `<g transform="translate(${x} ${y})"><circle r="12" fill="#70f6e6" opacity=".24"/><circle r="5" fill="#85ffea" stroke="white"/></g>`,
   )
   .join("")}</g></svg>`;
+export function overview(rows: Track[], selected: Track[], now: string) {
+  const sunday = new Date(now);
+  sunday.setUTCDate(sunday.getUTCDate() + ((7 - sunday.getUTCDay()) % 7));
+  const end = sunday.toISOString().slice(0, 10);
+  const days = agenda(selected).filter((d) => d.conflict);
+  return {
+    schools: new Set(rows.map((r) => r.school)).size,
+    groups: new Set(
+      rows.map((r) => JSON.stringify([r.school, r.department, r.track])),
+    ).size,
+    closing: rows.filter((r) => r.end >= now && r.end <= end).length,
+    conflicts: days.length,
+    affected: new Set(days.flatMap((d) => d.events.map((e) => e.row.id))).size,
+  };
+}
 export function dashboard(
   rows: Track[],
   selected: Track[],
@@ -59,26 +74,54 @@ export function dashboard(
 ) {
   const now = today(),
     events = timeline(selected.length ? selected : rows, now);
-  const conflicts = agenda(selected).filter((d) => d.conflict).length;
+  const { schools, groups, closing, conflicts, affected } = overview(
+    rows,
+    selected,
+    now,
+  );
   const lead = events[0];
   const news = announcements(domain, year);
   const changes = news?.filter(
     (x) => x.changed_at && today(new Date(x.changed_at)) === now,
   );
+  const ranks = changes?.filter((x) => x.kind === "rank");
+  const updated = ranks
+    ? new Set(ranks.map((x) => JSON.stringify([x.school, x.group]))).size
+    : "—";
   return `<section class="hero">${radar}<div><small>${year} 學年度 ／ ${Number(now.slice(0, 4)) - 1911} 年 ${now.slice(5, 7)} 月 ${now.slice(8)} 日</small>
  <h1>${lead ? `${lead.left ? "倒數 " + lead.left + " 天" : "今天"} · ${esc(lead.r.short)}${lead.kind}` : "研究所報考總覽"}</h1>
  <p>${lead ? label(lead.r) + " " + lead.r.channel + (lead.r.demo ? "（模擬時程）" : "") : "目前沒有即將到來的時程"}</p>
  <button data-go="list">個人精選 ${selected.length} 筆 · ${conflicts} 天可能撞期 →</button></div></section>
- ${milestones(rows, now)}<div class=" shortcuts">${[
-   ["home", "radar", "首頁"],
-   ["explore", "book-open", "簡章查找"],
-   ["updates", "calendar-clock", "榜單查找"],
-   ["analysis", "building-2", "校系分析"],
-   ["list", "star", "個人精選"],
+ ${milestones(rows, now)}<div class="metrics">${[
+   [
+     "explore",
+     "building-2",
+     "收錄系所組別",
+     groups,
+     "組",
+     schools + " 校 · " + rows.length + " 筆簡章",
+   ],
+   ["explore", "calendar-clock", "本週報名截止", closing, "筆", "今天至本週日"],
+   [
+     "updates",
+     "radar",
+     "今日備取異動",
+     updated,
+     "組",
+     news?.length ? "依已追蹤公告" : "尚無公告資料",
+   ],
+   [
+     "list",
+     "triangle-alert",
+     "精選撞期衝突",
+     affected,
+     "筆",
+     conflicts + " 天可能撞期",
+   ],
  ]
    .map(
-     ([id, icon, name]) =>
-       `<button data-go="${id}"><i data-lucide="${icon}"></i>${name}</button>`,
+     ([id, icon, title, n, unit, hint]) =>
+       `<button data-go="${id}" class="${n && id === "list" ? "alertMetric" : ""}"><span>${title}</span><i data-lucide="${icon}"></i><strong>${n}<small>${unit}</small></strong><small>${hint}</small></button>`,
    )
    .join("")}</div>
  <div class="columns"><section class="panel"><div class="between"><h2>${selected.length ? "精選" : "全部"}近期時程</h2><button data-go="explore">查簡章 →</button></div>

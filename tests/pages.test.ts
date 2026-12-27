@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { today, timeline } from "../views";
-import { dataset, agenda } from "../model";
+import { today, timeline, overview } from "../views";
+import { dataset, agenda, tiers } from "../model";
 import { settings } from "../settings";
 import data from "../data/programs.json";
 const rows = dataset.parse(data);
@@ -24,4 +24,40 @@ test("備份支援清空、舊版與備註", () => {
   assert.ok(
     settings.safeParse({ ...empty, notes: { abc: "確認報名" } }).success,
   );
+});
+
+test("二十校分五梯隊，主流十校預設保持不變", () => {
+  const current = rows.filter((r) => r.year === 116 && r.domain === "eecs");
+  for (const tier of tiers)
+    assert.equal(
+      new Set(current.filter((r) => r.tier === tier).map((r) => r.school)).size,
+      4,
+    );
+  assert.ok(current.every((r) => r.tier && r.insights?.dcard_search_url));
+  assert.deepEqual(
+    current
+      .filter((r) => r.seed)
+      .map((r) => r.short)
+      .sort(),
+    "臺大 清大 陽明交大 成大 中央 中山 中興 中正 臺科大 北科大"
+      .split(" ")
+      .sort(),
+  );
+});
+test("同組合併、跨年週日與撞期去重", () => {
+  const pair = ["2027-01-03", "2027-01-04"].map((end, i) => ({
+    ...rows[0],
+    end,
+    id: String(i),
+    interview: "2027-02-06",
+    exam: "2027-02-05",
+  }));
+  assert.deepEqual(overview(pair, pair, "2026-12-28"), {
+    schools: 1,
+    groups: 1,
+    closing: 1,
+    conflicts: 2,
+    affected: 2,
+  });
+  assert.equal(overview(pair, [], "2027-01-03").closing, 1);
 });

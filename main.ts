@@ -38,6 +38,7 @@ import {
 import { settings } from "./settings";
 import {
   dataset,
+  tiers,
   catalog,
   activeDomain as defaultDomain,
   channels,
@@ -218,7 +219,8 @@ function options(name: string, items: readonly string[]) {
     )
     .join("");
 }
-form.innerHTML = `<fieldset><legend>入學管道</legend>${options("channel", channels)}</fieldset>
+form.innerHTML = `<fieldset class="tiers"><legend>學校梯隊</legend>${options("tier", tiers)}</fieldset>
+<fieldset><legend>入學管道</legend>${options("channel", channels)}</fieldset>
 <fieldset><legend>研究領域</legend>${options("tag", tags)}</fieldset>
 <fieldset><legend>考科組合</legend>${options(
   "preset",
@@ -226,8 +228,7 @@ form.innerHTML = `<fieldset><legend>入學管道</legend>${options("channel", ch
 )}
 <details><summary>自訂準備科目</summary><small>只列出考科全在勾選範圍內的組別。書審搭配口試不列入。</small>${options("subject", subjects)}</details>
 <details><summary>排除指定考科</summary>${options("exclude", subjects)}</details></fieldset>
-<fieldset><legend>系所分類</legend>${options("category", categories)}</fieldset>
-<fieldset><legend>學校體系</legend>${options("tier", ["頂大", "中字輩", "國立科大", "其他國立", "私立"])}</fieldset>`;
+<fieldset><legend>系所分類</legend>${options("category", categories)}</fieldset>`;
 const button = (r: Track) =>
   `<button data-save="${r.id}" class="save" aria-pressed="${saved.has(r.id)}" aria-label="${saved.has(r.id) ? "取消追蹤" : "加入清單"} ${esc(r.short + r.department + r.track)}">${icon("star")}</button>`;
 const tagsHtml = (r: Track) =>
@@ -253,15 +254,7 @@ function search() {
   const hits = current().filter(
     (r) =>
       ["category", "tier", "channel"].every(
-        (k) =>
-          !f.has(k) ||
-          vals(k).includes(
-            String(
-              k === "tier"
-                ? (r.tier ?? (r.system === "一般國立" ? "其他國立" : r.system))
-                : r[k as keyof Track],
-            ),
-          ),
+        (k) => !f.has(k) || vals(k).includes(String(r[k as keyof Track])),
       ) &&
       matches(r, vals("tag"), vals("subject"), exclude, vals("preset")) &&
       normalize(
@@ -470,6 +463,7 @@ try {
 }
 function display() {
   document.documentElement.classList.toggle("dark", dark);
+  $("#theme").title = dark ? "切換亮色模式" : "切換深色模式";
   $("#theme").innerHTML = icon(dark ? "sun" : "moon");
   $("#theme").setAttribute(
     "aria-label",

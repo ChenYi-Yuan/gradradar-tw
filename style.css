@@ -795,30 +795,99 @@ nav button {
   font-size: 14px;
   font-weight: bold;
 }
-.shortcuts,
+.metrics,
 .columns,
 .comparison,
 .choose > div {
   display: grid;
   gap: 16px;
 }
-.shortcuts {
-  grid-template-columns: repeat(5, 1fr);
-  margin: 20px 0;
+
+.metrics {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin: 16px 0;
 }
-.shortcuts button {
+.metrics button {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 4px;
+  text-align: left;
+  padding: 18px 20px;
   background: var(--paper);
-  justify-content: center;
   border: 1px solid var(--line);
-  border-radius: 12px;
-  padding: 17px 2px;
+  border-radius: 16px;
   font-weight: 600;
-  gap: 10px;
+  font-size: 14px;
 }
-.shortcuts svg {
+.metrics button:hover {
+  border-color: var(--blue);
+}
+.metrics svg {
+  grid-column: 2;
+  grid-row: 1/3;
+  align-self: start;
+  background: var(--tint);
   color: var(--blue);
-  height: 21px;
-  width: 21px;
+  padding: 9px;
+  width: 39px;
+  height: 39px;
+  border-radius: 12px;
+}
+.metrics strong {
+  font-size: 32px;
+  line-height: 1.2;
+}
+.metrics strong small {
+  margin-left: 6px;
+}
+.metrics small {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--secondary);
+  grid-column: 1/-1;
+}
+.metrics .alertMetric strong,
+.metrics .alertMetric svg {
+  color: var(--negative);
+}
+.metrics .alertMetric svg {
+  background: color-mix(in srgb, var(--negative) 10%, transparent);
+}
+.tiers {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.pills .subjectCount {
+  color: var(--blue);
+  background: var(--tint);
+}
+@media (max-width: 930px) {
+  .metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+}
+@media (max-width: 470px) {
+  .metrics button {
+    padding: 12px;
+    font-size: 13px;
+  }
+  .metrics svg {
+    width: 24px;
+    height: 24px;
+    padding: 4px;
+  }
+  .metrics strong {
+    font-size: 25px;
+  }
+  .metrics small {
+    font-size: 12px;
+  }
+}
+@media (max-width: 360px) {
+  .metrics svg {
+    display: none;
+  }
 }
 .columns {
   grid-template-columns: 1.08fr 1fr;
@@ -1000,16 +1069,6 @@ textarea {
     width: 66%;
     opacity: 0.43;
     right: -23%;
-  }
-  .shortcuts {
-    gap: 5px;
-    margin: 12px 0;
-  }
-  .shortcuts button {
-    flex-direction: column;
-    gap: 5px;
-    font-size: 12px;
-    padding: 10px 0;
   }
   .columns .panel {
     padding: 16px;
@@ -1434,9 +1493,7 @@ input:checked {
 #welcome:not([hidden]) ~ #dashboard .hero {
   margin-top: 14px;
 }
-.shortcuts {
-  margin: 16px 0;
-}
+
 .milestones {
   margin: 16px 0 0;
   padding: 18px 24px;
