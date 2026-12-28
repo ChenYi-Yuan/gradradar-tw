@@ -132,6 +132,7 @@
         "rank": 8
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://www.aca.ntu.edu.tw"
   },
@@ -266,6 +267,7 @@
         "rank": 9
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://iece.dee.nycu.edu.tw/pages.php?locale=tw&pa=about_research"
   },
@@ -399,6 +401,7 @@
         "rank": 10
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://eecs.site.nthu.edu.tw/p/412-1005-154.php?Lang=zh-tw"
   },
@@ -539,6 +542,7 @@
         "rank": 11
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://www.csie.ncku.edu.tw"
   },
@@ -671,6 +675,7 @@
         "rank": 12
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://iece.dee.nycu.edu.tw/pages.php?locale=tw&pa=about_research"
   },
@@ -801,6 +806,7 @@
         "rank": 13
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://www.aca.ntu.edu.tw"
   },
@@ -934,6 +940,7 @@
         "rank": 14
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://www.ncu.edu.tw"
   },
@@ -1066,6 +1073,7 @@
         "rank": 15
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://www.ccu.edu.tw"
   },
@@ -1195,6 +1203,7 @@
         "rank": 16
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://www.nsysu.edu.tw"
   },
@@ -1327,6 +1336,7 @@
         "rank": 17
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://www.admission.ntust.edu.tw"
   },
@@ -1460,6 +1470,7 @@
         "rank": 18
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://www.ntut.edu.tw"
   },
@@ -1595,6 +1606,7 @@
         "rank": 19
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://www.nchu.edu.tw"
   },
@@ -1724,6 +1736,7 @@
         "rank": 20
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://www.aca.ntu.edu.tw"
   },
@@ -1859,6 +1872,7 @@
         "rank": 21
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://eecs.site.nthu.edu.tw/p/412-1005-154.php?Lang=zh-tw"
   },
@@ -1988,6 +2002,7 @@
         "rank": 22
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://www.admission.ntust.edu.tw"
   },
@@ -2124,6 +2139,7 @@
         "rank": 8
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://eecs.site.nthu.edu.tw/p/412-1005-154.php?Lang=zh-tw"
   },
@@ -2261,6 +2277,7 @@
         "rank": 8
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://exam.nycu.edu.tw/ma-me.html"
   },
@@ -2397,6 +2414,7 @@
         "rank": 8
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://www.csie.ncku.edu.tw"
   },
@@ -2533,6 +2551,7 @@
         "rank": 8
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://www.ncu.edu.tw"
   },
@@ -2669,6 +2688,7 @@
         "rank": 8
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://www.nsysu.edu.tw"
   },
@@ -2805,6 +2825,7 @@
         "rank": 8
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://www.nchu.edu.tw"
   },
@@ -2941,6 +2962,7 @@
         "rank": 8
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://www.ccu.edu.tw"
   },
@@ -3076,6 +3098,7 @@
         "rank": 8
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://www.ntut.edu.tw"
   },
@@ -3212,6 +3235,7 @@
         "rank": 8
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://iece.dee.nycu.edu.tw/pages.php?locale=tw&pa=about_research"
   },
@@ -3344,6 +3368,7 @@
         "rank": 8
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://iece.dee.nycu.edu.tw/pages.php?locale=tw&pa=about_research"
   },
@@ -3477,6 +3502,7 @@
         "rank": 8
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://www.nkust.edu.tw/"
   },
@@ -3610,6 +3636,7 @@
         "rank": 8
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://www.ntnu.edu.tw/"
   },
@@ -3767,6 +3794,7 @@
         "rank": 8
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://www.ntou.edu.tw/"
   },
@@ -3897,6 +3925,7 @@
         "rank": 8
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://www.aca.ntu.edu.tw"
   },
@@ -4027,6 +4056,7 @@
         "rank": 8
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://eecs.site.nthu.edu.tw/p/412-1005-154.php?Lang=zh-tw"
   },
@@ -4157,6 +4187,7 @@
         "rank": 8
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://exam.nycu.edu.tw/ma-me.html"
   },
@@ -4287,6 +4318,7 @@
         "rank": 8
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://www.csie.ncku.edu.tw"
   },
@@ -4417,6 +4449,7 @@
         "rank": 8
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://www.ncu.edu.tw"
   },
@@ -4547,6 +4580,7 @@
         "rank": 8
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://www.nsysu.edu.tw"
   },
@@ -4677,6 +4711,7 @@
         "rank": 8
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://www.nchu.edu.tw"
   },
@@ -4807,6 +4842,7 @@
         "rank": 8
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://www.ccu.edu.tw"
   },
@@ -4937,6 +4973,7 @@
         "rank": 17
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://www.admission.ntust.edu.tw"
   },
@@ -5066,6 +5103,7 @@
         "rank": 8
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://www.ntut.edu.tw"
   },
@@ -5194,6 +5232,7 @@
         "rank": 5
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://www.yuntech.edu.tw/"
   },
@@ -5318,6 +5357,7 @@
         "rank": 5
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://www.yuntech.edu.tw/"
   },
@@ -5446,6 +5486,7 @@
         "rank": 7
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://www.ncue.edu.tw/"
   },
@@ -5572,6 +5613,7 @@
         "rank": 7
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://www.ncue.edu.tw/"
   },
@@ -5699,6 +5741,7 @@
         "rank": 9
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://www.nknu.edu.tw/"
   },
@@ -5823,6 +5866,7 @@
         "rank": 9
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://www.nknu.edu.tw/"
   },
@@ -5950,6 +5994,7 @@
         "rank": 11
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://www.ntue.edu.tw/"
   },
@@ -6076,6 +6121,7 @@
         "rank": 11
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://www.ntue.edu.tw/"
   },
@@ -6211,6 +6257,7 @@
         "rank": 13
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://www.nccu.edu.tw/"
   },
@@ -6340,6 +6387,7 @@
         "rank": 13
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://www.nccu.edu.tw/"
   },
@@ -6468,6 +6516,7 @@
         "rank": 15
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://www.ntpu.edu.tw/"
   },
@@ -6592,6 +6641,7 @@
         "rank": 15
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://www.ntpu.edu.tw/"
   },
@@ -6726,6 +6776,7 @@
         "rank": 17
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://www.nuk.edu.tw/"
   },
@@ -6857,6 +6908,7 @@
         "rank": 17
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://www.nuk.edu.tw/"
   }

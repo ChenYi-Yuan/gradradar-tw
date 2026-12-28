@@ -1,5 +1,7 @@
+import { calendarFile } from "./events";
 import {
   compact,
+  verification,
   scheduleBadge,
   score,
   subjects as subjectPills,
@@ -40,6 +42,8 @@ import { settings } from "./settings";
 import {
   dataset,
   domainView,
+  quickMatch,
+  comparisonIds,
   tiers,
   catalog,
   activeDomain as defaultDomain,
@@ -224,6 +228,61 @@ picker.onchange = async () => {
       "無法讀取設定，請確認檔案格式與版本。原清單已保留。";
   }
 };
+const exportCalendar = $<HTMLButtonElement>("#ics");
+exportCalendar.onclick = () => {
+  const tracks = selected();
+  if (!tracks.length) return;
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(
+    new Blob([calendarFile(tracks)], { type: "text/calendar;charset=utf-8" }),
+  );
+  a.download = "GradRadar-" + year.value + ".ics";
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 10000);
+  $("#feedback").textContent =
+    "已匯出 " +
+    tracks.length +
+    " 筆分組的全天行程。" +
+    (tracks.some((r) => !r.is_verified)
+      ? "標示「範例展示」的日期僅供體驗。"
+      : "");
+};
+let onlyVerified = false;
+const activeQuick = new Set<number>();
+const quick = catalog[domain].quick ?? [];
+function shortcuts() {
+  const bar = $("#shortcuts");
+  bar.hidden = view !== "explore" && view !== "home";
+  if (bar.hidden) return;
+  bar.innerHTML =
+    `<button role="switch" aria-checked="${onlyVerified}" id="verified">僅顯示已核對資料</button>` +
+    (view === "explore"
+      ? quick
+          .map(
+            (q, i) =>
+              `<button data-quick="${i}" aria-pressed="${activeQuick.has(i)}">${esc(q.label)}</button>`,
+          )
+          .join("")
+      : "") +
+    (onlyVerified && !current().some((r) => r.is_verified)
+      ? '<small role="status">本學年度尚無已核對簡章。關閉開關即可查看範例。</small>'
+      : "");
+  $("#verified").onclick = () => {
+    onlyVerified = !onlyVerified;
+    render();
+    $("#verified").focus();
+  };
+  bar.querySelectorAll<HTMLButtonElement>("[data-quick]").forEach(
+    (b) =>
+      (b.onclick = () => {
+        const n = Number(b.dataset.quick);
+        if (activeQuick.has(n)) activeQuick.delete(n);
+        else activeQuick.add(n);
+        b.setAttribute("aria-pressed", String(activeQuick.has(n)));
+        search();
+      }),
+  );
+}
 const current = () => rows.filter((r) => r.year === Number(year.value));
 const selected = () => current().filter((r) => saved.has(r.id));
 function options(name: string, items: readonly string[]) {
@@ -257,7 +316,7 @@ function card(r: Track) {
  <div class="tags">${tagsHtml(r)}</div>
  ${subjectPills(r)}${score(r)}<div class="facts"><span>${icon("users")}一般生 <b>${r.seats} 名</b></span><span>${icon("calendar-days")}${r.exam ? "筆試 <b>" + date(r.exam) + "</b>" : r.interview ? "面試 <b>" + date(r.interview) + "</b>" : "純書審"}</span></div>
  <small class="route ${closing(r.end) ? "danger" : ""}">${date(r.end)} 截止 · ${esc(r.route ?? "招生方式待查")}${scheduleBadge(r)}</small>
- <footer><span>${r.channel}${r.demo ? " · 範例" : ""}</span><button data-compare="${r.id}">分析</button><button data-open="${r.id}">查看詳情 ${icon("chevron-right")}</button></footer></article>`;
+ <footer><span>${r.channel} ${verification(r)}</span><button data-compare="${r.id}">分析</button><button data-open="${r.id}">查看詳情 ${icon("chevron-right")}</button></footer></article>`;
 }
 function search() {
   const f = new FormData(form);
@@ -268,6 +327,8 @@ function search() {
     s.toLowerCase().replaceAll("台", "臺").replace(/\s/g, "");
   const hits = current().filter(
     (r) =>
+      (!onlyVerified || r.is_verified) &&
+      [...activeQuick].every((i) => quickMatch(r, quick[i])) &&
       ["category", "tier", "channel"].every(
         (k) => !f.has(k) || vals(k).includes(String(r[k as keyof Track])),
       ) &&
@@ -324,6 +385,7 @@ function plan() {
   const tracks = selected(),
     days = agenda(tracks);
   const n = days.filter((d) => d.conflict).length;
+  exportCalendar.disabled = !tracks.length;
   $("#planner").innerHTML = tracks.length
     ? `<div class="panel"><h2>${icon("calendar-clock")}考試行事曆</h2>
  <p class="${n ? "warn" : ""}">${n ? "有 " + n + " 天可能撞期，請核對場次、考場與聯招共卷規定。" : "目前沒有同日跨組考試。"}</p>
@@ -333,7 +395,7 @@ function plan() {
    .sort((a, b) => a.end.localeCompare(b.end))
    .map(
      (r) =>
-       `<section class="fav panel"><div class="entry"><button data-open="${r.id}">${esc(r.school + " " + r.department + " " + r.track)}<small>${r.channel} · ${roc(r.end)} 截止報名 · ${esc(r.route ?? "招生方式待查")} · ${roc(r.result)} 放榜${r.demo ? " · 範例" : ""}</small></button>${button(r)}</div>${siblings(r)}<textarea placeholder="新增個人備註" aria-label="${esc(r.short + r.track)}備註" maxlength="1000" data-note="${r.id}">${esc(notes.get(r.id) ?? "")}</textarea></section>`,
+       `<section class="fav panel"><div class="entry"><button data-open="${r.id}">${esc(r.school + " " + r.department + " " + r.track)}<small>${r.channel} · ${roc(r.end)} 截止報名 · ${esc(r.route ?? "招生方式待查")} · ${roc(r.result)} 放榜 ${verification(r)}</small></button>${button(r)}</div>${siblings(r)}<textarea placeholder="新增個人備註" aria-label="${esc(r.short + r.track)}備註" maxlength="1000" data-note="${r.id}">${esc(notes.get(r.id) ?? "")}</textarea></section>`,
    )
    .join("")}`
     : '<div class="empty">這個學年度還沒有追蹤分組。<button data-home>簡章查找</button></div>';
@@ -352,6 +414,32 @@ function refresh() {
 }
 const picked = new Set<string>();
 let view = "";
+function restoreCompare() {
+  const url = new URL(location.href);
+  if (
+    !url.searchParams.has("compare") ||
+    (url.hash && url.hash !== "#analysis")
+  )
+    return;
+  const { result, year: chosenYear } = comparisonIds(
+    rows,
+    url.searchParams.get("compare")!,
+  );
+  if (!chosenYear) return;
+  year.value = String(chosenYear);
+  picked.clear();
+  for (const id of result) picked.add(id);
+  if (!url.hash) history.replaceState(null, "", url.href + "#analysis");
+}
+function syncCompare() {
+  if (location.protocol === "file:") return;
+  const url = new URL(location.href);
+  if (view === "analysis" && picked.size)
+    url.searchParams.set("compare", [...picked].join(","));
+  else url.searchParams.delete("compare");
+  if (url.href !== location.href) history.replaceState(null, "", url);
+}
+restoreCompare();
 function go(name: string) {
   if (location.hash === "#" + name) render();
   else location.hash = name;
@@ -359,15 +447,34 @@ function go(name: string) {
 window.addEventListener("hashchange", () => {
   drawer(false);
   dialog.close();
+  restoreCompare();
   render();
   window.scrollTo(0, 0);
 });
+function showComparison() {
+  syncCompare();
+  $("#analysisView").innerHTML = analysis(current(), picked);
+  const copy = $<HTMLButtonElement>("#share");
+  copy.disabled = !picked.size;
+  copy.hidden = location.protocol === "file:";
+  copy.textContent = "複製比較連結";
+  copy.onclick = async () => {
+    try {
+      await navigator.clipboard.writeText(location.href);
+      copy.textContent = "已複製連結";
+    } catch {
+      window.prompt("請複製比較連結", location.href);
+    }
+  };
+}
 function render() {
   const route = location.hash.slice(1);
   view = ["home", "explore", "updates", "analysis", "list"].includes(route)
     ? route
     : "home";
   planner = view === "list";
+  shortcuts();
+  if (view !== "analysis") syncCompare();
   $("#welcome").hidden =
     !onboarding || !(planner || view === "home") || selected().length !== 10;
   board = view === "updates";
@@ -389,9 +496,10 @@ function render() {
   const title = $("nav .active").textContent?.replace(/[0-9]/g, "").trim();
   document.title = title + "｜研途雷達 GradRadar TW";
   if (view === "home") {
+    const eligible = (r: Track) => !onlyVerified || r.is_verified;
     $("#dashboard").innerHTML = dashboard(
-      current(),
-      selected(),
+      current().filter(eligible),
+      selected().filter(eligible),
       domain,
       Number(year.value),
     );
@@ -418,13 +526,13 @@ function render() {
   }
   if (view === "analysis") {
     $("#heading").innerHTML =
-      "<div><h1>校系分析</h1><p>最多可勾選 3 個分組進行並排比較（標示「範例」之統計圖表為功能展示數據，僅供介面體驗參考）。</p></div>";
+      "<div><h1>校系分析</h1><p>最多可勾選 3 個分組進行並排比較（標示「範例」之統計圖表為功能展示數據，僅供介面體驗參考）。</p></div><button class=primary id=share>複製比較連結</button>";
     if (!picked.size)
       for (const r of current()
         .filter((r) => r.seed)
         .slice(0, 2))
         picked.add(r.id);
-    $("#analysisView").innerHTML = analysis(current(), picked);
+    showComparison();
     icons();
     return;
   }
@@ -442,7 +550,7 @@ function render() {
 }
 function detail(r: Track) {
   dialog.innerHTML = `<div class="between"><b>${esc(r.school)}</b><button data-close aria-label="關閉">${icon("x")}</button></div><h2>${esc(r.department + " " + r.track)}</h2>
- <p>${esc(r.route ?? "招生方式待查")} · ${r.year} 學年度 · ${r.channel} · ${r.system}</p><p>${esc(r.city + " " + r.campus)} · ${esc(r.category)}</p>
+ <p>${esc(r.route ?? "招生方式待查")} · ${r.year} 學年度 · ${r.channel} · ${r.system} ${verification(r)}</p><p>${esc(r.city + " " + r.campus)} · ${esc(r.category)}</p>
  ${r.demo ? '<p class="warn">範例資料，分組、名額、考科與時程均供測試。</p>' : ""}
  <div class="tags">${tagsHtml(r)}</div>
  <dl>${[
@@ -468,6 +576,8 @@ function detail(r: Track) {
 }
 function clear() {
   form.reset();
+  onlyVerified = false;
+  activeQuick.clear();
   query = "";
   sort.selectedIndex = 0;
   render();
@@ -536,7 +646,7 @@ function drawer(open: boolean) {
   $("#shade").hidden = !open;
   document.body.classList.toggle("locked", open);
   for (const el of document.querySelectorAll<HTMLElement>(
-    "header,#notice,#heading,#finder>div:not(#shade)",
+    "header,#notice,#heading,#shortcuts,#finder>div:not(#shade)",
   ))
     el.inert = open;
   if (open) $("#reset").focus();
@@ -572,7 +682,7 @@ document.addEventListener("change", (e) => {
   if (id) {
     if (t.checked && picked.size < 3) picked.add(id);
     else picked.delete(id);
-    $("#analysisView").innerHTML = analysis(current(), picked);
+    showComparison();
     $<HTMLDetailsElement>(".choose").open = true;
   }
 });
@@ -583,6 +693,7 @@ document.addEventListener("click", (e) => {
   if (d.domain && catalog[d.domain]?.enabled) {
     const url = new URL(location.href);
     url.searchParams.set("domain", d.domain);
+    if (d.domain !== domain) url.searchParams.delete("compare");
     location.assign(url);
     return;
   }

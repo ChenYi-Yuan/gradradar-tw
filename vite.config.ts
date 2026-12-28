@@ -1,14 +1,9 @@
 import { defineConfig } from "vite";
 import { readFileSync } from "node:fs";
 
-const [owner, repo] = (process.env.GITHUB_REPOSITORY ?? "").split("/");
-const project =
-  process.env.GITHUB_ACTIONS === "true" &&
-  repo &&
-  repo.toLowerCase() !== owner.toLowerCase() + ".github.io";
-
+import { base } from "./base.mjs";
 export default defineConfig({
-  base: project ? "/" + repo + "/" : "/",
+  base,
   build: { target: "es2022" },
   plugins: [
     {

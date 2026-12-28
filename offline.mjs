@@ -1,13 +1,6 @@
-import process from "node:process";
+import {base} from "./base.mjs";
 import { readFileSync, writeFileSync } from "node:fs";
 const read = (path) => readFileSync("dist/" + path, "utf8");
-const [owner, repo] = (process.env.GITHUB_REPOSITORY ?? "").split("/");
-const base =
-  process.env.GITHUB_ACTIONS === "true" &&
-  repo &&
-  repo.toLowerCase() !== owner.toLowerCase() + ".github.io"
-    ? "/" + repo + "/"
-    : "/";
 function asset(url) {
   if (!url.startsWith(base + "assets/")) throw Error("靜態資源路徑不符 " + url);
   return read(url.slice(base.length));

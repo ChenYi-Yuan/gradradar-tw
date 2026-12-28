@@ -125,7 +125,7 @@ export function dashboard(
    )
    .join("")}</div>
  <div class="columns"><section class="panel"><div class="between"><h2>${selected.length ? "精選" : "全部"}近期時程</h2><button data-go="explore">查簡章 →</button></div>
- <p>依台灣時間倒數 · 標示「預估時程」的日期僅供展示</p>
+ <p>依台灣時間倒數${rows.some((r) => r.demo) ? " · 標示「預估時程」的日期僅供展示" : ""}</p>
  ${events.map(({ r, kind, date, left }, i) => `<button data-open="${r.id}" class="event ${kind === "報名截止" && left <= 3 ? "danger" : ""}" ${i >= 6 ? "hidden" : ""}><time>${date.slice(5).replace("-", "/")}</time><span><b>${label(r)}</b><small>${kind} · ${r.channel}${scheduleBadge(r)}</small></span><em>${left ? "剩 " + left + " 天" : "今天"}</em></button>`).join("") || "<p>沒有後續時程</p>"}
  ${events.length > 6 ? "<button data-more>展開其餘時程</button>" : ""}</section>
  <section class="panel"><div class="between"><h2>榜單快訊</h2><button data-go="updates">全部榜單 →</button></div>
@@ -148,7 +148,7 @@ export function histories(rows: Track[]) {
 const bar = (value: number, max: number) =>
   `<div class="meter"><div style="width:${(100 * value) / Math.max(max, 1)}%"></div></div>`;
 export function analysis(rows: Track[], ids: Set<string>) {
-  const chosen = rows.filter((r) => ids.has(r.id));
+  const chosen = [...ids].flatMap((id) => rows.filter((r) => r.id === id));
   const max = Math.max(
     1,
     ...chosen.flatMap((r) => r.stats?.map((x) => x.applied) ?? []),

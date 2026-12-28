@@ -36,6 +36,7 @@
         "rank": 8
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://www.aca.ntu.edu.tw",
     "subject_tags": [
@@ -83,6 +84,7 @@
         "rank": 9
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://iece.dee.nycu.edu.tw/pages.php?locale=tw&pa=about_research",
     "subject_tags": [
@@ -129,6 +131,7 @@
         "rank": 10
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://eecs.site.nthu.edu.tw/p/412-1005-154.php?Lang=zh-tw",
     "subject_tags": [
@@ -175,6 +178,7 @@
         "rank": 11
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://www.csie.ncku.edu.tw",
     "subject_tags": [
@@ -222,6 +226,7 @@
         "rank": 12
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://iece.dee.nycu.edu.tw/pages.php?locale=tw&pa=about_research",
     "subject_tags": [
@@ -266,6 +271,7 @@
         "rank": 13
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://www.aca.ntu.edu.tw",
     "subject_tags": [
@@ -309,6 +315,7 @@
         "rank": 14
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://www.ncu.edu.tw",
     "subject_tags": [
@@ -354,6 +361,7 @@
         "rank": 15
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://www.ccu.edu.tw",
     "subject_tags": [
@@ -398,6 +406,7 @@
         "rank": 16
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://www.nsysu.edu.tw",
     "subject_tags": []
@@ -439,6 +448,7 @@
         "rank": 17
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://www.admission.ntust.edu.tw",
     "subject_tags": [
@@ -482,6 +492,7 @@
         "rank": 18
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://www.ntut.edu.tw",
     "subject_tags": [
@@ -527,6 +538,7 @@
         "rank": 19
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://www.nchu.edu.tw",
     "subject_tags": [
@@ -574,6 +586,7 @@
         "rank": 20
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://www.aca.ntu.edu.tw",
     "subject_tags": []
@@ -615,6 +628,7 @@
         "rank": 21
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://eecs.site.nthu.edu.tw/p/412-1005-154.php?Lang=zh-tw",
     "subject_tags": [
@@ -662,6 +676,7 @@
         "rank": 22
       }
     ],
+    "is_verified": false,
     "demo": true,
     "source": "https://www.admission.ntust.edu.tw",
     "subject_tags": []

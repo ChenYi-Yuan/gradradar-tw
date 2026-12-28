@@ -46,6 +46,7 @@
       </div>
       <div id="notice" role="status"></div>
       <div id="heading"></div>
+      <div id="shortcuts" hidden></div>
       <section id="dashboard" hidden></section>
       <section id="analysisView" hidden></section>
       <section id="board" hidden></section>
@@ -53,11 +54,13 @@
         <div class="between">
           <button id="emptyList">清空清單</button
           ><button id="resetList">恢復預設精選（四大四中二科）</button
+          ><button id="ics">📅 匯出至手機/Google 日曆 (.ics)</button
           ><button id="export">匯出個人設定</button>
           <button id="restore">匯入並合併設定</button>
           <input id="file" type="file" accept=".json,application/json" hidden />
         </div>
-        <small id="feedback" role="status"
+        <small id="feedback" role="status"></small>
+        <small
           >匯出檔案將完整備份各學年度之精選清單與個人備註；匯入時採「智慧合併」模式，將自動保留您現有的收藏紀錄。</small
         >
       </section>

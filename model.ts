@@ -6,6 +6,14 @@ export const catalog: Record<
   {
     name: string;
     enabled: boolean;
+    quick?: {
+      label: string;
+      reviewOnly?: boolean;
+      categories?: string[];
+      tags?: string[];
+      tracks?: string[];
+      deny?: string[];
+    }[];
     subjects: string[];
     tags: string[];
     categories: string[];
@@ -66,10 +74,12 @@ export const row = z
     result: date,
     history: z.array(z.strictObject({ year, rank: nat })),
     demo: z.boolean(),
+    is_verified: z.boolean(),
     source: z.url({ protocol: /^https$/ }),
   })
   .superRefine((r, c) => {
     const fail = (message: string) => c.addIssue({ code: "custom", message });
+    if (r.demo === r.is_verified) fail("已核對簡章與範例展示必須擇一");
     const config = catalog[r.domain];
     const secondary = r.secondary_domains ?? [];
     if (
@@ -213,4 +223,29 @@ export function agenda(rows: Track[]) {
           ),
       ),
     }));
+}
+
+export function quickMatch(
+  r: Track,
+  q: NonNullable<(typeof catalog)[string]["quick"]>[number],
+) {
+  if (q.reviewOnly) return r.review === 100;
+  if (q.deny) return !r.subject_tags.some((t) => q.deny?.includes(t));
+  return !!(
+    q.categories?.includes(r.category) ||
+    q.tracks?.some((t) => r.track.includes(t)) ||
+    q.tags?.some((t) => r.tags.includes(t))
+  );
+}
+export function comparisonIds(rows: Track[], value: string) {
+  const result = new Set<string>();
+  let year: number | undefined;
+  for (const id of value.split(",")) {
+    const found = rows.find((r) => r.id === id);
+    if (!found || (year !== undefined && found.year !== year)) continue;
+    year = found.year;
+    result.add(id);
+    if (result.size === 3) break;
+  }
+  return { result, year };
 }
