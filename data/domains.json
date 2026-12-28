@@ -1,6 +1,6 @@
 {
   "eecs": {
-    "name": "⚡ 資電領域 (EECS)",
+    "name": "⚡ 資電與資訊",
     "enabled": true,
     "subjects": [
       "資料結構與演算法",
@@ -64,16 +64,24 @@
       }
     ]
   },
-  "management": {
-    "name": "📊 商管財經",
+  "engineering": {
+    "name": "⚙️ 工程與數理",
     "enabled": false,
     "subjects": [],
     "tags": [],
     "categories": [],
     "presets": []
   },
-  "engineering": {
-    "name": "⚙️ 工學製造",
+  "management": {
+    "name": "📊 商管與財經",
+    "enabled": false,
+    "subjects": [],
+    "tags": [],
+    "categories": [],
+    "presets": []
+  },
+  "life_science": {
+    "name": "🧬 生醫與農學",
     "enabled": false,
     "subjects": [],
     "tags": [],
@@ -81,7 +89,7 @@
     "presets": []
   },
   "humanities": {
-    "name": "📚 人文社會",
+    "name": "📚 人文法政與教育",
     "enabled": false,
     "subjects": [],
     "tags": [],

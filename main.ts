@@ -38,6 +38,7 @@ import {
 import { settings } from "./settings";
 import {
   dataset,
+  domainView,
   tiers,
   catalog,
   activeDomain as defaultDomain,
@@ -48,7 +49,7 @@ import {
 } from "./model";
 const requested = new URLSearchParams(location.search).get("domain") || "";
 const domain = catalog[requested]?.enabled ? requested : defaultDomain;
-const { subjects, tags, categories, presets } = catalog[domain];
+
 async function loadRows() {
   const embedded = document.getElementById("offline-data");
   if (embedded)
@@ -70,7 +71,10 @@ const allRows = await loadRows().catch(() => {
     .addEventListener("click", () => location.reload());
   throw Error("無法載入招生資料");
 });
-const rows = allRows.filter((r) => r.domain === domain);
+const { rows, subjects, tags, categories, presets } = domainView(
+  allRows,
+  domain,
+);
 const $ = <T extends HTMLElement = HTMLElement>(selector: string) =>
   document.querySelector<T>(selector)!;
 const icons = () =>
@@ -120,9 +124,19 @@ let board = false;
 $(".domains").innerHTML = Object.entries(catalog)
   .map(
     ([key, c]) =>
-      `<button data-domain="${esc(key)}" aria-pressed="${key === domain}" ${c.enabled ? "" : "disabled"}>${esc(c.name)}${c.enabled ? "" : " · 擴充籌備中"}</button>`,
+      `<button data-domain="${esc(key)}" aria-pressed="${key === domain}" ${c.enabled ? "" : "disabled"}>${esc(c.name)}${c.enabled ? "" : "<span>擴充籌備中</span>"}</button>`,
   )
   .join("");
+const strip = $(".domains");
+const activeChip = strip.querySelector<HTMLButtonElement>(
+  '[aria-pressed="true"]',
+)!;
+if (
+  activeChip.getBoundingClientRect().right > strip.getBoundingClientRect().right
+)
+  strip.scrollLeft =
+    activeChip.getBoundingClientRect().left -
+    strip.getBoundingClientRect().left;
 let planner = false,
   query = "",
   persistent = true;
@@ -256,7 +270,14 @@ function search() {
       ["category", "tier", "channel"].every(
         (k) => !f.has(k) || vals(k).includes(String(r[k as keyof Track])),
       ) &&
-      matches(r, vals("tag"), vals("subject"), exclude, vals("preset")) &&
+      matches(
+        r,
+        vals("tag"),
+        vals("subject"),
+        exclude,
+        vals("preset"),
+        domain,
+      ) &&
       normalize(
         [
           r.school,

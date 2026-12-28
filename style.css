@@ -643,16 +643,29 @@ strong span {
 }
 .domains {
   display: flex;
-  gap: 20px;
-  overflow: auto;
+  gap: clamp(6px, 1vw, 14px);
+  overflow-x: auto;
+  scrollbar-width: thin;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x proximity;
   padding: 10px 0;
   border-top: 1px solid var(--line);
   font-size: 13px;
   white-space: nowrap;
 }
 .domains button {
-  padding: 6px 10px;
-  border-radius: 7px;
+  flex: 0 0 auto;
+  scroll-snap-align: start;
+  min-height: 34px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  gap: 7px;
+  background: var(--canvas);
+}
+.domains button span {
+  font-size: 11px;
+  border-left: 1px solid var(--line);
+  padding-left: 7px;
 }
 .domains button:disabled {
   cursor: default;

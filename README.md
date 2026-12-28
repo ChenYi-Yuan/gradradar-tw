@@ -110,7 +110,7 @@ npm.cmd run build
 
 ## 擴充學群
 
-在 data/domains.json 設定學群名稱、科目 subjects、研究標籤 tags、系所類別 categories 與快捷條件 presets。各筆 data/programs.json 使用 domain 指向對應學群，以 subject_tags 與 tags 表示考科和研究方向。新增資料通過檢查後再把該學群 enabled 設為 true 並重新建置。首版只開放資電。離線檔或網站換網址前，請先匯出舊清單，於新網站合併匯入。
+在 data/domains.json 設定學群名稱、科目 subjects、研究標籤 tags、系所類別 categories 與快捷條件 presets。各筆 data/programs.json 使用 domain 指向對應學群，以 subject_tags 與 tags 表示考科和研究方向。新增資料通過檢查後再把該學群 enabled 設為 true 並重新建置。首版只開放資電與資訊。跨學門組別可在原資料加上 `"secondary_domains": ["management"]`，次學門啟用後即可共用同一筆資料及精選。離線檔或網站換網址前，請先匯出舊清單，於新網站合併匯入。
 
 
 ## 五頁操作與資料判讀

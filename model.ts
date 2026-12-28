@@ -25,6 +25,7 @@ const unique = (a: unknown[]) => new Set(a).size === a.length;
 export const row = z
   .strictObject({
     domain: str,
+    secondary_domains: z.array(str).optional(),
     insights: insights.optional(),
     tier: z.enum(tiers).optional(),
     seed: z.boolean().optional(),
@@ -70,6 +71,12 @@ export const row = z
   .superRefine((r, c) => {
     const fail = (message: string) => c.addIssue({ code: "custom", message });
     const config = catalog[r.domain];
+    const secondary = r.secondary_domains ?? [];
+    if (
+      !unique(secondary) ||
+      secondary.some((d) => d === r.domain || !Object.hasOwn(catalog, d))
+    )
+      fail("次學門須使用已定義的代碼，且不可重複或與主學門相同");
     if (r.insights) {
       if (!r.demo && r.insights.rating_basis === "example")
         fail("正式資料不可套用示範評級");
@@ -126,12 +133,39 @@ export const dataset = z
     (a) => unique(a.map((r) => r.id)) && unique(a.map(key)),
     "識別碼或招生組合重複",
   );
+export function domainView(all: Track[], domain: string) {
+  const rows = all.filter(
+    (r) => r.domain === domain || r.secondary_domains?.includes(domain),
+  );
+  const config = catalog[domain];
+  const shared = rows.filter((r) => r.domain !== domain);
+  const merge = (base: string[], extra: string[]) => [
+    ...new Set([...base, ...extra]),
+  ];
+  return {
+    rows,
+    subjects: merge(
+      config.subjects,
+      shared.flatMap((r) => r.subject_tags),
+    ),
+    tags: merge(
+      config.tags,
+      shared.flatMap((r) => r.tags),
+    ),
+    categories: merge(
+      config.categories,
+      shared.map((r) => r.category),
+    ),
+    presets: config.presets,
+  };
+}
 export function matches(
   r: Track,
   fields: string[],
   allowed: string[],
   excluded: string[],
   presets: string[],
+  domain = r.domain,
 ) {
   return (
     (!fields.length || r.tags.some((t) => fields.includes(t))) &&
@@ -139,7 +173,7 @@ export function matches(
     (!allowed.length ||
       (!!r.subject_tags.length &&
         r.subject_tags.every((s) => allowed.includes(s)))) &&
-    catalog[r.domain].presets
+    catalog[domain].presets
       .filter((p) => presets.includes(p.label))
       .every(
         (p) =>
