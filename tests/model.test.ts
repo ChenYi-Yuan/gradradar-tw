@@ -30,7 +30,7 @@ test("同日跨組筆面試與單組排除", () => {
   assert.equal(agenda([rows[5]]).length, 0);
 });
 
-test("五大學門依指定順序顯示，僅資電與資訊開放", () => {
+test("五大學門依指定順序顯示，開放資電與工程兩個學門", () => {
   assert.deepEqual(Object.keys(catalog), [
     "eecs",
     "engineering",
@@ -40,7 +40,7 @@ test("五大學門依指定順序顯示，僅資電與資訊開放", () => {
   ]);
   assert.deepEqual(
     Object.keys(catalog).filter((d) => catalog[d].enabled),
-    ["eecs"],
+    ["eecs", "engineering"],
   );
 });
 test("同一筆跨學門簡章可在兩邊查找，並帶入篩選選項", () => {

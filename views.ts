@@ -73,7 +73,8 @@ export function dashboard(
   year: number,
 ) {
   const now = today(),
-    events = timeline(selected.length ? selected : rows, now);
+    localSelection = selected.filter((r) => rows.includes(r)),
+    events = timeline(localSelection.length ? localSelection : rows, now);
   const { schools, groups, closing, conflicts, affected } = overview(
     rows,
     selected,
@@ -113,7 +114,7 @@ export function dashboard(
    [
      "list",
      "triangle-alert",
-     "精選撞期衝突",
+     "全清單撞期衝突",
      affected,
      "筆",
      conflicts + " 天可能撞期",
@@ -124,7 +125,7 @@ export function dashboard(
        `<button data-go="${id}" class="${n && id === "list" ? "alertMetric" : ""}"><span>${title}</span><i data-lucide="${icon}"></i><strong>${n}<small>${unit}</small></strong><small>${hint}</small></button>`,
    )
    .join("")}</div>
- <div class="columns"><section class="panel"><div class="between"><h2>${selected.length ? "精選" : "全部"}近期時程</h2><button data-go="explore">查簡章 →</button></div>
+ <div class="columns"><section class="panel"><div class="between"><h2>${localSelection.length ? "本學門精選" : "本學門"}近期時程</h2><button data-go="explore">查簡章 →</button></div>
  <p>依台灣時間倒數${rows.some((r) => r.demo) ? " · 標示「預估時程」的日期僅供展示" : ""}</p>
  ${events.map(({ r, kind, date, left }, i) => `<button data-open="${r.id}" class="event ${kind === "報名截止" && left <= 3 ? "danger" : ""}" ${i >= 6 ? "hidden" : ""}><time>${date.slice(5).replace("-", "/")}</time><span><b>${label(r)}</b><small>${kind} · ${r.channel}${scheduleBadge(r)}</small></span><em>${left ? "剩 " + left + " 天" : "今天"}</em></button>`).join("") || "<p>沒有後續時程</p>"}
  ${events.length > 6 ? "<button data-more>展開其餘時程</button>" : ""}</section>
@@ -169,13 +170,14 @@ export function analysis(rows: Track[], ids: Set<string>) {
        exam = quota("一般考試入學");
 
      const n = r.written ? r.subject_tags.length : 0;
-     return `<section class="panel"><div class="profile-head"><button data-open="${r.id}"><h2>${label(r)}</h2></button><small>${r.channel} · ${r.demo ? "範例" : "簡章資料"}</small></div>
+     return `<section class="panel"><div class="profile-head"><button data-open="${r.id}"><h2>${label(r)}</h2></button><small>${r.channel} · ${r.demo ? "範例" : "已核對簡章"}</small></div>
  ${profile(r)}<div>
  <h3>研究方向與實驗室</h3>${ring(r)}
  <h3>報名人數與錄取率</h3>${r.stats?.map((x) => `<div class="between"><span>${x.year} 年度</span><span>${x.applied} 人 · 錄取 ${x.admitted} 人</span><b>${((x.admitted / x.applied) * 100).toFixed(1)}%</b></div>${bar(x.applied, max)}`).join("") || "尚無統計"}
  <h3>推甄與考試一般生名額</h3>推甄 ${review ?? "未收錄"} ／ 考試 ${exam ?? "未收錄"}
  ${review != null && exam != null && review + exam ? `<div class="ratio">${bar(review, review + exam)}</div>推甄占 ${Math.round((100 * review) / (review + exam))}%` : ""}
  <h3>跨領域準備負擔</h3><b>${n === 0 ? "免筆試" : n <= 2 ? "較少" : "較多"} · ${n} 個筆試標籤</b><p>${esc(r.subject_tags.join("、")) || "書審與面試"}</p>
+ ${r.admission_note ? "<p>" + esc(r.admission_note) + "</p>" : ""}
  <small>書審 ${r.review}% ／ 面試 ${r.oral}% ／ 筆試 ${r.written}%</small>
  <button data-go="list" class="link" data-select="${r.id}">加入個人精選 →</button></div></section>`;
    })
@@ -222,7 +224,7 @@ export function profile(r: Track) {
  <p>${esc(p.community_rumor_summary)}</p>
  <div class="refs">${p.community_sources.map((x) => externalLink(x.url, x.label)).join("")}</div>
  <div class="outbound">${externalLink(p.dcard_search_url ?? searchUrl(r), "Dcard 搜尋" + mainIntent)}${externalLink(searchUrl(r, otherIntent), "Dcard 搜尋" + otherIntent)}</div>
- <small class="fine">註：社群風向彙整自歷年考生經驗分享，僅供選校參考，實際評分以當年度系所審查為準</small>
+ <small class="fine">${p.community_sources.every((x) => new URL(x.url).hostname.endsWith(".edu.tw")) ? "依研究方向整理的準備建議，尚無足夠社群資料推論甄選偏好，實際評分以當年度系所審查為準" : "註：社群風向彙整自歷年考生經驗分享，僅供選校參考，實際評分以當年度系所審查為準"}</small>
  </section>
  <section class="insight career"><h3>💼 社畜未來</h3>
  <h4>畢業出路分布</h4>

@@ -42,6 +42,8 @@ import { settings } from "./settings";
 import {
   dataset,
   domainView,
+  sharedSelection,
+  applyTemplate,
   quickMatch,
   comparisonIds,
   tiers,
@@ -118,7 +120,11 @@ const year = $<HTMLSelectElement>("#year");
 const sort = $<HTMLSelectElement>("#sort");
 const form = $<HTMLFormElement>("form");
 const dialog = $<HTMLDialogElement>("dialog");
-const years = [...new Set(rows.map((r) => r.year))].sort((a, b) => b - a);
+const years = [
+  ...new Set(
+    allRows.filter((r) => catalog[r.domain].enabled).map((r) => r.year),
+  ),
+].sort((a, b) => b - a);
 year.innerHTML = years
   .map((y) => '<option value="' + y + '">' + y + " 學年度</option>")
   .join("");
@@ -190,8 +196,7 @@ try {
       persist();
     } else {
       onboarding = true;
-      for (const r of rows)
-        if (r.seed && r.year === Number(year.value)) saved.add(r.id);
+      applyTemplate(allRows, Number(year.value), domain, saved, false);
       persist();
     }
   }
@@ -284,7 +289,7 @@ function shortcuts() {
   );
 }
 const current = () => rows.filter((r) => r.year === Number(year.value));
-const selected = () => current().filter((r) => saved.has(r.id));
+const selected = () => sharedSelection(allRows, Number(year.value), saved);
 function options(name: string, items: readonly string[]) {
   return items
     .map(
@@ -307,7 +312,10 @@ const button = (r: Track) =>
   `<button data-save="${r.id}" class="save" aria-pressed="${saved.has(r.id)}" aria-label="${saved.has(r.id) ? "取消追蹤" : "加入清單"} ${esc(r.short + r.department + r.track)}">${icon("star")}</button>`;
 const tagsHtml = (r: Track) =>
   r.tags
-    .map((t) => `<span class="tag t${tags.indexOf(t)}">${esc(t)}</span>`)
+    .map(
+      (t) =>
+        `<span class="tag t${catalog[r.domain].tags.indexOf(t) % 5}">${esc(t)}</span>`,
+    )
     .join("");
 function card(r: Track) {
   const color = rows.findIndex((x) => x.school === r.school) % 5;
@@ -374,11 +382,16 @@ function search() {
   icons();
 }
 function siblings(r: Track) {
-  const others = current().filter(
-    (x) => x.school === r.school && x.id !== r.id && !saved.has(x.id),
+  const others = allRows.filter(
+    (x) =>
+      x.year === r.year &&
+      catalog[x.domain].enabled &&
+      x.school === r.school &&
+      x.id !== r.id &&
+      !saved.has(x.id),
   );
   return others.length
-    ? `<div class="siblings"><select aria-label="其他分組" id="other-${r.id}">${others.map((x) => `<option value="${x.id}">${esc(x.department + " " + x.track + " · " + x.channel)}</option>`).join("")}</select><button data-sibling="${r.id}">加選</button><button data-sibling="${r.id}" data-switch>切換</button></div>`
+    ? `<div class="siblings"><select aria-label="其他分組" id="other-${r.id}">${others.map((x) => `<option value="${x.id}">${esc(catalog[x.domain].name + " · " + x.department + " " + x.track + " · " + x.channel)}</option>`).join("")}</select><button data-sibling="${r.id}">加選</button><button data-sibling="${r.id}" data-switch>切換</button></div>`
     : "";
 }
 function plan() {
@@ -386,6 +399,21 @@ function plan() {
     days = agenda(tracks);
   const n = days.filter((d) => d.conflict).length;
   exportCalendar.disabled = !tracks.length;
+  const seeds = current().filter((r) => r.domain === domain && r.seed);
+  const add = $("#addSeed");
+  add.hidden = !seeds.some((r) => !saved.has(r.id));
+  add.textContent = "加入" + catalog[domain].name + "預設精選";
+  $("#resetList").textContent = "恢復" + catalog[domain].name + "預設精選";
+  $("#resetList").hidden = !seeds.length;
+  $("#emptyList").hidden = !tracks.length;
+  const counts = Object.entries(catalog)
+    .filter(([, c]) => c.enabled)
+    .map(
+      ([key, c]) =>
+        c.name + " " + tracks.filter((r) => r.domain === key).length + " 筆",
+    );
+  $("#heading p").textContent = "跨學門共同追蹤 · " + counts.join(" ／ ");
+
   $("#planner").innerHTML = tracks.length
     ? `<div class="panel"><h2>${icon("calendar-clock")}考試行事曆</h2>
  <p class="${n ? "warn" : ""}">${n ? "有 " + n + " 天可能撞期，請核對場次、考場與聯招共卷規定。" : "目前沒有同日跨組考試。"}</p>
@@ -395,7 +423,7 @@ function plan() {
    .sort((a, b) => a.end.localeCompare(b.end))
    .map(
      (r) =>
-       `<section class="fav panel"><div class="entry"><button data-open="${r.id}">${esc(r.school + " " + r.department + " " + r.track)}<small>${r.channel} · ${roc(r.end)} 截止報名 · ${esc(r.route ?? "招生方式待查")} · ${roc(r.result)} 放榜 ${verification(r)}</small></button>${button(r)}</div>${siblings(r)}<textarea placeholder="新增個人備註" aria-label="${esc(r.short + r.track)}備註" maxlength="1000" data-note="${r.id}">${esc(notes.get(r.id) ?? "")}</textarea></section>`,
+       `<section class="fav panel"><div class="entry"><button data-open="${r.id}"><span class="domainMark">${esc(catalog[r.domain].name)}</span>${esc(r.school + " " + r.department + " " + r.track)}<small>${r.channel} · ${roc(r.end)} 截止報名 · ${esc(r.route ?? "招生方式待查")} · ${roc(r.result)} 放榜 ${verification(r)}</small></button>${button(r)}</div>${siblings(r)}<textarea placeholder="新增個人備註" aria-label="${esc(r.short + r.track)}備註" maxlength="1000" data-note="${r.id}">${esc(notes.get(r.id) ?? "")}</textarea></section>`,
    )
    .join("")}`
     : '<div class="empty">這個學年度還沒有追蹤分組。<button data-home>簡章查找</button></div>';
@@ -475,8 +503,17 @@ function render() {
   planner = view === "list";
   shortcuts();
   if (view !== "analysis") syncCompare();
+  $("#welcome span").textContent =
+    "已預載" +
+    catalog[domain].name +
+    " " +
+    selected().length +
+    " 校範本。點選校系卡的 ★ 即可跨學門收藏。";
   $("#welcome").hidden =
-    !onboarding || !(planner || view === "home") || selected().length !== 10;
+    !onboarding ||
+    !(planner || view === "home") ||
+    !selected().length ||
+    !selected().every((r) => r.seed && r.domain === domain);
   board = view === "updates";
   document
     .querySelectorAll("nav button")
@@ -552,6 +589,7 @@ function detail(r: Track) {
   dialog.innerHTML = `<div class="between"><b>${esc(r.school)}</b><button data-close aria-label="關閉">${icon("x")}</button></div><h2>${esc(r.department + " " + r.track)}</h2>
  <p>${esc(r.route ?? "招生方式待查")} · ${r.year} 學年度 · ${r.channel} · ${r.system} ${verification(r)}</p><p>${esc(r.city + " " + r.campus)} · ${esc(r.category)}</p>
  ${r.demo ? '<p class="warn">範例資料，分組、名額、考科與時程均供測試。</p>' : ""}
+ ${r.admission_note ? "<p class=admissionNote>" + esc(r.admission_note) + "</p>" : ""}
  <div class="tags">${tagsHtml(r)}</div>
  <dl>${[
    ["招生名額", `一般生 ${r.seats} 名、在職生 ${r.working} 名`],
@@ -569,7 +607,7 @@ function detail(r: Track) {
  ]
    .map(([k, v]) => "<dt>" + k + "</dt><dd>" + v + "</dd>")
    .join("")}</dl><h3>研究領域分布</h3>${ring(r)}${profile(r)}
- <div class="between"><a href="${esc(r.source)}" target="_blank" rel="noopener noreferrer">校方網站 ${icon("external-link")}</a><button class="primary" data-save="${r.id}">${saved.has(r.id) ? "取消追蹤" : "加入清單"}</button></div>`;
+ <div class="between"><a href="${esc(r.source)}" target="_blank" rel="noopener noreferrer">${r.is_verified ? "官方簡章" : "校方網站"} ${icon("external-link")}</a><button class="primary" data-save="${r.id}">${saved.has(r.id) ? "取消追蹤" : "加入清單"}</button></div>`;
   icons();
   dialog.showModal();
   dialog.scrollTop = 0;
@@ -691,6 +729,7 @@ document.addEventListener("click", (e) => {
   if (!b) return;
   const d = b.dataset;
   if (d.domain && catalog[d.domain]?.enabled) {
+    if (d.domain === domain) return;
     const url = new URL(location.href);
     url.searchParams.set("domain", d.domain);
     if (d.domain !== domain) url.searchParams.delete("compare");
@@ -725,20 +764,31 @@ document.addEventListener("click", (e) => {
     return;
   }
   if ("clear" in d) clear();
+  if (b.id === "addSeed") {
+    applyTemplate(allRows, Number(year.value), domain, saved, false);
+    onboarding = false;
+    persist();
+    render();
+    $("#feedback").textContent = "已加入本學門預設精選，原有精選及備註已保留。";
+    return;
+  }
   if (b.id === "emptyList" || b.id === "resetList") {
     const restore = b.id === "resetList";
     if (
       !confirm(
         restore
-          ? "以本年度預設精選取代目前清單？原有備註會保留。"
-          : "清空本年度精選？原有備註會保留。",
+          ? "將本年度「" +
+              catalog[domain].name +
+              "」精選恢復為預設？其他學門與備註會保留。"
+          : "清空本年度所有學門的精選？原有備註會保留。",
       )
     )
       return;
-    for (const r of current()) {
-      saved.delete(r.id);
-      if (restore && r.seed) saved.add(r.id);
-    }
+    if (restore)
+      applyTemplate(allRows, Number(year.value), domain, saved, true);
+    else for (const r of selected()) saved.delete(r.id);
+    onboarding = false;
+    $("#feedback").textContent = "";
     persist();
     render();
     return;
@@ -759,7 +809,7 @@ document.addEventListener("click", (e) => {
     }
     return;
   }
-  const r = rows.find((r) => r.id === (d.open || d.save));
+  const r = allRows.find((r) => r.id === (d.open || d.save));
   if ("close" in d) dialog.close();
   if (r && d.open) detail(r);
   if (r && d.save) {

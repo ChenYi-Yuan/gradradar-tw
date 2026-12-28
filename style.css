@@ -2272,3 +2272,42 @@ td small {
     justify-content: center;
   }
 }
+
+.domainMark {
+  display: inline-block;
+  color: var(--blue);
+  background: var(--tint);
+  font-size: 12px;
+  padding: 1px 8px;
+  border-radius: 999px;
+  margin-right: 8px;
+}
+.admissionNote {
+  border-inline-start: 3px solid var(--blue);
+  padding: 10px 14px;
+  background: var(--tint);
+  color: var(--ink);
+}
+.siblings select,
+.entry button:first-child {
+  min-width: 0;
+}
+#backup .between {
+  gap: 8px;
+}
+#filters input {
+  flex-shrink: 0;
+}
+@media (max-width: 740px) {
+  #backup button {
+    white-space: normal;
+    font-size: 13px;
+  }
+  .siblings select {
+    width: 100%;
+  }
+  .domainMark {
+    display: table;
+    margin-bottom: 6px;
+  }
+}

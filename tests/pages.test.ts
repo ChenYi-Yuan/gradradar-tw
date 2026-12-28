@@ -1,7 +1,15 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { today, timeline, overview } from "../views";
-import { dataset, agenda, tiers } from "../model";
+import {
+  sharedSelection,
+  applyTemplate,
+  domainView,
+  catalog,
+  dataset,
+  agenda,
+  tiers,
+} from "../model";
 import { settings } from "../settings";
 import data from "../data/programs.json";
 const rows = dataset.parse(data);
@@ -60,4 +68,45 @@ test("同組合併、跨年週日與撞期去重", () => {
     affected: 2,
   });
   assert.equal(overview(pair, [], "2027-01-03").closing, 1);
+});
+
+test("理工二十校、九筆已核對與學門專屬標籤", () => {
+  const eng = domainView(rows, "engineering");
+  assert.equal(new Set(eng.rows.map((r) => r.school)).size, 20);
+  assert.equal(eng.rows.filter((r) => r.is_verified).length, 9);
+  assert.ok(
+    eng.rows.every(
+      (r) =>
+        r.insights?.dcard_search_url &&
+        r.insights.top_job_roles.length &&
+        (!r.is_verified ||
+          (r.admission_note && r.source.includes(".pdf#page=") && !r.stats)),
+    ),
+  );
+  for (const s of catalog.engineering.subjects)
+    assert.ok(
+      eng.rows.some((r) => r.subject_tags.includes(s)),
+      s,
+    );
+  for (const t of catalog.engineering.tags)
+    assert.ok(
+      eng.rows.some((r) => r.tags.includes(t)),
+      t,
+    );
+  assert.ok(!domainView(rows, "eecs").subjects.includes("熱力學"));
+  assert.ok(!eng.subjects.includes("作業系統"));
+});
+test("跨學門精選共用，恢復單一學門範本不更動另一學門", () => {
+  const ids = new Set(["116-1", "116-eng-ntu-0"]);
+  const picked = sharedSelection(rows, 116, ids);
+  assert.equal(picked.length, 2);
+  assert.ok(agenda(picked).some((day) => day.conflict));
+  assert.equal(sharedSelection(rows, 117, ids).length, 0);
+  applyTemplate(rows, 116, "engineering", ids, false);
+  assert.equal(ids.size, 11);
+  ids.add("116-eng-ntust-0310");
+  applyTemplate(rows, 116, "engineering", ids, true);
+  assert.ok(ids.has("116-1") && !ids.has("116-eng-ntust-0310"));
+  applyTemplate(rows, 116, "eecs", ids, true);
+  assert.equal(ids.size, 20);
 });

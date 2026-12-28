@@ -75,6 +75,7 @@ export const row = z
     history: z.array(z.strictObject({ year, rank: nat })),
     demo: z.boolean(),
     is_verified: z.boolean(),
+    admission_note: str.optional(),
     source: z.url({ protocol: /^https$/ }),
   })
   .superRefine((r, c) => {
@@ -248,4 +249,27 @@ export function comparisonIds(rows: Track[], value: string) {
     if (result.size === 3) break;
   }
   return { result, year };
+}
+
+export function sharedSelection(
+  rows: Track[],
+  year: number,
+  saved: ReadonlySet<string>,
+) {
+  return rows.filter(
+    (r) => r.year === year && catalog[r.domain].enabled && saved.has(r.id),
+  );
+}
+export function applyTemplate(
+  rows: Track[],
+  year: number,
+  domain: string,
+  saved: Set<string>,
+  replace: boolean,
+) {
+  for (const r of rows) {
+    if (r.domain !== domain || r.year !== year) continue;
+    if (r.seed) saved.add(r.id);
+    else if (replace) saved.delete(r.id);
+  }
 }
