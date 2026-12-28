@@ -1,5 +1,6 @@
 import {
   compact,
+  scheduleBadge,
   score,
   subjects as subjectPills,
   calendar,
@@ -255,7 +256,7 @@ function card(r: Track) {
  <h3><button data-open="${r.id}">${esc(r.department)} <em>${esc(r.track)}</em></button></h3>
  <div class="tags">${tagsHtml(r)}</div>
  ${subjectPills(r)}${score(r)}<div class="facts"><span>${icon("users")}一般生 <b>${r.seats} 名</b></span><span>${icon("calendar-days")}${r.exam ? "筆試 <b>" + date(r.exam) + "</b>" : r.interview ? "面試 <b>" + date(r.interview) + "</b>" : "純書審"}</span></div>
- <small class="route ${closing(r.end) ? "danger" : ""}">${date(r.end)} 截止 · ${esc(r.route ?? "招生方式待查")}</small>
+ <small class="route ${closing(r.end) ? "danger" : ""}">${date(r.end)} 截止 · ${esc(r.route ?? "招生方式待查")}${scheduleBadge(r)}</small>
  <footer><span>${r.channel}${r.demo ? " · 範例" : ""}</span><button data-compare="${r.id}">分析</button><button data-open="${r.id}">查看詳情 ${icon("chevron-right")}</button></footer></article>`;
 }
 function search() {
@@ -399,7 +400,7 @@ function render() {
   }
   if (board) {
     $("#heading").innerHTML =
-      '<div><h1>榜單查找</h1><p>校方通知名次不等於完成報到。未接入的分組僅提供歷年參考。</p></div><div class="search"><input type="search" aria-label="搜尋榜單" placeholder="搜尋學校、分組或管道"></div>';
+      '<div><h1>榜單查找</h1><p>資料說明：校方公告之遞補通知名次僅供進度追蹤，實際錄取以完成報到為準；尚未串接即時更新之分組，暫提供歷年安全水位參考。</p></div><div class="search"><input type="search" aria-label="搜尋榜單" placeholder="搜尋學校、分組或管道"></div>';
     $("#board").innerHTML =
       boardHtml(domain, Number(year.value), esc) + histories(current());
     const input = $<HTMLInputElement>("#heading input");
@@ -417,7 +418,7 @@ function render() {
   }
   if (view === "analysis") {
     $("#heading").innerHTML =
-      "<div><h1>校系分析</h1><p>選取一至三個分組比較。標示模擬的研究與招生統計僅供操作練習。</p></div>";
+      "<div><h1>校系分析</h1><p>最多可勾選 3 個分組進行並排比較（標示「範例」之統計圖表為功能展示數據，僅供介面體驗參考）。</p></div>";
     if (!picked.size)
       for (const r of current()
         .filter((r) => r.seed)
@@ -429,7 +430,7 @@ function render() {
   }
 
   $("#heading").innerHTML =
-    `<div><h1>${planner ? "個人精選" : "簡章查找"}</h1><p>${current().some((r) => r.demo) ? "標示「範例」的招生資料為模擬情境，請以校方簡章為準。" : "報考前請再次核對最新招生簡章。"}</p></div>${planner ? "" : `<div class="search">${icon("search")}<input type="search" placeholder="搜尋學校、系所或關鍵字" aria-label="搜尋學校、系所或關鍵字" value="${esc(query)}"></div><button id="mobile">${icon("filter")}篩選條件</button>`}`;
+    `<div><h1>${planner ? "個人精選" : "簡章查找"}</h1><p>${current().some((r) => r.demo) ? "註：標示「範例」之數據為系統展示用途，實際名額、考科與日程請以各校當年度正式簡章為準。" : "報考前請再次核對最新招生簡章。"}</p></div>${planner ? "" : `<div class="search">${icon("search")}<input type="search" placeholder="搜尋學校、系所或關鍵字" aria-label="搜尋學校、系所或關鍵字" value="${esc(query)}"></div><button id="mobile">${icon("filter")}篩選條件</button>`}`;
   if (!planner) {
     $<HTMLInputElement>(".search input").oninput = (e) => {
       query = (e.target as HTMLInputElement).value;

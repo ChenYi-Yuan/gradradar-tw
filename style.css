@@ -83,7 +83,7 @@ strong,
 .search,
 #heading,
 .facts,
-footer,
+article footer,
 .entry,
 h2,
 small,
@@ -154,11 +154,11 @@ select {
   font-weight: 600;
 }
 main {
-  padding-bottom: 60px;
+  padding-bottom: 32px;
 }
 #heading,
 .between,
-footer,
+article footer,
 .entry {
   justify-content: space-between;
 }
@@ -224,13 +224,13 @@ h2 {
 }
 aside h2 svg,
 #reset,
-footer button,
+article footer button,
 a,
 .empty button {
   color: var(--blue);
 }
 #reset,
-footer button,
+article footer button,
 a {
   font-size: 14px;
   font-weight: 600;
@@ -417,14 +417,14 @@ em {
 .facts b {
   color: var(--secondary);
 }
-footer {
+article footer {
   margin-top: 18px;
   border-top: 1px solid var(--line);
   padding: 14px 0;
   color: var(--muted);
   font-size: 13px;
 }
-footer button {
+article footer button {
   gap: 2px;
 }
 #mobile,
@@ -2013,7 +2013,7 @@ td button {
     color: white;
     font-size: 10px;
   }
-  main.wrap {
+  .site-footer.wrap {
     padding-bottom: calc(92px + env(safe-area-inset-bottom));
   }
   #theme {
@@ -2118,5 +2118,56 @@ td button {
   td:first-child,
   th:first-child {
     max-width: 118px;
+  }
+}
+
+.site-footer {
+  border-top: 1px solid var(--line);
+  padding: 20px 0 28px;
+  color: var(--secondary);
+  font-size: 13px;
+  line-height: 1.8;
+  text-align: center;
+  text-wrap: balance;
+}
+#heading p,
+#feedback {
+  color: var(--secondary);
+  text-wrap: pretty;
+}
+@media (min-width: 741px) {
+  #heading .search {
+    flex-shrink: 0;
+  }
+}
+.estimate {
+  display: inline-block;
+  white-space: nowrap;
+  border-radius: 999px;
+  background: var(--tint);
+  color: var(--blue);
+  font-size: 11px;
+  line-height: 1.6;
+  font-weight: 600;
+  padding: 1px 7px;
+  vertical-align: middle;
+}
+.hero .estimate {
+  margin-inline-start: 6px;
+  background: #ffffff24;
+  box-shadow: inset 0 0 0 1px #ffffff52;
+  color: white;
+}
+.route,
+.event small {
+  flex-wrap: wrap;
+}
+@media (max-width: 740px) {
+  .site-footer {
+    text-align: left;
+    font-size: 12px;
+  }
+  .hero p {
+    max-width: 94%;
   }
 }

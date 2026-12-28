@@ -26,6 +26,10 @@ export function subjects(r: Track) {
 export function compact(rows: Track[], button: (row: Track) => string) {
   return `<div class="tableWrap"><table><thead><tr><th>校系與分組</th><th>一般生</th><th>報名截止</th><th>筆試／面試</th><th>考科</th><th>評分配比</th><th>精選</th></tr></thead><tbody>${rows.map((r) => `<tr><td><button data-open="${r.id}">${esc(r.short + " " + r.department + " " + r.track)}</button><small>${r.channel}${r.demo ? " · 範例" : ""}</small></td><td>${r.seats}</td><td class="${closing(r.end) ? "danger" : ""}">${day(r.end)}</td><td>${r.exam ? "筆 " + day(r.exam) : ""} ${r.interview ? "面 " + day(r.interview) : ""}${!r.exam && !r.interview ? "純書審" : ""}</td><td>${subjects(r)}</td><td>${score(r)}</td><td>${button(r)}</td></tr>`).join("")}</tbody></table></div>`;
 }
+export const scheduleBadge = (r: Track) =>
+  r.demo
+    ? '<span class="estimate" title="範例資料，僅供展示">預估時程</span>'
+    : "";
 export function milestones(rows: Track[], now: string) {
   const stages = Object.entries({
     推甄報名: ["甄試入學", "start"],
@@ -57,7 +61,7 @@ export function milestones(rows: Track[], now: string) {
       : now < stages[i].from
         ? stages[i].name + "準備期"
         : stages[i].name + "期";
-  return `<section class="panel milestones"><div class="between"><h2>升學里程碑</h2><b>${phase}</b></div><ol>${stages.map((s, j) => `<li class="${j === i ? "now" : s.to < now ? "done" : ""}">${s.name}<small>${day(s.from)}${s.from === s.to ? "" : " – " + day(s.to)}</small></li>`).join("")}</ol><small>按收錄分組的日期範圍整理${rows.some((r) => r.demo) ? "，含模擬時程" : ""}。</small></section>`;
+  return `<section class="panel milestones"><div class="between"><h2>升學里程碑</h2><b>${phase}</b></div><ol>${stages.map((s, j) => `<li class="${j === i ? "now" : s.to < now ? "done" : ""}">${s.name}<small>${day(s.from)}${s.from === s.to ? "" : " – " + day(s.to)}</small></li>`).join("")}</ol><small>彙整已收錄分組之關鍵時程${rows.some((r) => r.demo) ? "（含預估模擬排程）" : ""}</small></section>`;
 }
 export function ring(r: Track) {
   const total = r.labs?.reduce((n, x) => n + x.count, 0) ?? 0;
@@ -68,7 +72,7 @@ export function ring(r: Track) {
     angle += (360 * x.count) / total;
     return "var(--c" + (i % 5) + ") " + start + "deg " + angle + "deg";
   });
-  return `<div class="ringbox"><div class="ring" style="background:conic-gradient(${stops.join(",")})"><b>${total} 間</b></div><div>${r.labs!.map((x, i) => `<div class="legend"><i class="c${i % 5}"></i>${esc(x.tag)}<b>${x.count} 間 · ${Math.round((100 * x.count) / total)}%</b></div>`).join("")}</div></div><small>按實驗室數計算，未含師資人數${r.demo ? " · 模擬資料" : ""}</small>`;
+  return `<div class="ringbox"><div class="ring" style="background:conic-gradient(${stops.join(",")})"><b>${total} 間</b></div><div>${r.labs!.map((x, i) => `<div class="legend"><i class="c${i % 5}"></i>${esc(x.tag)}<b>${x.count} 間 · ${Math.round((100 * x.count) / total)}%</b></div>`).join("")}</div></div><small>按實驗室數計算，未含師資人數${r.demo ? " · 範例" : ""}</small>`;
 }
 export function bullet(id: string, group: string, value: number) {
   const known: Record<string, number[]> = {

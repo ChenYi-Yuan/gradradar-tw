@@ -1,7 +1,7 @@
 import { agenda, type Track } from "./model";
 import { announcements } from "./board";
 import { searchUrl } from "./insights";
-import { esc, today, ring, milestones } from "./charts";
+import { esc, today, ring, milestones, scheduleBadge } from "./charts";
 export { esc, today };
 const label = (r: Track) => esc([r.short, r.department, r.track].join(" "));
 export function timeline(rows: Track[], now = today()) {
@@ -90,7 +90,7 @@ export function dashboard(
     : "—";
   return `<section class="hero">${radar}<div><small>${year} 學年度 ／ ${Number(now.slice(0, 4)) - 1911} 年 ${now.slice(5, 7)} 月 ${now.slice(8)} 日</small>
  <h1>${lead ? `${lead.left ? "倒數 " + lead.left + " 天" : "今天"} · ${esc(lead.r.short)}${lead.kind}` : "研究所報考總覽"}</h1>
- <p>${lead ? label(lead.r) + " " + lead.r.channel + (lead.r.demo ? "（模擬時程）" : "") : "目前沒有即將到來的時程"}</p>
+ <p>${lead ? label(lead.r) + "・" + lead.r.channel + scheduleBadge(lead.r) : "目前沒有即將到來的時程"}</p>
  <button data-go="list">個人精選 ${selected.length} 筆 · ${conflicts} 天可能撞期 →</button></div></section>
  ${milestones(rows, now)}<div class="metrics">${[
    [
@@ -125,8 +125,8 @@ export function dashboard(
    )
    .join("")}</div>
  <div class="columns"><section class="panel"><div class="between"><h2>${selected.length ? "精選" : "全部"}近期時程</h2><button data-go="explore">查簡章 →</button></div>
- <p>依台灣時間倒數 · 範例時程請勿作為報考依據</p>
- ${events.map(({ r, kind, date, left }, i) => `<button data-open="${r.id}" class="event ${kind === "報名截止" && left <= 3 ? "danger" : ""}" ${i >= 6 ? "hidden" : ""}><time>${date.slice(5).replace("-", "/")}</time><span><b>${label(r)}</b><small>${kind} · ${r.channel}</small></span><em>${left ? "剩 " + left + " 天" : "今天"}</em></button>`).join("") || "<p>沒有後續時程</p>"}
+ <p>依台灣時間倒數 · 標示「預估時程」的日期僅供展示</p>
+ ${events.map(({ r, kind, date, left }, i) => `<button data-open="${r.id}" class="event ${kind === "報名截止" && left <= 3 ? "danger" : ""}" ${i >= 6 ? "hidden" : ""}><time>${date.slice(5).replace("-", "/")}</time><span><b>${label(r)}</b><small>${kind} · ${r.channel}${scheduleBadge(r)}</small></span><em>${left ? "剩 " + left + " 天" : "今天"}</em></button>`).join("") || "<p>沒有後續時程</p>"}
  ${events.length > 6 ? "<button data-more>展開其餘時程</button>" : ""}</section>
  <section class="panel"><div class="between"><h2>榜單快訊</h2><button data-go="updates">全部榜單 →</button></div>
  <p>${news ? (changes?.length ? "今日偵測到 " + changes.length + " 筆異動" : "今天尚未偵測到異動，以下為最近收錄的公告。") : "尚未取得公告資料。"}</p>
@@ -142,7 +142,7 @@ export function dashboard(
  <small>通知名次不代表已完成報到，請以校方原文為準。</small></section></div>`;
 }
 export function histories(rows: Track[]) {
-  return `<section class="panel"><h2>歷年遞補參考</h2><p>範例為模擬資料，歷年末位不保證今年錄取。各組依管道分列。</p>
+  return `<section class="panel"><h2>歷年遞補參考</h2><p>各組依入學管道分列。標示「範例」的名次僅供展示，歷年末位不保證今年錄取。</p>
  ${rows.map((r) => `<button class="history" data-open="${r.id}"><b>${label(r)} · ${r.channel}${r.demo ? "（範例）" : ""}</b><span>${r.history.map((h) => h.year + " 年度至備 " + h.rank).join(" ／ ") || "尚無資料"}</span></button>`).join("")}</section>`;
 }
 const bar = (value: number, max: number) =>
@@ -169,7 +169,7 @@ export function analysis(rows: Track[], ids: Set<string>) {
        exam = quota("一般考試入學");
 
      const n = r.written ? r.subject_tags.length : 0;
-     return `<section class="panel"><div class="profile-head"><button data-open="${r.id}"><h2>${label(r)}</h2></button><small>${r.channel} · ${r.demo ? "模擬分析" : "簡章資料"}</small></div>
+     return `<section class="panel"><div class="profile-head"><button data-open="${r.id}"><h2>${label(r)}</h2></button><small>${r.channel} · ${r.demo ? "範例" : "簡章資料"}</small></div>
  ${profile(r)}<div>
  <h3>研究方向與實驗室</h3>${ring(r)}
  <h3>報名人數與錄取率</h3>${r.stats?.map((x) => `<div class="between"><span>${x.year} 年度</span><span>${x.applied} 人 · 錄取 ${x.admitted} 人</span><b>${((x.admitted / x.applied) * 100).toFixed(1)}%</b></div>${bar(x.applied, max)}`).join("") || "尚無統計"}
@@ -217,7 +217,7 @@ export function profile(r: Track) {
   return `<section class="insight community">
  <div class="between"><h3>💬 社群傳聞</h3><small>整理於 ${checked}</small></div>
  <div class="signal ${level ?? "unknown"}"><b>跨考友善度 · ${level ? grades[level][0] : "資料不足"}</b>${example ? "<span>燈號示範</span>" : ""}</div>
- ${level ? `<p>${grades[level][1]}${example ? "此為模擬情境，不能推論該系錄取偏好。" : ""}</p>` : ""}
+ ${level ? `<p>${grades[level][1]}${example ? "此評級僅供展示，無法推論該系錄取偏好。" : ""}</p>` : ""}
  <h4>書審與面談準備</h4>${pills(p.review_focus_tags)}
  <p>${esc(p.community_rumor_summary)}</p>
  <div class="refs">${p.community_sources.map((x) => externalLink(x.url, x.label)).join("")}</div>
