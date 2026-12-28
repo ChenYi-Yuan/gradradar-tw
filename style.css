@@ -2195,7 +2195,7 @@ td button {
 }
 #shortcuts button:hover,
 #shortcuts [aria-pressed="true"],
-#shortcuts [aria-checked="true"] {
+#verified[aria-checked="true"] {
   border-color: var(--blue);
   color: var(--blue);
   background: var(--tint);
@@ -2246,9 +2246,7 @@ td small {
     padding: 8px 10px;
     font-size: 12px;
   }
-  #shortcuts #verified {
-    margin-right: 30%;
-  }
+
   #backup #ics {
     font-size: 13px;
   }
@@ -2262,7 +2260,6 @@ td small {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-  #shortcuts #verified,
   #shortcuts small {
     grid-column: 1/-1;
     justify-self: start;
@@ -2309,5 +2306,89 @@ td small {
   .domainMark {
     display: table;
     margin-bottom: 6px;
+  }
+}
+
+#verified {
+  margin-left: auto;
+  white-space: nowrap;
+  flex: none;
+  gap: 0;
+  min-height: 38px;
+  padding: 4px 0;
+  font-size: 13px;
+  color: var(--secondary);
+  font-weight: 600;
+}
+#verified::before {
+  margin-right: 7px;
+}
+#verified:not([hidden]) + .year {
+  margin-left: 0;
+}
+@media (max-width: 1250px) {
+  header .bar {
+    gap: 10px;
+  }
+  header nav {
+    margin: 0;
+    gap: 10px;
+  }
+  header strong span {
+    display: none;
+  }
+}
+@media (max-width: 1050px) {
+  #verified span {
+    display: none;
+  }
+  header .bar {
+    gap: 7px;
+  }
+  .year svg {
+    display: none;
+  }
+}
+@media (max-width: 520px) {
+  header .bar {
+    gap: 6px;
+  }
+  header strong {
+    font-size: 15px;
+    gap: 4px;
+  }
+  #verified {
+    font-size: 12px;
+  }
+  #verified:before {
+    margin-right: 3px;
+    zoom: 0.82;
+  }
+  .year {
+    padding: 5px 2px;
+  }
+  .year select {
+    font-size: 12px;
+  }
+}
+@media (max-width: 380px) {
+  header .bar {
+    gap: 4px;
+  }
+  header strong svg {
+    width: 24px;
+    height: 24px;
+    padding: 3px;
+  }
+  header strong {
+    font-size: 14px;
+  }
+  #theme {
+    padding: 5px;
+  }
+}
+@media (max-width: 350px) {
+  header strong svg {
+    display: none;
   }
 }

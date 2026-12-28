@@ -62,6 +62,7 @@ export const row = z
     channel: z.enum(channels),
     seats: nat,
     working: nat,
+    combined_quota: z.boolean().optional(),
     review: nat,
     oral: nat,
     written: nat,
@@ -106,6 +107,7 @@ export const row = z
       r.labs?.some((l) => !r.tags.includes(l.tag))
     )
       fail("請核對歷年統計與實驗室標籤");
+    if (r.combined_quota && r.working) fail("合併名額不可另列在職生名額");
     if (!r.seats && !r.working) fail("至少要有一個名額");
     if (r.review + r.oral + r.written !== 100) fail("各項配分合計須為 100");
     if (!!r.exam !== !!r.written || !!r.interview !== !!r.oral)

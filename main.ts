@@ -257,10 +257,15 @@ const activeQuick = new Set<number>();
 const quick = catalog[domain].quick ?? [];
 function shortcuts() {
   const bar = $("#shortcuts");
-  bar.hidden = view !== "explore" && view !== "home";
-  if (bar.hidden) return;
+  const toggle = $("#verified");
+  toggle.hidden = view !== "explore" && view !== "home";
+  toggle.setAttribute("aria-checked", String(onlyVerified));
+  bar.hidden =
+    toggle.hidden ||
+    (view === "home" &&
+      (!onlyVerified || current().some((r) => r.is_verified)));
+  if (toggle.hidden) return;
   bar.innerHTML =
-    `<button role="switch" aria-checked="${onlyVerified}" id="verified">僅顯示已核對資料</button>` +
     (view === "explore"
       ? quick
           .map(
@@ -322,7 +327,7 @@ function card(r: Track) {
   return `<article><div class="between"><div class="school"><span class="crest t${color}">${icon("building-2")}</span><div><b>${esc(r.school)}</b><small>${icon("map-pin")}${esc(r.city)} · ${esc(r.campus)}</small></div></div>${button(r)}</div>
  <h3><button data-open="${r.id}">${esc(r.department)} <em>${esc(r.track)}</em></button></h3>
  <div class="tags">${tagsHtml(r)}</div>
- ${subjectPills(r)}${score(r)}<div class="facts"><span>${icon("users")}一般生 <b>${r.seats} 名</b></span><span>${icon("calendar-days")}${r.exam ? "筆試 <b>" + date(r.exam) + "</b>" : r.interview ? "面試 <b>" + date(r.interview) + "</b>" : "純書審"}</span></div>
+ ${subjectPills(r)}${score(r)}<div class="facts"><span>${icon("users")}${r.combined_quota ? "一般與在職合計" : "一般生"} <b>${r.seats} 名</b></span><span>${icon("calendar-days")}${r.exam ? "筆試 <b>" + date(r.exam) + "</b>" : r.interview ? "面試 <b>" + date(r.interview) + "</b>" : "純書審"}</span></div>
  <small class="route ${closing(r.end) ? "danger" : ""}">${date(r.end)} 截止 · ${esc(r.route ?? "招生方式待查")}${scheduleBadge(r)}</small>
  <footer><span>${r.channel} ${verification(r)}</span><button data-compare="${r.id}">分析</button><button data-open="${r.id}">查看詳情 ${icon("chevron-right")}</button></footer></article>`;
 }
@@ -592,7 +597,12 @@ function detail(r: Track) {
  ${r.admission_note ? "<p class=admissionNote>" + esc(r.admission_note) + "</p>" : ""}
  <div class="tags">${tagsHtml(r)}</div>
  <dl>${[
-   ["招生名額", `一般生 ${r.seats} 名、在職生 ${r.working} 名`],
+   [
+     "招生名額",
+     r.combined_quota
+       ? `一般生與在職生合計 ${r.seats} 名`
+       : `一般生 ${r.seats} 名、在職生 ${r.working} 名`,
+   ],
    ["評分方式", `書審 ${r.review}%、面試 ${r.oral}%、筆試 ${r.written}%`],
    ["考科", r.subject_tags.join("、") || "免筆試，含面試"],
    ["報名期間", roc(r.start) + " 至 " + roc(r.end)],

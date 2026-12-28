@@ -1744,8 +1744,8 @@
     "domain": "eecs",
     "insights": {
       "reviewed_on": "2026-12-28",
-      "cross_background_friendly": "medium",
-      "rating_basis": "example",
+      "cross_background_friendly": null,
+      "rating_basis": "unknown",
       "review_focus_tags": [
         "專題與 GitHub 實作",
         "實驗設計",
@@ -1803,33 +1803,6 @@
     },
     "tier": "四大",
     "route": "單招",
-    "stats": [
-      {
-        "year": 113,
-        "applied": 244,
-        "admitted": 44
-      },
-      {
-        "year": 114,
-        "applied": 275,
-        "admitted": 38
-      },
-      {
-        "year": 115,
-        "applied": 306,
-        "admitted": 39
-      }
-    ],
-    "labs": [
-      {
-        "tag": "系統軟體",
-        "count": 5
-      },
-      {
-        "tag": "AI/機器學習",
-        "count": 10
-      }
-    ],
     "id": "116-14",
     "year": 116,
     "school": "國立清華大學",
@@ -1841,11 +1814,11 @@
     "category": "資工類",
     "track": "一般組",
     "channel": "一般考試入學",
-    "seats": 38,
-    "working": 0,
-    "review": 20,
+    "seats": 54,
+    "working": 3,
+    "review": 0,
     "oral": 0,
-    "written": 80,
+    "written": 100,
     "subject_tags": [
       "資料結構與演算法",
       "作業系統",
@@ -1857,24 +1830,16 @@
       "系統軟體",
       "AI/機器學習"
     ],
-    "start": "2026-12-01",
-    "end": "2026-12-25",
-    "exam": "2027-02-11",
+    "start": "2026-11-24",
+    "end": "2026-12-01",
+    "exam": "2027-01-26",
     "interview": null,
-    "result": "2027-03-12",
-    "history": [
-      {
-        "year": 115,
-        "rank": 18
-      },
-      {
-        "year": 114,
-        "rank": 21
-      }
-    ],
-    "demo": true,
-    "is_verified": false,
-    "source": "https://eecs.site.nthu.edu.tw/p/412-1005-154.php?Lang=zh-tw"
+    "result": "2027-03-05",
+    "history": [],
+    "demo": false,
+    "is_verified": true,
+    "source": "https://adms.site.nthu.edu.tw/var/file/207/1207/img/813069005.pdf#page=35",
+    "admission_note": "0524 不分組。計算機科學（資料結構、計算方法設計）、計算機系統、計算機數學各 100 分，無複試。"
   },
   {
     "domain": "eecs",
@@ -2147,8 +2112,8 @@
     "domain": "eecs",
     "insights": {
       "reviewed_on": "2026-12-28",
-      "cross_background_friendly": "medium",
-      "rating_basis": "example",
+      "cross_background_friendly": null,
+      "rating_basis": "unknown",
       "review_focus_tags": [
         "專題與 GitHub 實作",
         "實驗設計",
@@ -2206,35 +2171,7 @@
     },
     "tier": "四大",
     "seed": true,
-    "route": "校內資訊聯招 810（非台聯大聯招）",
-    "session": "nycu-810",
-    "stats": [
-      {
-        "year": 113,
-        "applied": 373,
-        "admitted": 36
-      },
-      {
-        "year": 114,
-        "applied": 404,
-        "admitted": 37
-      },
-      {
-        "year": 115,
-        "applied": 435,
-        "admitted": 38
-      }
-    ],
-    "labs": [
-      {
-        "tag": "AI/機器學習",
-        "count": 5
-      },
-      {
-        "tag": "系統軟體",
-        "count": 10
-      }
-    ],
+    "route": "校內資訊聯招 810",
     "id": "116-17",
     "year": 116,
     "school": "國立陽明交通大學",
@@ -2246,11 +2183,11 @@
     "category": "資工類",
     "track": "甲組",
     "channel": "一般考試入學",
-    "seats": 34,
-    "working": 2,
-    "review": 20,
+    "seats": 54,
+    "working": 0,
+    "review": 0,
     "oral": 0,
-    "written": 80,
+    "written": 100,
     "subject_tags": [
       "資料結構與演算法",
       "作業系統",
@@ -2262,24 +2199,18 @@
       "AI/機器學習",
       "系統軟體"
     ],
-    "start": "2026-12-01",
-    "end": "2026-12-12",
+    "start": "2026-12-08",
+    "end": "2026-12-15",
     "exam": "2027-01-27",
     "interview": null,
-    "result": "2027-03-12",
-    "history": [
-      {
-        "year": 115,
-        "rank": 5
-      },
-      {
-        "year": 114,
-        "rank": 8
-      }
-    ],
-    "demo": true,
-    "is_verified": false,
-    "source": "https://exam.nycu.edu.tw/ma-me.html"
+    "result": "2027-03-05",
+    "history": [],
+    "demo": false,
+    "is_verified": true,
+    "source": "https://imu.nycu.edu.tw/dl/2611/Vga8yCcjNbIuGeePGDbmNA.pdf?name=116%E7%A2%A9%E5%A3%AB%E7%8F%AD%E8%80%83%E8%A9%A6%E5%85%A5%E5%AD%B8%E6%8B%9B%E7%94%9F%E7%B0%A1%E7%AB%A0%28%E5%85%AC%E5%91%8A%29#page=193",
+    "admission_note": "811 校內資訊聯招。一般生與在職生合計。資料結構與演算法、線性代數與離散數學、計算機系統三科等權，第一梯次放榜。",
+    "combined_quota": true,
+    "session": "116-nycu-810"
   },
   {
     "domain": "eecs",
@@ -2559,8 +2490,8 @@
     "domain": "eecs",
     "insights": {
       "reviewed_on": "2026-12-28",
-      "cross_background_friendly": "medium",
-      "rating_basis": "example",
+      "cross_background_friendly": null,
+      "rating_basis": "unknown",
       "review_focus_tags": [
         "專題與 GitHub 實作",
         "實驗設計",
@@ -2619,33 +2550,6 @@
     "tier": "四中",
     "seed": true,
     "route": "單招",
-    "stats": [
-      {
-        "year": 113,
-        "applied": 502,
-        "admitted": 25
-      },
-      {
-        "year": 114,
-        "applied": 533,
-        "admitted": 26
-      },
-      {
-        "year": 115,
-        "applied": 564,
-        "admitted": 20
-      }
-    ],
-    "labs": [
-      {
-        "tag": "AI/機器學習",
-        "count": 5
-      },
-      {
-        "tag": "系統軟體",
-        "count": 10
-      }
-    ],
     "id": "116-20",
     "year": 116,
     "school": "國立中山大學",
@@ -2657,47 +2561,38 @@
     "category": "資工類",
     "track": "甲組",
     "channel": "一般考試入學",
-    "seats": 20,
-    "working": 2,
-    "review": 20,
+    "seats": 28,
+    "working": 0,
+    "review": 0,
     "oral": 0,
-    "written": 80,
+    "written": 100,
     "subject_tags": [
-      "資料結構與演算法",
       "作業系統",
-      "計算機組織/結構",
-      "線性代數",
-      "離散數學"
+      "資料結構",
+      "離散數學",
+      "線性代數"
     ],
     "tags": [
       "AI/機器學習",
       "系統軟體"
     ],
     "start": "2026-12-01",
-    "end": "2026-12-12",
-    "exam": "2027-02-07",
+    "end": "2026-12-16",
+    "exam": "2027-02-03",
     "interview": null,
-    "result": "2027-03-12",
-    "history": [
-      {
-        "year": 115,
-        "rank": 5
-      },
-      {
-        "year": 114,
-        "rank": 8
-      }
-    ],
-    "demo": true,
-    "is_verified": false,
-    "source": "https://www.nsysu.edu.tw"
+    "result": "2027-03-05",
+    "history": [],
+    "demo": false,
+    "is_verified": true,
+    "source": "https://exam-acad.nsysu.edu.tw/exam_netlist/pdf_file/aca_master/TXpNME1URXhObVZzWlY5aWNtbGxabDloWTJGZmJXRnpkR1Z5TWpBeU5qRXhNakE9.pdf#page=37",
+    "admission_note": "作業系統與資料結構、離散數學與線性代數兩科相加。12 月 16 日 17 時前須取得繳費帳號與報名專用碼，已取號者可於次日 17 時前補登。"
   },
   {
     "domain": "eecs",
     "insights": {
       "reviewed_on": "2026-12-28",
-      "cross_background_friendly": "medium",
-      "rating_basis": "example",
+      "cross_background_friendly": null,
+      "rating_basis": "unknown",
       "review_focus_tags": [
         "專題與 GitHub 實作",
         "實驗設計",
@@ -2756,33 +2651,6 @@
     "tier": "四中",
     "seed": true,
     "route": "單招",
-    "stats": [
-      {
-        "year": 113,
-        "applied": 545,
-        "admitted": 27
-      },
-      {
-        "year": 114,
-        "applied": 136,
-        "admitted": 21
-      },
-      {
-        "year": 115,
-        "applied": 167,
-        "admitted": 22
-      }
-    ],
-    "labs": [
-      {
-        "tag": "AI/機器學習",
-        "count": 8
-      },
-      {
-        "tag": "系統軟體",
-        "count": 4
-      }
-    ],
     "id": "116-21",
     "year": 116,
     "school": "國立中興大學",
@@ -2794,11 +2662,11 @@
     "category": "資工類",
     "track": "甲組",
     "channel": "一般考試入學",
-    "seats": 21,
-    "working": 2,
-    "review": 20,
+    "seats": 31,
+    "working": 0,
+    "review": 0,
     "oral": 0,
-    "written": 80,
+    "written": 100,
     "subject_tags": [
       "資料結構與演算法",
       "作業系統",
@@ -2810,31 +2678,23 @@
       "AI/機器學習",
       "系統軟體"
     ],
-    "start": "2026-12-01",
-    "end": "2026-12-12",
-    "exam": "2027-02-10",
+    "start": "2026-11-24",
+    "end": "2026-12-08",
+    "exam": "2027-02-02",
     "interview": null,
-    "result": "2027-03-12",
-    "history": [
-      {
-        "year": 115,
-        "rank": 5
-      },
-      {
-        "year": 114,
-        "rank": 8
-      }
-    ],
-    "demo": true,
-    "is_verified": false,
-    "source": "https://www.nchu.edu.tw"
+    "result": "2027-03-03",
+    "history": [],
+    "demo": false,
+    "is_verified": true,
+    "source": "https://recruit.nchu.edu.tw/grade-exam/master/116/116M_PAPER1031.pdf#page=42",
+    "admission_note": "891 資料結構與演算法、計算機組織與作業系統、離散數學與線性代數三科等權。第一梯次放榜。"
   },
   {
     "domain": "eecs",
     "insights": {
       "reviewed_on": "2026-12-28",
-      "cross_background_friendly": "medium",
-      "rating_basis": "example",
+      "cross_background_friendly": null,
+      "rating_basis": "unknown",
       "review_focus_tags": [
         "專題與 GitHub 實作",
         "實驗設計",
@@ -2893,33 +2753,6 @@
     "tier": "四中",
     "seed": true,
     "route": "單招",
-    "stats": [
-      {
-        "year": 113,
-        "applied": 148,
-        "admitted": 22
-      },
-      {
-        "year": 114,
-        "applied": 179,
-        "admitted": 23
-      },
-      {
-        "year": 115,
-        "applied": 210,
-        "admitted": 24
-      }
-    ],
-    "labs": [
-      {
-        "tag": "AI/機器學習",
-        "count": 2
-      },
-      {
-        "tag": "系統軟體",
-        "count": 7
-      }
-    ],
     "id": "116-22",
     "year": 116,
     "school": "國立中正大學",
@@ -2931,47 +2764,41 @@
     "category": "資工類",
     "track": "一般組",
     "channel": "一般考試入學",
-    "seats": 22,
+    "seats": 26,
     "working": 2,
-    "review": 20,
+    "review": 0,
     "oral": 0,
-    "written": 80,
+    "written": 100,
     "subject_tags": [
-      "資料結構與演算法",
-      "作業系統",
-      "計算機組織/結構",
       "線性代數",
-      "離散數學"
+      "離散數學",
+      "程式設計",
+      "資料結構",
+      "計算方法",
+      "計算機組織/結構",
+      "作業系統"
     ],
     "tags": [
       "AI/機器學習",
       "系統軟體"
     ],
-    "start": "2026-12-01",
-    "end": "2026-12-12",
-    "exam": "2027-02-06",
+    "start": "2026-11-26",
+    "end": "2026-12-08",
+    "exam": "2027-01-27",
     "interview": null,
     "result": "2027-03-12",
-    "history": [
-      {
-        "year": 115,
-        "rank": 5
-      },
-      {
-        "year": 114,
-        "rank": 8
-      }
-    ],
-    "demo": true,
-    "is_verified": false,
-    "source": "https://www.ccu.edu.tw"
+    "history": [],
+    "demo": false,
+    "is_verified": true,
+    "source": "https://exams.ccu.edu.tw/var/file/32/1032/img/1131/s1_anno116.pdf#page=41",
+    "admission_note": "4000／4005。數學（線性代數、離散數學）、軟體設計（程式設計、資料結構、計算方法）、計算機系統（計算機結構、作業系統）。第二次榜示。"
   },
   {
     "domain": "eecs",
     "insights": {
       "reviewed_on": "2026-12-28",
-      "cross_background_friendly": "medium",
-      "rating_basis": "example",
+      "cross_background_friendly": null,
+      "rating_basis": "unknown",
       "review_focus_tags": [
         "專題與 GitHub 實作",
         "實驗設計",
@@ -3029,33 +2856,6 @@
     "tier": "四科",
     "seed": true,
     "route": "單招",
-    "stats": [
-      {
-        "year": 113,
-        "applied": 191,
-        "admitted": 24
-      },
-      {
-        "year": 114,
-        "applied": 222,
-        "admitted": 25
-      },
-      {
-        "year": 115,
-        "applied": 253,
-        "admitted": 26
-      }
-    ],
-    "labs": [
-      {
-        "tag": "AI/機器學習",
-        "count": 5
-      },
-      {
-        "tag": "系統軟體",
-        "count": 10
-      }
-    ],
     "id": "116-23",
     "year": 116,
     "school": "國立臺北科技大學",
@@ -3067,47 +2867,36 @@
     "category": "資工類",
     "track": "一般組",
     "channel": "一般考試入學",
-    "seats": 23,
-    "working": 2,
-    "review": 20,
+    "seats": 36,
+    "working": 0,
+    "review": 0,
     "oral": 0,
-    "written": 80,
+    "written": 100,
     "subject_tags": [
-      "資料結構與演算法",
-      "作業系統",
-      "計算機組織/結構",
-      "線性代數",
-      "離散數學"
+      "計算機概論",
+      "程式設計"
     ],
     "tags": [
       "AI/機器學習",
       "系統軟體"
     ],
     "start": "2026-12-01",
-    "end": "2026-12-12",
-    "exam": "2027-02-12",
+    "end": "2026-12-10",
+    "exam": "2027-02-21",
     "interview": null,
-    "result": "2027-03-12",
-    "history": [
-      {
-        "year": 115,
-        "rank": 5
-      },
-      {
-        "year": 114,
-        "rank": 8
-      }
-    ],
-    "demo": true,
-    "is_verified": false,
-    "source": "https://www.ntut.edu.tw"
+    "result": "2027-03-23",
+    "history": [],
+    "demo": false,
+    "is_verified": true,
+    "source": "https://graduate.ntut.edu.tw/var/file/135/1135/img/4117/801990773.pdf#page=37",
+    "admission_note": "2300 不分組。總成績取計算機概論與程式設計兩科平均。"
   },
   {
     "domain": "eecs",
     "insights": {
       "reviewed_on": "2026-12-28",
-      "cross_background_friendly": "medium",
-      "rating_basis": "example",
+      "cross_background_friendly": null,
+      "rating_basis": "unknown",
       "review_focus_tags": [
         "資安實作",
         "競賽解題紀錄",
@@ -3165,34 +2954,6 @@
     },
     "tier": "四大",
     "route": "校內資訊聯招 810",
-    "session": "nycu-810",
-    "stats": [
-      {
-        "year": 113,
-        "applied": 234,
-        "admitted": 26
-      },
-      {
-        "year": 114,
-        "applied": 265,
-        "admitted": 27
-      },
-      {
-        "year": 115,
-        "applied": 296,
-        "admitted": 28
-      }
-    ],
-    "labs": [
-      {
-        "tag": "通訊網路",
-        "count": 8
-      },
-      {
-        "tag": "資訊安全/網路安全",
-        "count": 4
-      }
-    ],
     "id": "116-24",
     "year": 116,
     "school": "國立陽明交通大學",
@@ -3204,11 +2965,11 @@
     "category": "資工類",
     "track": "一般組",
     "channel": "一般考試入學",
-    "seats": 24,
-    "working": 2,
-    "review": 20,
+    "seats": 16,
+    "working": 0,
+    "review": 0,
     "oral": 0,
-    "written": 80,
+    "written": 100,
     "subject_tags": [
       "資料結構與演算法",
       "作業系統",
@@ -3220,24 +2981,18 @@
       "通訊網路",
       "資訊安全/網路安全"
     ],
-    "start": "2026-12-01",
-    "end": "2026-12-12",
+    "start": "2026-12-08",
+    "end": "2026-12-15",
     "exam": "2027-01-27",
     "interview": null,
-    "result": "2027-03-12",
-    "history": [
-      {
-        "year": 115,
-        "rank": 5
-      },
-      {
-        "year": 114,
-        "rank": 8
-      }
-    ],
-    "demo": true,
-    "is_verified": false,
-    "source": "https://iece.dee.nycu.edu.tw/pages.php?locale=tw&pa=about_research"
+    "result": "2027-03-05",
+    "history": [],
+    "demo": false,
+    "is_verified": true,
+    "source": "https://imu.nycu.edu.tw/dl/2611/Vga8yCcjNbIuGeePGDbmNA.pdf?name=116%E7%A2%A9%E5%A3%AB%E7%8F%AD%E8%80%83%E8%A9%A6%E5%85%A5%E5%AD%B8%E6%8B%9B%E7%94%9F%E7%B0%A1%E7%AB%A0%28%E5%85%AC%E5%91%8A%29#page=193",
+    "admission_note": "812 校內資訊聯招。一般生與在職生合計。資料結構與演算法、線性代數與離散數學、計算機系統三科等權，第一梯次放榜。",
+    "combined_quota": true,
+    "session": "116-nycu-810"
   },
   {
     "domain": "eecs",
@@ -3510,8 +3265,8 @@
     "domain": "eecs",
     "insights": {
       "reviewed_on": "2026-12-28",
-      "cross_background_friendly": "medium",
-      "rating_basis": "example",
+      "cross_background_friendly": null,
+      "rating_basis": "unknown",
       "review_focus_tags": [
         "系統實作",
         "CPE／程式競賽",
@@ -3569,33 +3324,6 @@
     },
     "tier": "四師",
     "route": "單招",
-    "stats": [
-      {
-        "year": 113,
-        "applied": 363,
-        "admitted": 32
-      },
-      {
-        "year": 114,
-        "applied": 394,
-        "admitted": 33
-      },
-      {
-        "year": 115,
-        "applied": 425,
-        "admitted": 27
-      }
-    ],
-    "labs": [
-      {
-        "tag": "系統軟體",
-        "count": 8
-      },
-      {
-        "tag": "通訊網路",
-        "count": 4
-      }
-    ],
     "id": "116-27",
     "year": 116,
     "school": "國立臺灣師範大學",
@@ -3607,38 +3335,32 @@
     "category": "資工類",
     "track": "一般組",
     "channel": "一般考試入學",
-    "seats": 27,
-    "working": 2,
-    "review": 20,
+    "seats": 50,
+    "working": 0,
+    "review": 0,
     "oral": 0,
-    "written": 80,
+    "written": 100,
     "subject_tags": [
       "資料結構與演算法",
       "作業系統",
-      "計算機組織/結構"
+      "計算機組織/結構",
+      "線性代數",
+      "離散數學"
     ],
     "tags": [
       "系統軟體",
       "通訊網路"
     ],
-    "start": "2026-12-01",
-    "end": "2026-12-12",
-    "exam": "2027-02-13",
+    "start": "2026-11-10",
+    "end": "2026-11-20",
+    "exam": "2027-01-26",
     "interview": null,
-    "result": "2027-03-12",
-    "history": [
-      {
-        "year": 115,
-        "rank": 5
-      },
-      {
-        "year": 114,
-        "rank": 8
-      }
-    ],
-    "demo": true,
-    "is_verified": false,
-    "source": "https://www.ntnu.edu.tw/"
+    "result": "2027-03-18",
+    "history": [],
+    "demo": false,
+    "is_verified": true,
+    "source": "https://www.sls.ntnu.edu.tw/wp-content/uploads/2026/11/116%E7%A2%A9%E5%A3%AB%E7%8F%AD%E6%8B%9B%E7%94%9F%E7%B0%A1%E7%AB%A0.pdf#page=44",
+    "admission_note": "軟體基礎 34%、計算機系統 33%、數學基礎 33%。無複試，放榜日期見簡章 PDF 第 6 頁。"
   },
   {
     "domain": "eecs",
@@ -3933,8 +3655,8 @@
     "domain": "eecs",
     "insights": {
       "reviewed_on": "2026-12-28",
-      "cross_background_friendly": "high",
-      "rating_basis": "example",
+      "cross_background_friendly": null,
+      "rating_basis": "unknown",
       "review_focus_tags": [
         "專題與 GitHub 實作",
         "實驗設計",
@@ -3993,33 +3715,6 @@
     "tier": "四大",
     "seed": false,
     "route": "單招",
-    "stats": [
-      {
-        "year": 113,
-        "applied": 535,
-        "admitted": 24
-      },
-      {
-        "year": 114,
-        "applied": 126,
-        "admitted": 25
-      },
-      {
-        "year": 115,
-        "applied": 157,
-        "admitted": 26
-      }
-    ],
-    "labs": [
-      {
-        "tag": "AI/機器學習",
-        "count": 2
-      },
-      {
-        "tag": "系統軟體",
-        "count": 7
-      }
-    ],
     "id": "116-16-review",
     "year": 116,
     "school": "國立清華大學",
@@ -4031,41 +3726,35 @@
     "category": "資工類",
     "track": "甲組",
     "channel": "甄試入學",
-    "seats": 22,
-    "working": 0,
-    "review": 60,
-    "oral": 40,
+    "seats": 79,
+    "working": 3,
+    "review": 100,
+    "oral": 0,
     "written": 0,
-    "subject_tags": [],
+    "subject_tags": [
+      "純書審免筆試"
+    ],
     "tags": [
       "AI/機器學習",
       "系統軟體"
     ],
-    "start": "2026-10-01",
-    "end": "2026-10-08",
+    "start": "2026-10-07",
+    "end": "2026-10-13",
     "exam": null,
-    "interview": "2026-11-06",
-    "result": "2026-11-21",
-    "history": [
-      {
-        "year": 115,
-        "rank": 5
-      },
-      {
-        "year": 114,
-        "rank": 8
-      }
-    ],
-    "demo": true,
-    "is_verified": false,
-    "source": "https://eecs.site.nthu.edu.tw/p/412-1005-154.php?Lang=zh-tw"
+    "interview": null,
+    "result": "2026-11-20",
+    "history": [],
+    "demo": false,
+    "is_verified": true,
+    "source": "https://tcsl.site.nthu.edu.tw/var/file/216/1216/img/5789/176954049.pdf#page=47",
+    "admission_note": "0140 資訊工程組，書面審查 100%。"
   },
   {
     "domain": "eecs",
     "insights": {
       "reviewed_on": "2026-12-28",
-      "cross_background_friendly": "high",
-      "rating_basis": "example",
+      "cross_background_friendly": null,
+      "rating_basis": "unknown",
       "review_focus_tags": [
         "專題與 GitHub 實作",
         "實驗設計",
@@ -4123,34 +3812,7 @@
     },
     "tier": "四大",
     "seed": false,
-    "route": "單招",
-    "stats": [
-      {
-        "year": 113,
-        "applied": 138,
-        "admitted": 27
-      },
-      {
-        "year": 114,
-        "applied": 169,
-        "admitted": 28
-      },
-      {
-        "year": 115,
-        "applied": 200,
-        "admitted": 29
-      }
-    ],
-    "labs": [
-      {
-        "tag": "AI/機器學習",
-        "count": 5
-      },
-      {
-        "tag": "系統軟體",
-        "count": 10
-      }
-    ],
+    "route": "校內資訊聯招 810",
     "id": "116-17-review",
     "year": 116,
     "school": "國立陽明交通大學",
@@ -4162,34 +3824,29 @@
     "category": "資工類",
     "track": "甲組",
     "channel": "甄試入學",
-    "seats": 24,
+    "seats": 85,
     "working": 0,
-    "review": 60,
-    "oral": 40,
+    "review": 100,
+    "oral": 0,
     "written": 0,
-    "subject_tags": [],
+    "subject_tags": [
+      "純書審免筆試"
+    ],
     "tags": [
       "AI/機器學習",
       "系統軟體"
     ],
     "start": "2026-10-01",
-    "end": "2026-10-08",
+    "end": "2026-10-07",
     "exam": null,
-    "interview": "2026-11-07",
-    "result": "2026-11-21",
-    "history": [
-      {
-        "year": 115,
-        "rank": 5
-      },
-      {
-        "year": 114,
-        "rank": 8
-      }
-    ],
-    "demo": true,
-    "is_verified": false,
-    "source": "https://exam.nycu.edu.tw/ma-me.html"
+    "interview": null,
+    "result": "2026-11-05",
+    "history": [],
+    "demo": false,
+    "is_verified": true,
+    "source": "https://exam.nycu.edu.tw/apfiles/getFile.aspx?id=cea594c0-a1af-4146-a2e6-c5d7b9c8ab9c&type=1#page=220",
+    "admission_note": "811 一般生與在職生合計。書面審查，第一梯次放榜。須到校方及資訊學院兩處填寫資料。",
+    "combined_quota": true
   },
   {
     "domain": "eecs",
@@ -4588,8 +4245,8 @@
     "domain": "eecs",
     "insights": {
       "reviewed_on": "2026-12-28",
-      "cross_background_friendly": "high",
-      "rating_basis": "example",
+      "cross_background_friendly": null,
+      "rating_basis": "unknown",
       "review_focus_tags": [
         "專題與 GitHub 實作",
         "實驗設計",
@@ -4648,33 +4305,6 @@
     "tier": "四中",
     "seed": false,
     "route": "單招",
-    "stats": [
-      {
-        "year": 113,
-        "applied": 310,
-        "admitted": 32
-      },
-      {
-        "year": 114,
-        "applied": 341,
-        "admitted": 33
-      },
-      {
-        "year": 115,
-        "applied": 372,
-        "admitted": 34
-      }
-    ],
-    "labs": [
-      {
-        "tag": "AI/機器學習",
-        "count": 8
-      },
-      {
-        "tag": "系統軟體",
-        "count": 4
-      }
-    ],
     "id": "116-21-review",
     "year": 116,
     "school": "國立中興大學",
@@ -4686,34 +4316,28 @@
     "category": "資工類",
     "track": "甲組",
     "channel": "甄試入學",
-    "seats": 32,
+    "seats": 44,
     "working": 0,
-    "review": 60,
-    "oral": 40,
+    "review": 100,
+    "oral": 0,
     "written": 0,
-    "subject_tags": [],
+    "subject_tags": [
+      "純書審免筆試"
+    ],
     "tags": [
       "AI/機器學習",
       "系統軟體"
     ],
     "start": "2026-10-01",
-    "end": "2026-10-08",
+    "end": "2026-10-12",
     "exam": null,
-    "interview": "2026-11-07",
-    "result": "2026-11-21",
-    "history": [
-      {
-        "year": 115,
-        "rank": 5
-      },
-      {
-        "year": 114,
-        "rank": 8
-      }
-    ],
-    "demo": true,
-    "is_verified": false,
-    "source": "https://www.nchu.edu.tw"
+    "interview": null,
+    "result": "2026-11-20",
+    "history": [],
+    "demo": false,
+    "is_verified": true,
+    "source": "https://recruit.nchu.edu.tw/grade-exam/sele/116/116sele_PAPER.pdf#page=60",
+    "admission_note": "851 資訊工程，審查權重 1，第二梯次放榜。"
   },
   {
     "domain": "eecs",
@@ -5365,8 +4989,8 @@
     "domain": "eecs",
     "insights": {
       "reviewed_on": "2026-12-28",
-      "cross_background_friendly": "medium",
-      "rating_basis": "example",
+      "cross_background_friendly": null,
+      "rating_basis": "unknown",
       "review_focus_tags": [
         "平行與智慧計算專題",
         "核心課程成績"
@@ -5419,33 +5043,6 @@
     "tier": "四師",
     "seed": false,
     "route": "單招",
-    "stats": [
-      {
-        "year": 113,
-        "applied": 87,
-        "admitted": 15
-      },
-      {
-        "year": 114,
-        "applied": 84,
-        "admitted": 16
-      },
-      {
-        "year": 115,
-        "applied": 93,
-        "admitted": 17
-      }
-    ],
-    "labs": [
-      {
-        "tag": "系統軟體",
-        "count": 3
-      },
-      {
-        "tag": "AI/機器學習",
-        "count": 6
-      }
-    ],
     "id": "116-ncue",
     "year": 116,
     "school": "國立彰化師範大學",
@@ -5457,45 +5054,35 @@
     "category": "資工類",
     "track": "一般組",
     "channel": "一般考試入學",
-    "seats": 16,
+    "seats": 14,
     "working": 0,
-    "review": 10,
+    "review": 100,
     "oral": 0,
-    "written": 90,
+    "written": 0,
     "subject_tags": [
-      "資料結構與演算法",
-      "計算機組織/結構",
-      "離散數學"
+      "純書審免筆試"
     ],
     "tags": [
       "系統軟體",
       "AI/機器學習"
     ],
-    "start": "2026-12-01",
-    "end": "2026-12-24",
-    "exam": "2027-02-11",
+    "start": "2026-12-11",
+    "end": "2026-12-29",
+    "exam": null,
     "interview": null,
-    "result": "2027-03-12",
-    "history": [
-      {
-        "year": 114,
-        "rank": 6
-      },
-      {
-        "year": 115,
-        "rank": 7
-      }
-    ],
-    "demo": true,
-    "is_verified": false,
-    "source": "https://www.ncue.edu.tw/"
+    "result": "2027-03-26",
+    "history": [],
+    "demo": false,
+    "is_verified": true,
+    "source": "https://geo.ncue.edu.tw/media/news/files/2026/12/116%E7%A2%A9%E6%8B%9B%E7%B0%A1%E7%AB%A0%E5%85%AC%E5%91%8A%E7%89%88_2.pdf#page=55",
+    "admission_note": "歷年成績 30%、研究表現 25%、資訊能力 20%、英語能力 15%、自傳及研究計畫 10%。"
   },
   {
     "domain": "eecs",
     "insights": {
       "reviewed_on": "2026-12-28",
-      "cross_background_friendly": "medium",
-      "rating_basis": "example",
+      "cross_background_friendly": null,
+      "rating_basis": "unknown",
       "review_focus_tags": [
         "平行與智慧計算專題",
         "核心課程成績"
@@ -5548,33 +5135,6 @@
     "tier": "四師",
     "seed": false,
     "route": "單招",
-    "stats": [
-      {
-        "year": 113,
-        "applied": 62,
-        "admitted": 10
-      },
-      {
-        "year": 114,
-        "applied": 59,
-        "admitted": 11
-      },
-      {
-        "year": 115,
-        "applied": 68,
-        "admitted": 12
-      }
-    ],
-    "labs": [
-      {
-        "tag": "系統軟體",
-        "count": 3
-      },
-      {
-        "tag": "AI/機器學習",
-        "count": 6
-      }
-    ],
     "id": "116-ncue-review",
     "year": 116,
     "school": "國立彰化師範大學",
@@ -5586,7 +5146,7 @@
     "category": "資工類",
     "track": "一般組",
     "channel": "甄試入學",
-    "seats": 11,
+    "seats": 24,
     "working": 0,
     "review": 100,
     "oral": 0,
@@ -5598,24 +5158,16 @@
       "系統軟體",
       "AI/機器學習"
     ],
-    "start": "2026-10-01",
-    "end": "2026-10-08",
+    "start": "2026-09-22",
+    "end": "2026-10-07",
     "exam": null,
     "interview": null,
-    "result": "2026-11-21",
-    "history": [
-      {
-        "year": 114,
-        "rank": 6
-      },
-      {
-        "year": 115,
-        "rank": 7
-      }
-    ],
-    "demo": true,
-    "is_verified": false,
-    "source": "https://www.ncue.edu.tw/"
+    "result": "2026-11-20",
+    "history": [],
+    "demo": false,
+    "is_verified": true,
+    "source": "https://acadaff.ncue.edu.tw/app/index.php?Action=downloadfile&cg=2398&file=WVhSMFlXTm9MekUwTDNCMFlWOHlORFUyTmw4NE1EWTRPRFJmTWpZek9EVXVjR1Jt&fname=WW54RPOKIC4411MPEDLK3024DCMOWT14YSB0SSHCQP51LK40A0JCA0FGWSLKFCEGPOPOTXKKVS04EGKKMKOKTSJGOPB0B1YWJDRL31VSYSUS305050KKCDXXSS4015YXA4NO54NKVWPKDGXSKLICMOHC41GDGGSSUSUSUSUW00A4HHHH#page=55",
+    "admission_note": "10 月 6 日前繳費。歷年成績 35%、自傳及計畫 10%、學術成果 20%、英語能力 15%、資訊檢定與競賽 20%。"
   },
   {
     "domain": "eecs",
@@ -5749,8 +5301,8 @@
     "domain": "eecs",
     "insights": {
       "reviewed_on": "2026-12-28",
-      "cross_background_friendly": "medium",
-      "rating_basis": "example",
+      "cross_background_friendly": null,
+      "rating_basis": "unknown",
       "review_focus_tags": [
         "電路模擬與 FPGA專題",
         "核心課程成績"
@@ -5803,33 +5355,6 @@
     "tier": "四師",
     "seed": false,
     "route": "單招",
-    "stats": [
-      {
-        "year": 113,
-        "applied": 85,
-        "admitted": 12
-      },
-      {
-        "year": 114,
-        "applied": 82,
-        "admitted": 13
-      },
-      {
-        "year": 115,
-        "applied": 91,
-        "admitted": 14
-      }
-    ],
-    "labs": [
-      {
-        "tag": "數位IC/FPGA",
-        "count": 4
-      },
-      {
-        "tag": "系統軟體",
-        "count": 2
-      }
-    ],
     "id": "116-nknu-review",
     "year": 116,
     "school": "國立高雄師範大學",
@@ -5841,7 +5366,7 @@
     "category": "電子類",
     "track": "一般組",
     "channel": "甄試入學",
-    "seats": 13,
+    "seats": 14,
     "working": 0,
     "review": 50,
     "oral": 50,
@@ -5852,23 +5377,15 @@
       "系統軟體"
     ],
     "start": "2026-10-01",
-    "end": "2026-10-08",
+    "end": "2026-10-15",
     "exam": null,
-    "interview": "2026-11-12",
-    "result": "2026-11-21",
-    "history": [
-      {
-        "year": 114,
-        "rank": 8
-      },
-      {
-        "year": 115,
-        "rank": 9
-      }
-    ],
-    "demo": true,
-    "is_verified": false,
-    "source": "https://www.nknu.edu.tw/"
+    "interview": "2026-11-06",
+    "result": "2026-11-24",
+    "history": [],
+    "demo": false,
+    "is_verified": true,
+    "source": "https://c.nknu.edu.tw/aca/UploadFile/userfiles/4/files/%E6%8B%9B%E7%94%9F%E7%9B%AE%E9%8C%84/08%E6%AD%B7%E5%B1%86%E7%B0%A1%E7%AB%A0/06%E7%A2%A9%E5%8D%9A%E7%94%84%E8%A9%A6/116M1.pdf#page=38",
+    "admission_note": "全體考生參加複審，地點在燕巢校區科技大樓。"
   },
   {
     "domain": "eecs",
@@ -6002,8 +5519,8 @@
     "domain": "eecs",
     "insights": {
       "reviewed_on": "2026-12-28",
-      "cross_background_friendly": "high",
-      "rating_basis": "example",
+      "cross_background_friendly": null,
+      "rating_basis": "unknown",
       "review_focus_tags": [
         "網路與多媒體研究專題",
         "核心課程成績"
@@ -6056,33 +5573,6 @@
     "tier": "四師",
     "seed": false,
     "route": "單招",
-    "stats": [
-      {
-        "year": 113,
-        "applied": 112,
-        "admitted": 14
-      },
-      {
-        "year": 114,
-        "applied": 109,
-        "admitted": 15
-      },
-      {
-        "year": 115,
-        "applied": 118,
-        "admitted": 16
-      }
-    ],
-    "labs": [
-      {
-        "tag": "通訊網路",
-        "count": 5
-      },
-      {
-        "tag": "AI/機器學習",
-        "count": 3
-      }
-    ],
     "id": "116-ntue-review",
     "year": 116,
     "school": "國立臺北教育大學",
@@ -6094,36 +5584,26 @@
     "category": "資工類",
     "track": "一般組",
     "channel": "甄試入學",
-    "seats": 15,
+    "seats": 17,
     "working": 0,
-    "review": 100,
-    "oral": 0,
+    "review": 50,
+    "oral": 50,
     "written": 0,
-    "subject_tags": [
-      "純書審免筆試"
-    ],
+    "subject_tags": [],
     "tags": [
       "通訊網路",
       "AI/機器學習"
     ],
-    "start": "2026-10-01",
-    "end": "2026-10-08",
+    "start": "2026-09-17",
+    "end": "2026-10-01",
     "exam": null,
-    "interview": null,
-    "result": "2026-11-21",
-    "history": [
-      {
-        "year": 114,
-        "rank": 10
-      },
-      {
-        "year": 115,
-        "rank": 11
-      }
-    ],
-    "demo": true,
-    "is_verified": false,
-    "source": "https://www.ntue.edu.tw/"
+    "interview": "2026-11-07",
+    "result": "2026-11-18",
+    "history": [],
+    "demo": false,
+    "is_verified": true,
+    "source": "https://cict.ntue.edu.tw/uploads/asset/data/6aa211bc6a6ab608c40e16ac/116%E7%A2%A9%E5%A3%AB%E7%8F%AD%E7%94%84%E8%A9%A6%E5%85%A5%E5%AD%B8%E6%8B%9B%E7%94%9F%E7%B0%A1%E7%AB%A0_%E5%85%AC%E5%91%8A_.pdf#page=32",
+    "admission_note": "初審得擇優直接錄取，未逕取者依簡章規定參加面試。"
   },
   {
     "domain": "eecs",
@@ -6395,8 +5875,8 @@
     "domain": "eecs",
     "insights": {
       "reviewed_on": "2026-12-28",
-      "cross_background_friendly": "medium",
-      "rating_basis": "example",
+      "cross_background_friendly": null,
+      "rating_basis": "unknown",
       "review_focus_tags": [
         "分散及行動計算專題",
         "核心課程成績"
@@ -6449,33 +5929,6 @@
     "tier": "四普",
     "seed": false,
     "route": "單招",
-    "stats": [
-      {
-        "year": 113,
-        "applied": 223,
-        "admitted": 23
-      },
-      {
-        "year": 114,
-        "applied": 220,
-        "admitted": 24
-      },
-      {
-        "year": 115,
-        "applied": 229,
-        "admitted": 25
-      }
-    ],
-    "labs": [
-      {
-        "tag": "通訊網路",
-        "count": 2
-      },
-      {
-        "tag": "系統軟體",
-        "count": 5
-      }
-    ],
     "id": "116-ntpu",
     "year": 116,
     "school": "國立臺北大學",
@@ -6487,38 +5940,30 @@
     "category": "資工類",
     "track": "一般組",
     "channel": "一般考試入學",
-    "seats": 24,
+    "seats": 13,
     "working": 0,
-    "review": 10,
+    "review": 0,
     "oral": 0,
-    "written": 90,
+    "written": 100,
     "subject_tags": [
-      "資料結構與演算法",
-      "作業系統",
-      "離散數學"
+      "線性代數",
+      "離散數學",
+      "資料結構與演算法"
     ],
     "tags": [
       "通訊網路",
       "系統軟體"
     ],
-    "start": "2026-12-01",
-    "end": "2026-12-28",
-    "exam": "2027-02-15",
+    "start": "2026-11-18",
+    "end": "2026-12-02",
+    "exam": "2027-02-13",
     "interview": null,
-    "result": "2027-03-12",
-    "history": [
-      {
-        "year": 114,
-        "rank": 14
-      },
-      {
-        "year": 115,
-        "rank": 15
-      }
-    ],
-    "demo": true,
-    "is_verified": false,
-    "source": "https://www.ntpu.edu.tw/"
+    "result": "2027-03-09",
+    "history": [],
+    "demo": false,
+    "is_verified": true,
+    "source": "https://cms-carrier.ntpu.edu.tw/uploads/116_V_c240d75c94.pdf#page=52",
+    "admission_note": "線性代數與離散數學（各半）合卷，與資料結構與演算法等權。報名登錄 13 時截止。考程見 PDF 第 7 頁。"
   },
   {
     "domain": "eecs",
@@ -6649,8 +6094,8 @@
     "domain": "eecs",
     "insights": {
       "reviewed_on": "2026-12-28",
-      "cross_background_friendly": "high",
-      "rating_basis": "example",
+      "cross_background_friendly": null,
+      "rating_basis": "unknown",
       "review_focus_tags": [
         "嵌入式暨即時系統專題",
         "核心課程成績"
@@ -6703,37 +6148,6 @@
     "tier": "四普",
     "seed": false,
     "route": "單招",
-    "stats": [
-      {
-        "year": 113,
-        "applied": 267,
-        "admitted": 25
-      },
-      {
-        "year": 114,
-        "applied": 264,
-        "admitted": 26
-      },
-      {
-        "year": 115,
-        "applied": 273,
-        "admitted": 27
-      }
-    ],
-    "labs": [
-      {
-        "tag": "系統軟體",
-        "count": 3
-      },
-      {
-        "tag": "通訊網路",
-        "count": 6
-      },
-      {
-        "tag": "AI/機器學習",
-        "count": 4
-      }
-    ],
     "id": "116-nuk",
     "year": 116,
     "school": "國立高雄大學",
@@ -6745,16 +6159,14 @@
     "category": "資工類",
     "track": "一般組",
     "channel": "一般考試入學",
-    "seats": 26,
+    "seats": 8,
     "working": 0,
-    "review": 20,
+    "review": 0,
     "oral": 0,
-    "written": 80,
+    "written": 100,
     "subject_tags": [
-      "資料結構與演算法",
-      "作業系統",
-      "計算機組織/結構",
-      "工程數學"
+      "離散數學",
+      "資料結構"
     ],
     "tags": [
       "系統軟體",
@@ -6763,22 +6175,14 @@
     ],
     "start": "2026-12-01",
     "end": "2026-12-29",
-    "exam": "2027-02-16",
+    "exam": "2027-01-26",
     "interview": null,
-    "result": "2027-03-12",
-    "history": [
-      {
-        "year": 114,
-        "rank": 16
-      },
-      {
-        "year": 115,
-        "rank": 17
-      }
-    ],
-    "demo": true,
-    "is_verified": false,
-    "source": "https://www.nuk.edu.tw/"
+    "result": "2027-02-25",
+    "history": [],
+    "demo": false,
+    "is_verified": true,
+    "source": "https://admissions.nuk.edu.tw/var/file/6/1006/img/207/280358990.pdf#page=24",
+    "admission_note": "離散數學與資料結構合卷。離散數學 30%、資料結構 70%。"
   },
   {
     "domain": "eecs",
@@ -9174,8 +8578,8 @@
     "domain": "engineering",
     "insights": {
       "reviewed_on": "2026-12-28",
-      "cross_background_friendly": "medium",
-      "rating_basis": "example",
+      "cross_background_friendly": null,
+      "rating_basis": "unknown",
       "review_focus_tags": [
         "統計學",
         "應用數學與統計專題"
@@ -9202,33 +8606,6 @@
     "tier": "四普",
     "seed": false,
     "route": "單招",
-    "stats": [
-      {
-        "year": 113,
-        "applied": 87,
-        "admitted": 13
-      },
-      {
-        "year": 114,
-        "applied": 95,
-        "admitted": 14
-      },
-      {
-        "year": 115,
-        "applied": 91,
-        "admitted": 15
-      }
-    ],
-    "labs": [
-      {
-        "tag": "應用數學與統計",
-        "count": 7
-      },
-      {
-        "tag": "數據科學與工業工程",
-        "count": 4
-      }
-    ],
     "id": "116-eng-nccu-5",
     "year": 116,
     "school": "國立政治大學",
@@ -9240,45 +8617,38 @@
     "category": "應用數學與統計",
     "track": "一般組",
     "channel": "一般考試入學",
-    "seats": 14,
+    "seats": 16,
     "working": 0,
-    "review": 20,
+    "review": 0,
     "oral": 0,
-    "written": 80,
+    "written": 100,
     "subject_tags": [
-      "統計學",
-      "微積分",
-      "數理統計"
+      "英文B",
+      "基礎數學",
+      "數理統計學",
+      "統計方法"
     ],
     "tags": [
       "應用數學與統計",
       "數據科學與工業工程"
     ],
-    "start": "2026-12-01",
-    "end": "2026-12-14",
-    "exam": "2027-02-13",
+    "start": "2026-11-24",
+    "end": "2026-12-08",
+    "exam": "2027-02-02",
     "interview": null,
-    "result": "2027-03-13",
-    "history": [
-      {
-        "year": 114,
-        "rank": 5
-      },
-      {
-        "year": 115,
-        "rank": 6
-      }
-    ],
-    "demo": true,
-    "is_verified": false,
-    "source": "https://stat.nccu.edu.tw/zh_tw/Student/StudentGuide/master_studentguide"
+    "result": "2027-02-25",
+    "history": [],
+    "demo": false,
+    "is_verified": true,
+    "source": "https://www.lib.nccu.edu.tw/var/file/0/1000/img/53/116master.pdf#page=66",
+    "admission_note": "4141 英文 B，基礎數學（微積分、線性代數）、數理統計學、統計方法各加重 100%。任一科零分不錄取。考程見 PDF 第 163 頁。"
   },
   {
     "domain": "engineering",
     "insights": {
       "reviewed_on": "2026-12-28",
-      "cross_background_friendly": "medium",
-      "rating_basis": "example",
+      "cross_background_friendly": null,
+      "rating_basis": "unknown",
       "review_focus_tags": [
         "統計學",
         "應用數學與統計專題"
@@ -9305,33 +8675,6 @@
     "tier": "四普",
     "seed": false,
     "route": "單招",
-    "stats": [
-      {
-        "year": 113,
-        "applied": 108,
-        "admitted": 14
-      },
-      {
-        "year": 114,
-        "applied": 116,
-        "admitted": 15
-      },
-      {
-        "year": 115,
-        "applied": 112,
-        "admitted": 16
-      }
-    ],
-    "labs": [
-      {
-        "tag": "應用數學與統計",
-        "count": 2
-      },
-      {
-        "tag": "數據科學與工業工程",
-        "count": 5
-      }
-    ],
     "id": "116-eng-ntpu-5",
     "year": 116,
     "school": "國立臺北大學",
@@ -9343,38 +8686,30 @@
     "category": "應用數學與統計",
     "track": "一般組",
     "channel": "一般考試入學",
-    "seats": 15,
-    "working": 0,
+    "seats": 4,
+    "working": 2,
     "review": 0,
     "oral": 0,
     "written": 100,
     "subject_tags": [
+      "基礎數學",
       "統計學",
-      "線性代數",
-      "數理統計"
+      "數理統計學"
     ],
     "tags": [
       "應用數學與統計",
       "數據科學與工業工程"
     ],
-    "start": "2026-12-01",
-    "end": "2026-12-15",
-    "exam": "2027-02-05",
+    "start": "2026-11-18",
+    "end": "2026-12-02",
+    "exam": "2027-02-14",
     "interview": null,
-    "result": "2027-03-08",
-    "history": [
-      {
-        "year": 114,
-        "rank": 6
-      },
-      {
-        "year": 115,
-        "rank": 7
-      }
-    ],
-    "demo": true,
-    "is_verified": false,
-    "source": "https://www.stat.ntpu.edu.tw/page.php?id=97&ids=4"
+    "result": "2027-03-09",
+    "history": [],
+    "demo": false,
+    "is_verified": true,
+    "source": "https://cms-carrier.ntpu.edu.tw/uploads/116_V_c240d75c94.pdf#page=37",
+    "admission_note": "基礎數學（微積分、線性代數）、統計學、數理統計（含機率概論）等權。在職生須工作滿一年。報名登錄 13 時截止，考程見 PDF 第 6 頁。"
   },
   {
     "domain": "engineering",
@@ -9995,8 +9330,8 @@
     "domain": "engineering",
     "insights": {
       "reviewed_on": "2026-12-28",
-      "cross_background_friendly": "high",
-      "rating_basis": "example",
+      "cross_background_friendly": null,
+      "rating_basis": "unknown",
       "review_focus_tags": [
         "統計學",
         "應用數學與統計專題"
@@ -10023,33 +9358,6 @@
     "tier": "四師",
     "seed": false,
     "route": "單招",
-    "stats": [
-      {
-        "year": 113,
-        "applied": 91,
-        "admitted": 21
-      },
-      {
-        "year": 114,
-        "applied": 99,
-        "admitted": 22
-      },
-      {
-        "year": 115,
-        "applied": 95,
-        "admitted": 23
-      }
-    ],
-    "labs": [
-      {
-        "tag": "應用數學與統計",
-        "count": 3
-      },
-      {
-        "tag": "數據科學與工業工程",
-        "count": 6
-      }
-    ],
     "id": "116-eng-ntnu-5",
     "year": 116,
     "school": "國立臺灣師範大學",
@@ -10061,38 +9369,29 @@
     "category": "應用數學與統計",
     "track": "統計與計算科學組",
     "channel": "一般考試入學",
-    "seats": 22,
+    "seats": 3,
     "working": 0,
-    "review": 10,
+    "review": 0,
     "oral": 0,
-    "written": 90,
+    "written": 100,
     "subject_tags": [
-      "統計學",
       "微積分",
-      "線性代數"
+      "機率與統計或線性代數（二選一）"
     ],
     "tags": [
       "應用數學與統計",
       "數據科學與工業工程"
     ],
-    "start": "2026-12-01",
-    "end": "2026-12-22",
-    "exam": "2027-02-12",
+    "start": "2026-11-10",
+    "end": "2026-11-20",
+    "exam": "2027-01-26",
     "interview": null,
-    "result": "2027-03-09",
-    "history": [
-      {
-        "year": 114,
-        "rank": 5
-      },
-      {
-        "year": 115,
-        "rank": 6
-      }
-    ],
-    "demo": true,
-    "is_verified": false,
-    "source": "https://cantor.math.ntnu.edu.tw/index.php/enroll/master/"
+    "result": "2027-02-25",
+    "history": [],
+    "demo": false,
+    "is_verified": true,
+    "source": "https://www.sls.ntnu.edu.tw/wp-content/uploads/2026/11/116%E7%A2%A9%E5%A3%AB%E7%8F%AD%E6%8B%9B%E7%94%9F%E7%B0%A1%E7%AB%A0.pdf#page=40",
+    "admission_note": "微積分占 50%，機率與統計或線性代數二選一占 50%。無複試。"
   },
   {
     "domain": "engineering",
@@ -11409,8 +10708,8 @@
     "domain": "engineering",
     "insights": {
       "reviewed_on": "2026-12-28",
-      "cross_background_friendly": "medium",
-      "rating_basis": "example",
+      "cross_background_friendly": null,
+      "rating_basis": "unknown",
       "review_focus_tags": [
         "普通物理",
         "凝態與光電物理專題"
@@ -11437,33 +10736,6 @@
     "tier": "四師",
     "seed": false,
     "route": "單招",
-    "stats": [
-      {
-        "year": 113,
-        "applied": 122,
-        "admitted": 14
-      },
-      {
-        "year": 114,
-        "applied": 130,
-        "admitted": 15
-      },
-      {
-        "year": 115,
-        "applied": 126,
-        "admitted": 16
-      }
-    ],
-    "labs": [
-      {
-        "tag": "凝態與光電物理",
-        "count": 4
-      },
-      {
-        "tag": "半導體製程/整合/設備",
-        "count": 7
-      }
-    ],
     "id": "116-eng-nknu-4-review",
     "year": 116,
     "school": "國立高雄師範大學",
@@ -11475,7 +10747,7 @@
     "category": "物理",
     "track": "一般組",
     "channel": "甄試入學",
-    "seats": 15,
+    "seats": 6,
     "working": 0,
     "review": 60,
     "oral": 40,
@@ -11486,30 +10758,22 @@
       "半導體製程/整合/設備"
     ],
     "start": "2026-10-01",
-    "end": "2026-10-08",
+    "end": "2026-10-15",
     "exam": null,
-    "interview": "2026-11-04",
-    "result": "2026-11-23",
-    "history": [
-      {
-        "year": 114,
-        "rank": 13
-      },
-      {
-        "year": 115,
-        "rank": 14
-      }
-    ],
-    "demo": true,
-    "is_verified": false,
-    "source": "https://phy.nknu.edu.tw/content/p5_1.htm"
+    "interview": "2026-11-09",
+    "result": "2026-11-24",
+    "history": [],
+    "demo": false,
+    "is_verified": true,
+    "source": "https://c.nknu.edu.tw/aca/UploadFile/userfiles/4/files/%E6%8B%9B%E7%94%9F%E7%9B%AE%E9%8C%84/08%E6%AD%B7%E5%B1%86%E7%B0%A1%E7%AB%A0/06%E7%A2%A9%E5%8D%9A%E7%94%84%E8%A9%A6/116M1.pdf#page=24",
+    "admission_note": "全體考生參加複審，地點在燕巢校區高斯大樓。"
   },
   {
     "domain": "engineering",
     "insights": {
       "reviewed_on": "2026-12-28",
-      "cross_background_friendly": "medium",
-      "rating_basis": "example",
+      "cross_background_friendly": null,
+      "rating_basis": "unknown",
       "review_focus_tags": [
         "數學教育",
         "數學教育與評量專題"
@@ -11536,33 +10800,6 @@
     "tier": "四師",
     "seed": false,
     "route": "單招",
-    "stats": [
-      {
-        "year": 113,
-        "applied": 82,
-        "admitted": 15
-      },
-      {
-        "year": 114,
-        "applied": 90,
-        "admitted": 16
-      },
-      {
-        "year": 115,
-        "applied": 86,
-        "admitted": 17
-      }
-    ],
-    "labs": [
-      {
-        "tag": "數學教育與評量",
-        "count": 5
-      },
-      {
-        "tag": "應用數學與統計",
-        "count": 2
-      }
-    ],
     "id": "116-eng-ntue-6-review",
     "year": 116,
     "school": "國立臺北教育大學",
@@ -11574,34 +10811,26 @@
     "category": "數學教育",
     "track": "數學教育碩士班",
     "channel": "甄試入學",
-    "seats": 16,
+    "seats": 4,
     "working": 0,
-    "review": 60,
-    "oral": 40,
+    "review": 30,
+    "oral": 70,
     "written": 0,
     "subject_tags": [],
     "tags": [
       "數學教育與評量",
       "應用數學與統計"
     ],
-    "start": "2026-10-01",
-    "end": "2026-10-09",
+    "start": "2026-09-17",
+    "end": "2026-10-01",
     "exam": null,
-    "interview": "2026-11-05",
-    "result": "2026-11-23",
-    "history": [
-      {
-        "year": 114,
-        "rank": 14
-      },
-      {
-        "year": 115,
-        "rank": 15
-      }
-    ],
-    "demo": true,
-    "is_verified": false,
-    "source": "https://me.ntue.edu.tw/p/412-1036-965.php?Lang=zh-tw"
+    "interview": "2026-11-07",
+    "result": "2026-11-18",
+    "history": [],
+    "demo": false,
+    "is_verified": true,
+    "source": "https://cict.ntue.edu.tw/uploads/asset/data/6aa211bc6a6ab608c40e16ac/116%E7%A2%A9%E5%A3%AB%E7%8F%AD%E7%94%84%E8%A9%A6%E5%85%A5%E5%AD%B8%E6%8B%9B%E7%94%9F%E7%B0%A1%E7%AB%A0_%E5%85%AC%E5%91%8A_.pdf#page=28",
+    "admission_note": "數學教育碩士班，資料審查 30%、面試 70%。"
   },
   {
     "domain": "engineering",
@@ -11708,8 +10937,8 @@
     "domain": "engineering",
     "insights": {
       "reviewed_on": "2026-12-28",
-      "cross_background_friendly": "medium",
-      "rating_basis": "example",
+      "cross_background_friendly": null,
+      "rating_basis": "unknown",
       "review_focus_tags": [
         "統計學",
         "應用數學與統計專題"
@@ -11736,33 +10965,6 @@
     "tier": "四普",
     "seed": false,
     "route": "單招",
-    "stats": [
-      {
-        "year": 113,
-        "applied": 118,
-        "admitted": 17
-      },
-      {
-        "year": 114,
-        "applied": 126,
-        "admitted": 18
-      },
-      {
-        "year": 115,
-        "applied": 122,
-        "admitted": 19
-      }
-    ],
-    "labs": [
-      {
-        "tag": "應用數學與統計",
-        "count": 7
-      },
-      {
-        "tag": "數據科學與工業工程",
-        "count": 4
-      }
-    ],
     "id": "116-eng-nccu-5-review",
     "year": 116,
     "school": "國立政治大學",
@@ -11774,34 +10976,28 @@
     "category": "應用數學與統計",
     "track": "一般組",
     "channel": "甄試入學",
-    "seats": 18,
+    "seats": 15,
     "working": 0,
-    "review": 60,
+    "review": 20,
     "oral": 40,
-    "written": 0,
-    "subject_tags": [],
+    "written": 40,
+    "subject_tags": [
+      "統計學"
+    ],
     "tags": [
       "應用數學與統計",
       "數據科學與工業工程"
     ],
-    "start": "2026-10-01",
-    "end": "2026-10-11",
-    "exam": null,
-    "interview": "2026-11-07",
-    "result": "2026-11-23",
-    "history": [
-      {
-        "year": 114,
-        "rank": 8
-      },
-      {
-        "year": 115,
-        "rank": 9
-      }
-    ],
-    "demo": true,
-    "is_verified": false,
-    "source": "https://stat.nccu.edu.tw/zh_tw/Student/StudentGuide/master_studentguide"
+    "start": "2026-09-29",
+    "end": "2026-10-13",
+    "exam": "2026-11-08",
+    "interview": "2026-11-16",
+    "result": "2026-12-01",
+    "history": [],
+    "demo": false,
+    "is_verified": true,
+    "source": "https://mpis.nccu.edu.tw/upload/77/doc/42516/116%E7%A2%A9%E5%8D%9A%E7%94%84%E7%B0%A1%E7%AB%A0.pdf#page=61",
+    "admission_note": "4141 書審特優至多 5 名可逕取，免筆試及面試。其餘考生統計學筆試 40%、書審 20%，通過篩選者參加面試（40%）。"
   },
   {
     "domain": "engineering",
@@ -12504,8 +11700,8 @@
     "domain": "engineering",
     "insights": {
       "reviewed_on": "2026-12-28",
-      "cross_background_friendly": "high",
-      "rating_basis": "example",
+      "cross_background_friendly": null,
+      "rating_basis": "unknown",
       "review_focus_tags": [
         "統計學",
         "應用數學與統計專題"
@@ -12532,33 +11728,6 @@
     "tier": "四師",
     "seed": false,
     "route": "單招",
-    "stats": [
-      {
-        "year": 113,
-        "applied": 122,
-        "admitted": 25
-      },
-      {
-        "year": 114,
-        "applied": 130,
-        "admitted": 26
-      },
-      {
-        "year": 115,
-        "applied": 126,
-        "admitted": 27
-      }
-    ],
-    "labs": [
-      {
-        "tag": "應用數學與統計",
-        "count": 3
-      },
-      {
-        "tag": "數據科學與工業工程",
-        "count": 6
-      }
-    ],
     "id": "116-eng-ntnu-5-review",
     "year": 116,
     "school": "國立臺灣師範大學",
@@ -12570,33 +11739,25 @@
     "category": "應用數學與統計",
     "track": "統計與計算科學組",
     "channel": "甄試入學",
-    "seats": 26,
+    "seats": 9,
     "working": 0,
-    "review": 60,
-    "oral": 40,
+    "review": 50,
+    "oral": 50,
     "written": 0,
     "subject_tags": [],
     "tags": [
       "應用數學與統計",
       "數據科學與工業工程"
     ],
-    "start": "2026-10-01",
-    "end": "2026-10-12",
+    "start": "2026-09-29",
+    "end": "2026-10-07",
     "exam": null,
-    "interview": "2026-11-04",
-    "result": "2026-11-23",
-    "history": [
-      {
-        "year": 114,
-        "rank": 8
-      },
-      {
-        "year": 115,
-        "rank": 9
-      }
-    ],
-    "demo": true,
-    "is_verified": false,
-    "source": "https://cantor.math.ntnu.edu.tw/index.php/enroll/master/"
+    "interview": "2026-10-31",
+    "result": "2026-11-19",
+    "history": [],
+    "demo": false,
+    "is_verified": true,
+    "source": "https://www.he.ntnu.edu.tw/wp-content/uploads/2026/09/116%E5%AD%B8%E5%B9%B4%E5%BA%A6%E7%A2%A9%E5%A3%AB%E7%8F%AD%E7%94%84%E8%A9%A6%E5%85%A5%E5%AD%B8%E6%8B%9B%E7%94%9F%E7%B0%A1%E7%AB%A0%E6%9A%A8%E9%99%84%E4%BB%B6.pdf#page=41",
+    "admission_note": "限數學或相關科系，初試特優者可依書審 100% 逕取，其餘通過篩選者參加口試。"
   }
 ]

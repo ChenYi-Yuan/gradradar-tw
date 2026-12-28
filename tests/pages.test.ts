@@ -70,17 +70,17 @@ test("同組合併、跨年週日與撞期去重", () => {
   assert.equal(overview(pair, [], "2027-01-03").closing, 1);
 });
 
-test("理工二十校、九筆已核對與學門專屬標籤", () => {
+test("理工二十校、已核對來源與學門專屬標籤", () => {
   const eng = domainView(rows, "engineering");
   assert.equal(new Set(eng.rows.map((r) => r.school)).size, 20);
-  assert.equal(eng.rows.filter((r) => r.is_verified).length, 9);
+  assert.equal(eng.rows.filter((r) => r.is_verified).length, 16);
   assert.ok(
     eng.rows.every(
       (r) =>
         r.insights?.dcard_search_url &&
         r.insights.top_job_roles.length &&
         (!r.is_verified ||
-          (r.admission_note && r.source.includes(".pdf#page=") && !r.stats)),
+          (r.admission_note && r.source.includes("#page=") && !r.stats)),
     ),
   );
   for (const s of catalog.engineering.subjects)
@@ -109,4 +109,28 @@ test("跨學門精選共用，恢復單一學門範本不更動另一學門", ()
   assert.ok(ids.has("116-1") && !ids.has("116-eng-ntust-0310"));
   applyTemplate(rows, 116, "eecs", ids, true);
   assert.equal(ids.size, 20);
+});
+
+test("116 學年度已核對分組附官方分則，聯招名額與場次不拆算", () => {
+  const verified = rows.filter((r) => r.year === 116 && r.is_verified);
+  assert.equal(verified.length, 33);
+  for (const r of verified) {
+    assert.match(new URL(r.source).hostname, /\.edu\.tw$/);
+    assert.match(r.source, /#page=\d+$/);
+    assert.ok(
+      !r.demo && r.admission_note && !r.stats && !r.labs && !r.history.length,
+    );
+  }
+  const joint = verified.filter((r) => r.session === "116-nycu-810");
+  assert.deepEqual(
+    joint.map((r) => r.seats),
+    [54, 16],
+  );
+  assert.ok(joint.every((r) => r.combined_quota));
+  assert.ok(!agenda(joint).some((day) => day.conflict));
+  assert.equal(verified.find((r) => r.id === "116-27")?.result, "2027-03-18");
+  assert.equal(
+    verified.find((r) => r.id === "116-eng-ntnu-5")?.result,
+    "2027-02-25",
+  );
 });

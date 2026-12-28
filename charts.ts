@@ -28,7 +28,7 @@ export const verification = (r: Track) =>
     ? '<span class="sourceBadge verified">已核對簡章</span>'
     : '<span class="sourceBadge">範例展示</span>';
 export function compact(rows: Track[], button: (row: Track) => string) {
-  return `<div class="tableWrap"><table><thead><tr><th>校系與分組</th><th>一般生</th><th>報名截止</th><th>筆試／面試</th><th>考科</th><th>評分配比</th><th>精選</th></tr></thead><tbody>${rows.map((r) => `<tr><td><button data-open="${r.id}">${esc(r.short + " " + r.department + " " + r.track)}</button><small>${r.channel} ${verification(r)}</small></td><td>${r.seats}</td><td class="${closing(r.end) ? "danger" : ""}">${day(r.end)}</td><td>${r.exam ? "筆 " + day(r.exam) : ""} ${r.interview ? "面 " + day(r.interview) : ""}${!r.exam && !r.interview ? "純書審" : ""}</td><td>${subjects(r)}</td><td>${score(r)}</td><td>${button(r)}</td></tr>`).join("")}</tbody></table></div>`;
+  return `<div class="tableWrap"><table><thead><tr><th>校系與分組</th><th>名額</th><th>報名截止</th><th>筆試／面試</th><th>考科</th><th>評分配比</th><th>精選</th></tr></thead><tbody>${rows.map((r) => `<tr><td><button data-open="${r.id}">${esc(r.short + " " + r.department + " " + r.track)}</button><small>${r.channel} ${verification(r)}</small></td><td>${r.combined_quota ? "一般與在職合計" : "一般生"} ${r.seats}</td><td class="${closing(r.end) ? "danger" : ""}">${day(r.end)}</td><td>${r.exam ? "筆 " + day(r.exam) : ""} ${r.interview ? "面 " + day(r.interview) : ""}${!r.exam && !r.interview ? "純書審" : ""}</td><td>${subjects(r)}</td><td>${score(r)}</td><td>${button(r)}</td></tr>`).join("")}</tbody></table></div>`;
 }
 export const scheduleBadge = (r: Track) =>
   r.demo

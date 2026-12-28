@@ -174,7 +174,7 @@ export function analysis(rows: Track[], ids: Set<string>) {
  ${profile(r)}<div>
  <h3>研究方向與實驗室</h3>${ring(r)}
  <h3>報名人數與錄取率</h3>${r.stats?.map((x) => `<div class="between"><span>${x.year} 年度</span><span>${x.applied} 人 · 錄取 ${x.admitted} 人</span><b>${((x.admitted / x.applied) * 100).toFixed(1)}%</b></div>${bar(x.applied, max)}`).join("") || "尚無統計"}
- <h3>推甄與考試一般生名額</h3>推甄 ${review ?? "未收錄"} ／ 考試 ${exam ?? "未收錄"}
+ <h3>推甄與考試${r.combined_quota ? "一般與在職合計" : "一般生名額"}</h3>推甄 ${review ?? "未收錄"} ／ 考試 ${exam ?? "未收錄"}
  ${review != null && exam != null && review + exam ? `<div class="ratio">${bar(review, review + exam)}</div>推甄占 ${Math.round((100 * review) / (review + exam))}%` : ""}
  <h3>跨領域準備負擔</h3><b>${n === 0 ? "免筆試" : n <= 2 ? "較少" : "較多"} · ${n} 個筆試標籤</b><p>${esc(r.subject_tags.join("、")) || "書審與面試"}</p>
  ${r.admission_note ? "<p>" + esc(r.admission_note) + "</p>" : ""}
